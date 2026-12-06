@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 3,
-  "updatedAt": "2026-12-06T17:36:27Z",
+  "version": 4,
+  "updatedAt": "2026-12-06T17:44:20Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -42,6 +42,15 @@
       "enabled": true,
       "sha256": "49459c827085b392d33f6c8d6ff84ba2b872003137b5a2574cbe23e5c0c9a08a",
       "epgUrl": "https://tva.in.ua/ott/poznavatelni.m3u"
+    },
+    {
+      "id": "full-avto",
+      "name": "Full-AUTO",
+      "type": "TV",
+      "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
+      "version": 1,
+      "enabled": true,
+      "sha256": "26965b1237dfa47dd9ea792ac9a7302acf01667237ee99860f51c85ad62e27dc"
     }
   ]
 }
