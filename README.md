@@ -43,6 +43,21 @@ CI (`.github/workflows/validate.yml`) fails if `manifest.json` is out of date.
 Unknown fields are ignored by the app, so new optional fields can be added without breaking
 older versions. Breaking changes require a new `schemaVersion`.
 
+## Radio sound quality (`stream-hq`)
+
+A station that broadcasts in two qualities lists the standard stream as its URL and the better
+one in the `stream-hq` attribute:
+
+```
+#EXTINF:-1 tvg-name="Хіт FM" radio="true" stream-hq="https://online.hitfm.ua/HitFM_HD",Хіт FM
+https://online.hitfm.ua/HitFM
+```
+
+The app plays the high-quality stream on Wi-Fi and the standard one on mobile data (the user can
+force either in Settings → Radio). Other players ignore the attribute and play the standard
+stream. Check both URLs before adding them (`curl -sI` shows `icy-br`); the app falls back to
+the standard stream if the HQ one is refused.
+
 ## Content policy
 
 Only list streams that are published by their rights holders for free public access (the

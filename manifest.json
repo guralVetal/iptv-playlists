@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 4,
-  "updatedAt": "2026-12-06T17:44:20Z",
+  "version": 5,
+  "updatedAt": "2026-12-06T20:06:52Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -19,9 +19,9 @@
       "description": "Popular Ukrainian radio stations (official streams)",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio.m3u",
-      "version": 2,
+      "version": 3,
       "enabled": true,
-      "sha256": "3e5dcf52826555c3431edd014c5711d34d4b90fc5e5526933677333ea689d2bd"
+      "sha256": "ec66ed72bf0e1fc6ab39cec0fadc3d896e38aea11fd8211dda6e391ece17b80c"
     },
     {
       "id": "default-additional",

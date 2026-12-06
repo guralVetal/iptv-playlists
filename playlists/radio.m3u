@@ -1,39 +1,39 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Kiss FM" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true",Kiss FM
-https://online.kissfm.ua/KissFM_HD
-#EXTINF:-1 tvg-name="Kiss FM Deep" tvg-logo="https://play.tavr.media/static/image/header_menu/kiss_deep_210x210.png" group-title="Електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true",Kiss FM Deep
+#EXTINF:-1 tvg-name="Kiss FM" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.kissfm.ua/KissFM_HD",Kiss FM
+https://online.kissfm.ua/KissFM
+#EXTINF:-1 tvg-name="Kiss FM Deep" tvg-logo="https://play.tavr.media/static/image/header_menu/kiss_deep_210x210.png" group-title="Електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.kissfm.ua/KissFM_Deep_HD",Kiss FM Deep
 https://online.kissfm.ua/KissFM_Deep
-#EXTINF:-1 tvg-name="Kiss FM Digital" group-title="Електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true",Kiss FM Digital
-https://online.kissfm.ua/KissFM_Digital_HD
-#EXTINF:-1 tvg-name="Хіт FM" tvg-logo="https://www.hitfm.ua/static/img/fav-icon/apple-icon-120x120.png" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true",Хіт FM
+#EXTINF:-1 tvg-name="Kiss FM Digital" group-title="Електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.kissfm.ua/KissFM_Digital_HD",Kiss FM Digital
+https://online.kissfm.ua/KissFM_Digital
+#EXTINF:-1 tvg-name="Хіт FM" tvg-logo="https://www.hitfm.ua/static/img/fav-icon/apple-icon-120x120.png" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.hitfm.ua/HitFM_HD",Хіт FM
 https://online.hitfm.ua/HitFM
-#EXTINF:-1 tvg-name="Хіт FM Українські хіти" tvg-logo="https://www.hitfm.ua/static/img/fav-icon/apple-icon-120x120.png" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true",Хіт FM Українські хіти
+#EXTINF:-1 tvg-name="Хіт FM Українські хіти" tvg-logo="https://www.hitfm.ua/static/img/fav-icon/apple-icon-120x120.png" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.hitfm.ua/HitFM_Ukr_HD",Хіт FM Українські хіти
 https://online.hitfm.ua/HitFM_Ukr
-#EXTINF:-1 tvg-name="Мелодія FM" tvg-logo="https://cdn.onlineradiobox.com/img/l/6/26.v35.png" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true",Мелодія FM
+#EXTINF:-1 tvg-name="Мелодія FM" tvg-logo="https://cdn.onlineradiobox.com/img/l/6/26.v35.png" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.melodiafm.ua/MelodiaFM_HD",Мелодія FM
 https://online.melodiafm.ua/MelodiaFM
-#EXTINF:-1 tvg-name="Мелодія FM Disco" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true",Мелодія FM Disco
+#EXTINF:-1 tvg-name="Мелодія FM Disco" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.melodiafm.ua/MelodiaFM_Disco_HD",Мелодія FM Disco
 https://online.melodiafm.ua/MelodiaFM_Disco
-#EXTINF:-1 tvg-name="Радіо ROKS" tvg-logo="https://upload.wikimedia.org/wikipedia/uk/b/be/Logo_radio_roks.png" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true",Радіо ROKS
-https://online.radioroks.ua/RadioROKS_HD
-#EXTINF:-1 tvg-name="Радіо ROKS Classic Rock" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true",Радіо ROKS Classic Rock
-https://online.radioroks.ua/RadioROKS_ClassicRock_HD
-#EXTINF:-1 tvg-name="Радіо ROKS Новий рок" tvg-logo="https://upload.wikimedia.org/wikipedia/uk/b/be/Logo_radio_roks.png" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true",Радіо ROKS Новий рок
-https://online.radioroks.ua/RadioROKS_NewRock_HD
-#EXTINF:-1 tvg-name="Радіо ROKS Український рок" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true",Радіо ROKS Український рок
-https://online.radioroks.ua/RadioROKS_Ukr_HD
-#EXTINF:-1 tvg-name="Радіо ROKS Ballads" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true",Радіо ROKS Ballads
+#EXTINF:-1 tvg-name="Радіо ROKS" tvg-logo="https://upload.wikimedia.org/wikipedia/uk/b/be/Logo_radio_roks.png" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radioroks.ua/RadioROKS_HD",Радіо ROKS
+https://online.radioroks.ua/RadioROKS
+#EXTINF:-1 tvg-name="Радіо ROKS Classic Rock" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radioroks.ua/RadioROKS_ClassicRock_HD",Радіо ROKS Classic Rock
+https://online.radioroks.ua/RadioROKS_ClassicRock
+#EXTINF:-1 tvg-name="Радіо ROKS Новий рок" tvg-logo="https://upload.wikimedia.org/wikipedia/uk/b/be/Logo_radio_roks.png" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radioroks.ua/RadioROKS_NewRock_HD",Радіо ROKS Новий рок
+https://online.radioroks.ua/RadioROKS_NewRock
+#EXTINF:-1 tvg-name="Радіо ROKS Український рок" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radioroks.ua/RadioROKS_Ukr_HD",Радіо ROKS Український рок
+https://online.radioroks.ua/RadioROKS_Ukr
+#EXTINF:-1 tvg-name="Радіо ROKS Ballads" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radioroks.ua/RadioROKS_Ballads_HD",Радіо ROKS Ballads
 https://online.radioroks.ua/RadioROKS_Ballads
-#EXTINF:-1 tvg-name="Наше Радіо" group-title="Українська" tvg-language="Ukrainian" tvg-country="UA" radio="true",Наше Радіо
+#EXTINF:-1 tvg-name="Наше Радіо" group-title="Українська" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.nasheradio.ua/NasheRadio_HD",Наше Радіо
 https://online.nasheradio.ua/NasheRadio
-#EXTINF:-1 tvg-name="Radio Relax" group-title="Релакс і джаз" tvg-language="Ukrainian" tvg-country="UA" radio="true",Radio Relax
+#EXTINF:-1 tvg-name="Radio Relax" group-title="Релакс і джаз" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radiorelax.ua/RadioRelax_HD",Radio Relax
 https://online.radiorelax.ua/RadioRelax
-#EXTINF:-1 tvg-name="Radio Relax Instrumental" group-title="Релакс і джаз" tvg-language="Ukrainian" tvg-country="UA" radio="true",Radio Relax Instrumental
-https://online.radiorelax.ua/RadioRelax_Instrumental_HD
-#EXTINF:-1 tvg-name="Radio Jazz" group-title="Релакс і джаз" tvg-language="Ukrainian" tvg-country="UA" radio="true",Radio Jazz
+#EXTINF:-1 tvg-name="Radio Relax Instrumental" group-title="Релакс і джаз" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radiorelax.ua/RadioRelax_Instrumental_HD",Radio Relax Instrumental
+https://online.radiorelax.ua/RadioRelax_Instrumental
+#EXTINF:-1 tvg-name="Radio Jazz" group-title="Релакс і джаз" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radiojazz.ua/RadioJazz_HD",Radio Jazz
 https://online.radiojazz.ua/RadioJazz
-#EXTINF:-1 tvg-name="Radio Jazz Cover" group-title="Релакс і джаз" tvg-language="Ukrainian" tvg-country="UA" radio="true",Radio Jazz Cover
-https://online.radiojazz.ua/RadioJazz_Cover_HD
-#EXTINF:-1 tvg-name="Radio Gold" group-title="Ретро" tvg-language="Ukrainian" tvg-country="UA" radio="true",Radio Gold
+#EXTINF:-1 tvg-name="Radio Jazz Cover" group-title="Релакс і джаз" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radiojazz.ua/RadioJazz_Cover_HD",Radio Jazz Cover
+https://online.radiojazz.ua/RadioJazz_Cover
+#EXTINF:-1 tvg-name="Radio Gold" group-title="Ретро" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radioplayer.ua/RadioGold_HD",Radio Gold
 https://online.radioplayer.ua/RadioGold
 #EXTINF:-1 tvg-name="Єдині новини" group-title="Новини" tvg-language="Ukrainian" tvg-country="UA" radio="true",Єдині новини
 https://online-news.radioplayer.ua/RadioNews
