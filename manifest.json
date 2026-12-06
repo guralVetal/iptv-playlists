@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 2,
-  "updatedAt": "2026-12-06T11:12:20Z",
+  "version": 3,
+  "updatedAt": "2026-12-06T17:36:27Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -32,6 +32,16 @@
       "version": 1,
       "enabled": true,
       "sha256": "170a9e5c39fd072d91c98c0347f57376a8143630044c00c2b9fee25781e825f9"
+    },
+    {
+      "id": "55",
+      "name": "пізнавальні iptv 2026",
+      "type": "TV",
+      "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/55.m3u",
+      "version": 1,
+      "enabled": true,
+      "sha256": "49459c827085b392d33f6c8d6ff84ba2b872003137b5a2574cbe23e5c0c9a08a",
+      "epgUrl": "https://tva.in.ua/ott/poznavatelni.m3u"
     }
   ]
 }
