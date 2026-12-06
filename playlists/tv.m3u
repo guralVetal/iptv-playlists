@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Avers.ua" tvg-name="Avers" tvg-logo="https://i.imgur.com/rHHz94D.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA",Avers
+https://avers.pp.ua/hls/efir.m3u8
+#EXTINF:-1 tvg-id="IRT.ua" tvg-name="IRT" tvg-logo="https://i.imgur.com/tDTUIRm.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA",IRT
+https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
+#EXTINF:-1 tvg-id="NTKTV.ua" tvg-name="NTK" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA",NTK
+https://stream.ntktv.ua/s/ntk/ntk.m3u8
+#EXTINF:-1 tvg-id="OTV.ua" tvg-name="OTV" tvg-logo="https://i.imgur.com/TkGGGAj.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA",OTV
+https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8
+#EXTINF:-1 tvg-id="TelekanalRAI.ua" tvg-name="Телеканал RAI" tvg-logo="https://i.imgur.com/Ouv51WB.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA",Телеканал RAI
+https://stream.rai.ua/rai/stream.m3u8

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "updatedAt": "2026-12-06T11:12:20Z",
+  "playlists": [
+    {
+      "id": "default-tv",
+      "name": "GuralTV Television",
+      "description": "Ukrainian TV channels streamed by the broadcasters themselves",
+      "type": "TV",
+      "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/tv.m3u",
+      "version": 1,
+      "enabled": true,
+      "sha256": "df8f3c172fa43023c05b63c034bc5646785ad40a62d51de32b8f4bd056beda2f"
+    },
+    {
+      "id": "default-radio",
+      "name": "GuralTV Radio",
+      "description": "Popular Ukrainian radio stations (official streams)",
+      "type": "RADIO",
+      "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio.m3u",
+      "version": 2,
+      "enabled": true,
+      "sha256": "3e5dcf52826555c3431edd014c5711d34d4b90fc5e5526933677333ea689d2bd"
+    },
+    {
+      "id": "default-additional",
+      "name": "GuralTV Extra",
+      "description": "Additional TV and radio",
+      "type": "MIXED",
+      "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/additional.m3u",
+      "version": 1,
+      "enabled": true,
+      "sha256": "170a9e5c39fd072d91c98c0347f57376a8143630044c00c2b9fee25781e825f9"
+    }
+  ]
+}
