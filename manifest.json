@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 9,
-  "updatedAt": "2026-12-06T22:59:08Z",
+  "version": 10,
+  "updatedAt": "2026-12-07T12:57:39Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -38,9 +38,9 @@
       "name": "пізнавальні iptv 2026",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/55.m3u",
-      "version": 1,
+      "version": 2,
       "enabled": true,
-      "sha256": "49459c827085b392d33f6c8d6ff84ba2b872003137b5a2574cbe23e5c0c9a08a",
+      "sha256": "72532326ee988373c28dff039140df77b3cbca589b4e03dc77f8ab73261517ba",
       "epgUrl": "https://tva.in.ua/ott/poznavatelni.m3u"
     },
     {
@@ -48,9 +48,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 4,
+      "version": 5,
       "enabled": true,
-      "sha256": "f46014032807dfd77bfb52b22755933e2e321f2f5529c1a7c71009f70de05fc2"
+      "sha256": "e205448e503231a15db0b8c358628ff37ca05629c8f0395c0bdc7bf79f98bd1d"
     },
     {
       "id": "radio-ua",
