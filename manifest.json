@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 10,
-  "updatedAt": "2026-12-07T12:57:39Z",
+  "version": 11,
+  "updatedAt": "2026-12-07T13:23:09Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -11,7 +11,8 @@
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/tv.m3u",
       "version": 1,
       "enabled": true,
-      "sha256": "df8f3c172fa43023c05b63c034bc5646785ad40a62d51de32b8f4bd056beda2f"
+      "sha256": "df8f3c172fa43023c05b63c034bc5646785ad40a62d51de32b8f4bd056beda2f",
+      "shortUrl": "https://is.gd/gtv_default_tv"
     },
     {
       "id": "default-radio",
@@ -21,7 +22,8 @@
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio.m3u",
       "version": 3,
       "enabled": true,
-      "sha256": "ec66ed72bf0e1fc6ab39cec0fadc3d896e38aea11fd8211dda6e391ece17b80c"
+      "sha256": "ec66ed72bf0e1fc6ab39cec0fadc3d896e38aea11fd8211dda6e391ece17b80c",
+      "shortUrl": "https://is.gd/gtv_default_radio"
     },
     {
       "id": "default-additional",
@@ -31,7 +33,8 @@
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/additional.m3u",
       "version": 1,
       "enabled": true,
-      "sha256": "170a9e5c39fd072d91c98c0347f57376a8143630044c00c2b9fee25781e825f9"
+      "sha256": "170a9e5c39fd072d91c98c0347f57376a8143630044c00c2b9fee25781e825f9",
+      "shortUrl": "https://is.gd/gtv_default_additional"
     },
     {
       "id": "55",
@@ -41,7 +44,8 @@
       "version": 2,
       "enabled": true,
       "sha256": "72532326ee988373c28dff039140df77b3cbca589b4e03dc77f8ab73261517ba",
-      "epgUrl": "https://tva.in.ua/ott/poznavatelni.m3u"
+      "epgUrl": "https://tva.in.ua/ott/poznavatelni.m3u",
+      "shortUrl": "https://is.gd/gtv_55"
     },
     {
       "id": "full-avto",
@@ -50,7 +54,8 @@
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
       "version": 5,
       "enabled": true,
-      "sha256": "e205448e503231a15db0b8c358628ff37ca05629c8f0395c0bdc7bf79f98bd1d"
+      "sha256": "e205448e503231a15db0b8c358628ff37ca05629c8f0395c0bdc7bf79f98bd1d",
+      "shortUrl": "https://is.gd/gtv_full_avto"
     },
     {
       "id": "radio-ua",
@@ -59,7 +64,8 @@
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-ua.m3u",
       "version": 1,
       "enabled": true,
-      "sha256": "b23a8315e80a18f0b8f96a4b31400f96456c2e04314036b0a75207b553513bf9"
+      "sha256": "b23a8315e80a18f0b8f96a4b31400f96456c2e04314036b0a75207b553513bf9",
+      "shortUrl": "https://is.gd/gtv_radio_ua"
     },
     {
       "id": "radio-en",
@@ -68,7 +74,8 @@
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-en.m3u",
       "version": 1,
       "enabled": true,
-      "sha256": "28131bcf1e7761d8821133288d51a1e5e278f93b9c57cdc8d708366204e8cf53"
+      "sha256": "28131bcf1e7761d8821133288d51a1e5e278f93b9c57cdc8d708366204e8cf53",
+      "shortUrl": "https://is.gd/gtv_radio_en"
     }
   ]
 }
