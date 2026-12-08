@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Kiss FM" group-title="Поп і танцювальна" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.kissfm.ua/KissFM_HD",Kiss FM
+#EXTINF:-1 tvg-name="Kiss FM" group-title="English" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.kissfm.ua/KissFM_HD",Kiss FM
 https://online.kissfm.ua/KissFM
 #EXTINF:-1 tvg-name="Kiss FM Deep" tvg-logo="https://play.tavr.media/static/image/header_menu/kiss_deep_210x210.png" group-title="Електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.kissfm.ua/KissFM_Deep_HD",Kiss FM Deep
 https://online.kissfm.ua/KissFM_Deep
@@ -23,7 +23,7 @@ https://online.radioroks.ua/RadioROKS_NewRock
 https://online.radioroks.ua/RadioROKS_Ukr
 #EXTINF:-1 tvg-name="Радіо ROKS Ballads" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radioroks.ua/RadioROKS_Ballads_HD",Радіо ROKS Ballads
 https://online.radioroks.ua/RadioROKS_Ballads
-#EXTINF:-1 tvg-name="Наше Радіо" group-title="Українська" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.nasheradio.ua/NasheRadio_HD",Наше Радіо
+#EXTINF:-1 tvg-name="Наше Радіо" group-title="Українські" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.nasheradio.ua/NasheRadio_HD",Наше Радіо
 https://online.nasheradio.ua/NasheRadio
 #EXTINF:-1 tvg-name="Radio Relax" group-title="Релакс і джаз" tvg-language="Ukrainian" tvg-country="UA" radio="true" stream-hq="https://online.radiorelax.ua/RadioRelax_HD",Radio Relax
 https://online.radiorelax.ua/RadioRelax
@@ -39,3 +39,7 @@ https://online.radioplayer.ua/RadioGold
 https://online-news.radioplayer.ua/RadioNews
 #EXTINF:-1 tvg-name="Радіо НВ" group-title="Новини" tvg-language="Ukrainian" tvg-country="UA" radio="true",Радіо НВ
 https://online-radio.nv.ua/radionv.mp3
+#EXTINF:-1 tvg-name="Радіо Сокаль (Sokal FM)" tvg-logo="https://sokalfm.com/wp-content/uploads/2022/06/cropped-logo.png" group-title="Українські" tvg-language="Ukrainian" tvg-country="UA" radio="true",Радіо Сокаль (Sokal FM)
+http://online.sokal.lviv.ua:8000/sokalfm96.mp3
+#EXTINF:-1 tvg-name="Нео Радіо Шептицький 100.5 FM" tvg-logo="https://images.zeno.fm/t130biLvSN_tbA4myw6iD3Z9Y11PkRuP44ttBWDDQs4/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMjBiMzE3MDgtZDFlMS00YmE1LWJiNjctY2ViMmI0N2JkODdiL2ltYWdlLz91PTE3MzM5MjcxMzQwMDA" group-title="Українські" tvg-language="Ukrainian" tvg-country="UA" radio="true",Нео Радіо Шептицький 100.5 FM
+https://radio.groza.ua:8443/neoradio

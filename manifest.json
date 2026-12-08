@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 11,
-  "updatedAt": "2026-12-07T13:23:09Z",
+  "version": 12,
+  "updatedAt": "2026-12-08T10:32:42Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -20,9 +20,9 @@
       "description": "Popular Ukrainian radio stations (official streams)",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio.m3u",
-      "version": 3,
+      "version": 4,
       "enabled": true,
-      "sha256": "ec66ed72bf0e1fc6ab39cec0fadc3d896e38aea11fd8211dda6e391ece17b80c",
+      "sha256": "efed588e770b6b7033ebf677f878538460a3d795f6f18aeb54e79a3d48115e2d",
       "shortUrl": "https://is.gd/gtv_default_radio"
     },
     {
@@ -62,9 +62,9 @@
       "name": "Радіо UA",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-ua.m3u",
-      "version": 1,
+      "version": 2,
       "enabled": true,
-      "sha256": "b23a8315e80a18f0b8f96a4b31400f96456c2e04314036b0a75207b553513bf9",
+      "sha256": "0aa9e0ea8c4320ee99be529454b0301add9577ed2766d1da9be8674192bee06d",
       "shortUrl": "https://is.gd/gtv_radio_ua"
     },
     {
@@ -72,9 +72,9 @@
       "name": "Radio EN",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-en.m3u",
-      "version": 1,
+      "version": 2,
       "enabled": true,
-      "sha256": "28131bcf1e7761d8821133288d51a1e5e278f93b9c57cdc8d708366204e8cf53",
+      "sha256": "5462a841687637bf7ce7b508c3bf535b18f698647dc753def1845e16218450cf",
       "shortUrl": "https://is.gd/gtv_radio_en"
     }
   ]
