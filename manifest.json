@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 14,
-  "updatedAt": "2026-12-09T14:26:51Z",
+  "version": 15,
+  "updatedAt": "2026-12-09T15:49:07Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -31,9 +31,9 @@
       "description": "Additional TV and radio",
       "type": "MIXED",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/additional.m3u",
-      "version": 1,
+      "version": 2,
       "enabled": true,
-      "sha256": "170a9e5c39fd072d91c98c0347f57376a8143630044c00c2b9fee25781e825f9",
+      "sha256": "7b2f5597d5eac9955831b43dca2a939bd6541db4ebd84ce2cb53f6eb87328263",
       "shortUrl": "https://is.gd/gtv_default_additional"
     },
     {
@@ -41,9 +41,9 @@
       "name": "пізнавальні iptv 2026",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/55.m3u",
-      "version": 3,
+      "version": 4,
       "enabled": true,
-      "sha256": "b01eea8caa81eaa0f86941195a815fb3304d18a58424f5b5c48f6d0364b95154",
+      "sha256": "d185bec5eba8bf07b90ab338a14ab9afe0a986efc773825893dea63e7c8223a5",
       "epgUrl": "https://tva.in.ua/ott/poznavatelni.m3u",
       "shortUrl": "https://is.gd/gtv_55"
     },
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 7,
+      "version": 8,
       "enabled": true,
-      "sha256": "6c8a98fb1f94a9ef5a8c18151a0a07f63ae1427036419a44e083db8ead4fcf73",
+      "sha256": "9c9340cc43f530d54d91ce01631b89fdaf240c1bf573c434e6a85d961c5d6e9e",
       "shortUrl": "https://is.gd/gtv_full_avto"
     },
     {
@@ -76,6 +76,16 @@
       "enabled": true,
       "sha256": "5462a841687637bf7ce7b508c3bf535b18f698647dc753def1845e16218450cf",
       "shortUrl": "https://is.gd/gtv_radio_en"
+    },
+    {
+      "id": "ukraine-avto-org-ua",
+      "name": "Avto із iptv.org.ua",
+      "type": "TV",
+      "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/ukraine-avto-org-ua.m3u",
+      "version": 1,
+      "enabled": true,
+      "sha256": "734310b55489935dbc0ac227242c57c7147da37a2cee00d7c27ef358b110ac13",
+      "shortUrl": "https://is.gd/gtv_ukraine_avto_org_ua"
     }
   ]
 }

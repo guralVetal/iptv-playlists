@@ -21,11 +21,11 @@ http://185.46.16.239:8000/Nauka_2.0
 http://178.134.1.158:8081/nauka/index.m3u8
 #EXTINF:-1 group-title="🔎 Пізнавальні",RTG TV
 http://178.124.153.123:44400/rtg
-#EXTINF:-1 group-title="Tест-17-08",Avto24
+#EXTINF:-1 group-title="Tест",Avto24
 http://185.121.1.163:8083/Avto24/index.m3u8
-#EXTINF:-1 group-title="Tест-17-08",Ohota Rybalka
+#EXTINF:-1 group-title="Tест",Ohota Rybalka
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-#EXTINF:-1 group-title="Tест-17-08",Navo
+#EXTINF:-1 group-title="Tест",Navo
 http://185.121.1.163:8083/Navo/index.m3u8
 #EXTINF:-1 tvg-id="The Explorers" group-title="🔎 Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/The%20Explorers.png" catchup-days="0",The Explorers
 https://live.uspeh.my/9486/video.m3u8?token=L63kuWtcoB6mpHg2
