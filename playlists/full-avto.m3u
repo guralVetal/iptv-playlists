@@ -5517,7 +5517,7 @@ http://s2.00x00.es/10128/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="FlixSnip" group-title="Фільми-тест",FlixSnip
 http://s2.00x00.es/10129/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Bollywood HD" group-title="Фільми-тест",Bollywood HD
-http://s2.00x00.es/10130/index.m3u8?token=0C0BB8C458E3
+http://176.113.48.221:8986/71
 #EXTINF:-1 tvg-name="Русский иллюзион" group-title="Фільми-тест",Русский иллюзион
 http://s2.00x00.es/10132/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Кинокомедия HD" group-title="Фільми-тест",Кинокомедия HD
@@ -5541,7 +5541,7 @@ http://s2.00x00.es/10147/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="TV XXI" group-title="Фільми-тест",TV XXI
 http://s2.00x00.es/10148/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Любимое Кино" group-title="Фільми-тест",Любимое Кино
-http://s2.00x00.es/10149/index.m3u8?token=0C0BB8C458E3
+http://176.113.48.221:8986/129
 #EXTINF:-1 tvg-name="Любимое Кино HD" group-title="Фільми-тест",Любимое Кино HD
 http://s2.00x00.es/10150/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Русская Комедия" group-title="Фільми-тест",Русская Комедия
@@ -5567,9 +5567,9 @@ http://s2.00x00.es/10163/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Fox Life" group-title="Фільми-тест",Fox Life
 http://s2.00x00.es/10164/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Дом Кино" group-title="Фільми-тест",Дом Кино
-http://s2.00x00.es/10168/index.m3u8?token=0C0BB8C458E3
+http://176.113.48.221:8986/36
 #EXTINF:-1 tvg-name="Родное кино" group-title="Фільми-тест",Родное кино
-http://s2.00x00.es/10170/index.m3u8?token=0C0BB8C458E3
+http://176.113.48.221:8986/33
 #EXTINF:-1 tvg-name="A1" group-title="Фільми-тест",A1
 http://s2.00x00.es/10171/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="A2" group-title="Фільми-тест",A2
@@ -5649,7 +5649,7 @@ http://s2.00x00.es/10218/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Дорама HD" group-title="Фільми-тест",Дорама HD
 http://s2.00x00.es/10219/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="КИНЕКО" group-title="Фільми-тест",КИНЕКО
-http://s2.00x00.es/10220/index.m3u8?token=0C0BB8C458E3
+http://176.113.48.221:8986/115
 #EXTINF:-1 tvg-name="КИНЕКО HD" group-title="Фільми-тест",КИНЕКО HD
 http://s2.00x00.es/10221/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="САПФИР" group-title="Фільми-тест",САПФИР

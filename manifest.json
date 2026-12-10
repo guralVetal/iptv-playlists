@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 16,
-  "updatedAt": "2026-12-10T12:41:05Z",
+  "version": 17,
+  "updatedAt": "2026-12-10T19:44:02Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 9,
+      "version": 10,
       "enabled": true,
-      "sha256": "9c9340cc43f530d54d91ce01631b89fdaf240c1bf573c434e6a85d961c5d6e9e",
+      "sha256": "037b62e0ccb3177a9c21c32036c34790f0abc2aeba7e98d9eb3eabb02c99d6ac",
       "shortUrl": "https://is.gd/gtv_full_avto",
       "epgUrl": "https://iptvx.one/EPG"
     },
