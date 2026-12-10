@@ -1,0 +1,85 @@
+{
+  "55": {
+    "kind": "url",
+    "knownGroups": [
+      "Інше",
+      "🔎 ПОЗНАВАТЕЛЬНЫЕ",
+      "Tест-17-08",
+      "Познавательные"
+    ],
+    "lastImportAt": "2026-12-09T14:20:46.414Z",
+    "url": "https://tva.in.ua/ott/poznavatelni.m3u",
+    "user": "admin"
+  },
+  "full-avto": {
+    "lastImportAt": "2026-12-06T17:43:28.721Z",
+    "url": "https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-full.m3u",
+    "user": "admin"
+  },
+  "radio-en": {
+    "kind": "radio-browser",
+    "knownGroups": [
+      "Інше",
+      "Ретро",
+      "Новини",
+      "Релакс і джаз",
+      "Поп і танцювальна",
+      "Електронна",
+      "Рок",
+      "Релігійні"
+    ],
+    "lastImportAt": "2026-12-06T22:58:49.996Z",
+    "radioBrowser": {
+      "countries": [
+        "US",
+        "GB",
+        "CA"
+      ],
+      "limit": 200,
+      "preset": "en"
+    },
+    "url": "https://www.radio-browser.info",
+    "user": "admin"
+  },
+  "radio-ua": {
+    "kind": "radio-browser",
+    "knownGroups": [
+      "Поп і танцювальна",
+      "Інше",
+      "Рок",
+      "Новини",
+      "Ретро",
+      "Електронна",
+      "Релакс і джаз",
+      "Українська",
+      "Релігійні",
+      "Регіональні"
+    ],
+    "lastImportAt": "2026-12-06T22:57:57.569Z",
+    "radioBrowser": {
+      "countries": [],
+      "limit": 1000,
+      "preset": "ua"
+    },
+    "url": "https://www.radio-browser.info",
+    "user": "admin"
+  },
+  "ukraine-avto-org-ua": {
+    "kind": "url",
+    "knownGroups": [
+      "Інше",
+      "МУЗИКА",
+      "РЕЛАКС",
+      "SPORT 🏆",
+      "ДІТИ",
+      "РАДІО",
+      "Наш Нет 🇺🇦",
+      "Украина-test",
+      "ТЕСТ-02-12",
+      "ТЕСТ-05-12"
+    ],
+    "lastImportAt": "2026-12-09T15:41:51.992Z",
+    "url": "https://iptv.org.ua/iptv/ua.m3u",
+    "user": "admin"
+  }
+}
