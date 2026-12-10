@@ -10,7 +10,8 @@ manifest.json          catalog description (read by the app)
 playlists/tv.m3u       TV channels
 playlists/radio.m3u    radio stations
 playlists/additional.m3u  extra TV + radio (mixed)
-tools/update_manifest.py  maintainer helper: checksums + version bumps
+tools/update_manifest.py  maintainer helper: checksums + version bumps (+ EPG link checks)
+tools/check_epg.py        maintainer helper: which channels the TV guides cover (by tvg-id)
 ```
 
 ## Updating a playlist
@@ -30,7 +31,8 @@ CI (`.github/workflows/validate.yml`) fails if `manifest.json` is out of date.
 | `schemaVersion` | Format version. Apps refuse manifests newer than they support. |
 | `version` | Catalog revision (informational). |
 | `updatedAt` | ISO-8601 time of the last change. |
-| `epgUrl` | Optional default XMLTV guide for all playlists. |
+| `epgUrl` | Optional XMLTV guide for all playlists (tried after each playlist's own). |
+| `epgUrls` | More catalog-wide guides, in order (newer apps; older ones read only `epgUrl`). |
 | `playlists[].id` | Stable unique id. Never reuse an id for different content. |
 | `playlists[].name` | Display name. |
 | `playlists[].type` | `TV`, `RADIO` or `MIXED` (MIXED = the app classifies each entry). |
@@ -38,10 +40,51 @@ CI (`.github/workflows/validate.yml`) fails if `manifest.json` is out of date.
 | `playlists[].version` | Increase to make apps download the playlist again. |
 | `playlists[].enabled` | `false` (or removing the entry) removes the playlist from apps. |
 | `playlists[].sha256` | Hex SHA-256 of the file; empty = not checked. |
-| `playlists[].epgUrl` | Optional XMLTV guide for this playlist. |
+| `playlists[].epgUrl` | Optional XMLTV guide for this playlist (HTTPS, an XMLTV file — not a playlist). |
+| `playlists[].epgUrls` | More guides for this playlist when one does not cover all its channels (newer apps). |
 
 Unknown fields are ignored by the app, so new optional fields can be added without breaking
 older versions. Breaking changes require a new `schemaVersion`.
+
+## TV guide (EPG)
+
+The app shows a channel's programmes only when the guide has a channel whose id is **exactly**
+the channel's `tvg-id` (case-insensitive). Names are never used: two channels can share a name
+("Наука" / "Наука 2.0"), and a wrong match shows another channel's programmes.
+
+Guides of a playlist are tried in order: its `epgUrl`, its `epgUrls`, then the catalog-wide
+`epgUrl` and `epgUrls`. Each channel takes its programmes from the first guide that has its
+tvg-id, so a second guide only fills the gaps of the first. Playlist headers may list guides too
+(`#EXTM3U url-tvg="a.xml.gz,b.xml.gz"`).
+
+Changing a guide: edit `epgUrl`/`epgUrls` **and raise that playlist's `version`** (the file stays
+the same). Apps then refresh only the playlist's details, without parsing it again; without the
+version bump they keep the old guide.
+
+Checking coverage (downloads the guides, ~30 MB):
+
+```
+python3 tools/check_epg.py                       # the manifest's guides
+python3 tools/check_epg.py --missing full-avto   # + the tvg-ids no guide covers
+python3 tools/check_epg.py --guide https://example.com/epg.xml.gz   # try a candidate guide
+```
+
+Current guides (checked 2026-12-10): only `https://iptvx.one/EPG` (free tier, no registration;
+updated 2–4 times a day, about 3 days ahead; ~21 MB gzip, Cloudflare, answers `ETag` /
+`Last-Modified` requests with 304). It is set only on the playlists it has channels for; an app
+downloads a guide once however many playlists name it.
+
+| Playlist | Channels with a guide (exact tvg-id) |
+|---|---|
+| 55 | 1 of 42 (TLC) |
+| full-avto | 14 of 357 |
+| ukraine-avto-org-ua | 20 of 221 |
+| default-tv, default-additional | none: no public guide has their ids (iptv-epg.org has only Avers, not worth 5 MB) |
+
+Most `tvg-id` values of these playlists come from the providers they were collected from and
+exist in no public guide. More channels get a guide only by setting their `tvg-id` to the
+guide's channel id — after checking each one by hand. Note that the app keys favourites and
+watch history by `tvg-id`, so changing a channel's id resets its favourite.
 
 ## Radio sound quality (`stream-hq`)
 

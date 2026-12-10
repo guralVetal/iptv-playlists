@@ -50,6 +50,21 @@ def local_path(entry: dict) -> pathlib.Path:
     return ROOT / url[len(RAW_PREFIX):]
 
 
+def epg_urls(value) -> list:
+    """XMLTV guides of a manifest field: a string (comma-separated) or a list of strings."""
+    items = value if isinstance(value, list) else [value] if value else []
+    return [u.strip() for item in items for u in str(item).split(",") if u.strip()]
+
+
+def validate_epg(where: str, entry: dict) -> None:
+    """epgUrl / epgUrls must be HTTPS links to XMLTV files, not to playlists."""
+    for url in epg_urls(entry.get("epgUrl")) + epg_urls(entry.get("epgUrls")):
+        if not url.startswith("https://"):
+            raise SystemExit(f"{where}: EPG guide must use HTTPS: {url}")
+        if url.lower().split("?", 1)[0].endswith((".m3u", ".m3u8")):
+            raise SystemExit(f"{where}: EPG guide points to a playlist, not to XMLTV: {url}")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true", help="only verify, do not write")
@@ -57,7 +72,9 @@ def main() -> int:
 
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     changed = False
+    validate_epg("manifest", manifest)
     for entry in manifest["playlists"]:
+        validate_epg(entry["id"], entry)
         path = local_path(entry)
         count = validate_m3u(path)
         digest = sha256(path)
