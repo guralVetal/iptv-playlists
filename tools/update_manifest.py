@@ -65,6 +65,25 @@ def validate_epg(where: str, entry: dict) -> None:
             raise SystemExit(f"{where}: EPG guide points to a playlist, not to XMLTV: {url}")
 
 
+def validate_epg_mapping() -> None:
+    """epg-mapping.json (optional) must be readable by the app: version 1, a guide id per entry."""
+    path = ROOT / "epg-mapping.json"
+    if not path.exists():
+        return
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if data.get("version", 1) != 1:
+        raise SystemExit("epg-mapping.json: the app reads version 1 only")
+    for source in data.get("sources", []):
+        if not str(source.get("url", "")).startswith("https://"):
+            raise SystemExit(f"epg-mapping.json: source without an HTTPS url: {source.get('url')}")
+        for table in ("mappings", "names"):
+            for key, entry in source.get(table, {}).items():
+                guide = entry if isinstance(entry, str) else entry.get("id") if isinstance(entry, dict) else None
+                if not key.strip() or not isinstance(guide, str) or not guide.strip():
+                    raise SystemExit(f"epg-mapping.json: {table}[{key!r}] has no guide id")
+    print("epg-mapping.json: ok")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true", help="only verify, do not write")
@@ -73,6 +92,7 @@ def main() -> int:
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     changed = False
     validate_epg("manifest", manifest)
+    validate_epg_mapping()
     for entry in manifest["playlists"]:
         validate_epg(entry["id"], entry)
         path = local_path(entry)

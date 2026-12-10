@@ -12,6 +12,8 @@ playlists/radio.m3u    radio stations
 playlists/additional.m3u  extra TV + radio (mixed)
 tools/update_manifest.py  maintainer helper: checksums + version bumps (+ EPG link checks)
 tools/check_epg.py        maintainer helper: which channels the TV guides cover (by tvg-id)
+tools/build_epg_mapping.py  maintainer helper: proposes epg-mapping.json (channel -> guide channel)
+epg-mapping.json          reviewed pairs "catalog channel -> guide channel" for the TV guide
 ```
 
 ## Updating a playlist
@@ -82,9 +84,45 @@ downloads a guide once however many playlists name it.
 | default-tv, default-additional | none: no public guide has their ids (iptv-epg.org has only Avers, not worth 5 MB) |
 
 Most `tvg-id` values of these playlists come from the providers they were collected from and
-exist in no public guide. More channels get a guide only by setting their `tvg-id` to the
-guide's channel id — after checking each one by hand. Note that the app keys favourites and
-watch history by `tvg-id`, so changing a channel's id resets its favourite.
+exist in no public guide. Instead of changing them (the app keys favourites and history by
+`tvg-id`), the catalog pairs channels with guide channels in `epg-mapping.json`.
+
+### epg-mapping.json
+
+```json
+{ "version": 1,
+  "sources": [ { "url": "https://iptvx.one/EPG",
+                 "mappings": { "tet": { "id": "tet-ua", "method": "normalized_id", "confidence": 0.9 } },
+                 "names":    { "STB HD": { "id": "stb-ua", "method": "normalized_name", "confidence": 0.75 } },
+                 "review":   [ { "channel": "НТК", "reason": "only a foreign version: ntk-kz" } ] } ] }
+```
+
+- `mappings` is keyed by the channel's `tvg-id`, `names` by the name of a channel without one
+  (compared ignoring case, spaces and punctuation). The value is the guide's channel id, or an
+  object with `id`, `method` and `confidence`.
+- `method`: `exact` (the tvg-id is a guide id), `normalized_id` (equal without HD, UA and other
+  region tags, case and punctuation), `normalized_name` (a channel name equals one of the guide
+  channel's names that way), `manual` (checked by a person; never overwritten by the tool).
+- HD is picture quality and is ignored. UA marks a Ukrainian channel: the Ukrainian version of a
+  channel wins, and a UA channel never takes a foreign one (RU, KZ, PL, EU…). Channels whose
+  only match is a foreign version, or that fit several channels, go to `review`; the app
+  ignores `review`.
+- The app downloads the file next to `manifest.json` with the guide, keeps the last copy for when
+  it cannot be reached, and uses only these pairs: it never matches names by itself. A pair
+  wins over an exact tvg-id match for the same channel.
+
+Rebuild after changing playlists or guides, review the diff, then commit:
+
+```
+python3 tools/build_epg_mapping.py           # writes epg-mapping.json (~21 MB download)
+python3 tools/build_epg_mapping.py --check   # only the counts
+```
+
+To correct a pair, write the right `id` and set `method` to `manual`: the tool keeps manual
+pairs as they are on every run.
+
+Coverage with epg-mapping.json (2026-12-10): 780 channels of `55`, `full-avto` and
+`ukraine-avto-org-ua` (24 exact, 113 by tvg-id, 643 by name); 52 left for review.
 
 ## Radio sound quality (`stream-hq`)
 

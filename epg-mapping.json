@@ -1,0 +1,7496 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-10T14:02:37Z",
+  "about": "Catalog channel -> guide channel pairs, built by tools/build_epg_mapping.py and reviewed by people. Keys: tvg-id (mappings) or channel name (names). The app uses only these pairs; review is ignored.",
+  "sources": [
+    {
+      "url": "https://iptvx.one/EPG",
+      "mappings": {
+        ".black": {
+          "id": "sony-turbo",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            ".black",
+            ".black HD",
+            "Sony Turbo"
+          ]
+        },
+        ".red": {
+          "id": "sony-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            ".red",
+            ".red HD",
+            "Sony ТВ HD"
+          ]
+        },
+        ".red HD": {
+          "id": "sony-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            ".red",
+            ".red HD",
+            "Sony ТВ HD"
+          ]
+        },
+        ".sci-fi": {
+          "id": "sony-scifi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            ".sci-fi",
+            ".sci-fi HD",
+            "Sony Sci-Fi"
+          ]
+        },
+        "1+1 МАРАФОН HD UA": {
+          "id": "1plus1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "1+1",
+            "1+1 HD",
+            "1+1 Марафон"
+          ]
+        },
+        "1+1 Україна HD UA": {
+          "id": "1plus1-ukraina",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "1+1 Україна",
+            "1+1 Україна HD"
+          ]
+        },
+        "1plus1": {
+          "id": "1plus1",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "1+1",
+            "1+1 HD",
+            "1+1 Марафон"
+          ]
+        },
+        "1plus1-hd": {
+          "id": "1plus1",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "1+1",
+            "1+1 HD",
+            "1+1 Марафон"
+          ]
+        },
+        "1plus1-ukraina": {
+          "id": "1plus1-ukraina",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "1+1 Україна",
+            "1+1 Україна HD"
+          ]
+        },
+        "1plus1-ukraina-hd": {
+          "id": "1plus1-ukraina",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "1+1 Україна",
+            "1+1 Україна HD"
+          ]
+        },
+        "1plus1_international": {
+          "id": "1plus1-int",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "1+1 International",
+            "1+1 Int",
+            "1+1 International HD"
+          ]
+        },
+        "1plus1_international_hd": {
+          "id": "1plus1-int",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "1+1 International",
+            "1+1 Int",
+            "1+1 International HD"
+          ]
+        },
+        "2+2 HD UA": {
+          "id": "2plus2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "2+2 [UA]",
+            "2+2",
+            "2+2 HD"
+          ]
+        },
+        "24 канал HD UA": {
+          "id": "24news-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "24 [UA]",
+            "24 Канал",
+            "Телеканал новостей 24"
+          ]
+        },
+        "24-ukraina-hd": {
+          "id": "24news-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "24 [UA]",
+            "24 Канал",
+            "Телеканал новостей 24"
+          ]
+        },
+        "2plus2": {
+          "id": "2plus2",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "2+2 [UA]",
+            "2+2",
+            "2+2 HD"
+          ]
+        },
+        "2plus2-hd": {
+          "id": "2plus2",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "2+2 [UA]",
+            "2+2",
+            "2+2 HD"
+          ]
+        },
+        "4ever-cinema-hd": {
+          "id": "4ever-cinema",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "4ever Cinema",
+            "4ever Cinema HD"
+          ]
+        },
+        "4ever-drama-hd": {
+          "id": "4ever-drama",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "4ever Drama",
+            "4ever Drama HD"
+          ]
+        },
+        "4ever-music-hd": {
+          "id": "4ever-music",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "4ever Music",
+            "4ever Music HD"
+          ]
+        },
+        "4ever-theater-hd": {
+          "id": "4ever-theater",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "4ever Theater",
+            "4ever Theater HD"
+          ]
+        },
+        "5 канал HD UA": {
+          "id": "5kanal-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "5 канал [UA]",
+            "5 канал HD [UA]",
+            "5 канал (Україна)"
+          ]
+        },
+        "5-kanal-ukraina": {
+          "id": "5kanal-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "5 канал [UA]",
+            "5 канал HD [UA]",
+            "5 канал (Україна)"
+          ]
+        },
+        "5-kanal-ukraina-hd": {
+          "id": "5kanal-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "5 канал [UA]",
+            "5 канал HD [UA]",
+            "5 канал (Україна)"
+          ]
+        },
+        "6-sotok": {
+          "id": "6sotok",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "6 соток",
+            "6 соток HD"
+          ]
+        },
+        "8 канал HD UA": {
+          "id": "pro-vsio",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "8 канал [UA]",
+            "Pro Всё",
+            "Pro Всё HD"
+          ]
+        },
+        "AMEDIA 1": {
+          "id": "amedia1",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Amedia 1",
+            "A1",
+            "А1 HD"
+          ]
+        },
+        "AMEDIA 1 HD": {
+          "id": "amedia1",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Amedia 1",
+            "A1",
+            "А1 HD"
+          ]
+        },
+        "AMEDIA 2 HD": {
+          "id": "amedia2",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Amedia 2",
+            "А2",
+            "A2"
+          ]
+        },
+        "AMEDIA Hit HD": {
+          "id": "amedia-hit",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Amedia Hit",
+            "Amedia Hit HD",
+            "A HOME OF HBO 1"
+          ]
+        },
+        "AMEDIA Premium HD": {
+          "id": "amedia-premium",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Amedia Premium",
+            "Amedia Premium HD",
+            "A HOME OF HBO 2"
+          ]
+        },
+        "atr": {
+          "id": "atr-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "ATR [UA]",
+            "ATR",
+            "ATR HD"
+          ]
+        },
+        "BCU Action HD": {
+          "id": "bcu-action",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Action HD",
+            "BCU Action HDR"
+          ]
+        },
+        "BCU Action HDR": {
+          "id": "bcu-action",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Action HD",
+            "BCU Action HDR"
+          ]
+        },
+        "BCU Catastrophe HD": {
+          "id": "bcu-catastrophe",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Catastrophe HD",
+            "BCU Catastrophe"
+          ]
+        },
+        "BCU Cinema HD": {
+          "id": "bcu-cinema",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Cinema HD",
+            "BCU Cinema",
+            "BCU Cinema HDR"
+          ]
+        },
+        "BCU Cinema+ HD": {
+          "id": "bcu-cinemaplus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Cinema+ HD",
+            "BCU Cinema+"
+          ]
+        },
+        "BCU Comedy HD": {
+          "id": "bcu-comedy",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Comedy HD",
+            "BCU Comedy",
+            "BCU Comedy HDR"
+          ]
+        },
+        "BCU Comedy HDR": {
+          "id": "bcu-comedy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Comedy HD",
+            "BCU Comedy",
+            "BCU Comedy HDR"
+          ]
+        },
+        "BCU Cosmo HDR": {
+          "id": "bcu-cosmo-hdr",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Cosmo HDR"
+          ]
+        },
+        "BCU Criminal HD": {
+          "id": "bcu-criminal",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Criminal HD",
+            "BCU Criminal"
+          ]
+        },
+        "BCU Fantastic HD": {
+          "id": "bcu-fantastic",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Fantastic HD",
+            "BCU Fantastic",
+            "BCU Fantastic HDR"
+          ]
+        },
+        "BCU Fantastic HDR": {
+          "id": "bcu-fantastic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Fantastic HD",
+            "BCU Fantastic",
+            "BCU Fantastic HDR"
+          ]
+        },
+        "BCU Fantasy HDR": {
+          "id": "bcu-fantasy-hdr",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Fantasy HDR",
+            "BCU Fantasy HD",
+            "BCU Fantasy"
+          ]
+        },
+        "BCU FilMystic HD": {
+          "id": "bcu-filmystic",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU FilMystic HD",
+            "BCU FilMystic HDR",
+            "FilMystic TV"
+          ]
+        },
+        "BCU FilMystic HDR": {
+          "id": "bcu-filmystic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU FilMystic HD",
+            "BCU FilMystic HDR",
+            "FilMystic TV"
+          ]
+        },
+        "BCU History HD": {
+          "id": "bcu-history",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU History HD",
+            "BCU History"
+          ]
+        },
+        "BCU Kinorating HD": {
+          "id": "bcu-kinorating",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Kinorating HD",
+            "BCU Kinorating"
+          ]
+        },
+        "BCU Marvel HD": {
+          "id": "bcu-marvel",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Marvel HD",
+            "BCU Marvel DC",
+            "BCU Marvel"
+          ]
+        },
+        "BCU Premiere 1 HD": {
+          "id": "bcu-kinozal-prem-1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Premiere 1 HD"
+          ]
+        },
+        "BCU Premiere 2 HD": {
+          "id": "bcu-kinozal-prem-2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Premiere 2 HD"
+          ]
+        },
+        "BCU Premiere 3 HD": {
+          "id": "bcu-kinozal-prem-3",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Premiere 3 HD"
+          ]
+        },
+        "BCU Premiere HD": {
+          "id": "bcu-premiere",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Premiere HD",
+            "BCU Premiere",
+            "BCU Premiere HDR"
+          ]
+        },
+        "BCU Premiere HDR": {
+          "id": "bcu-premiere",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Premiere HD",
+            "BCU Premiere",
+            "BCU Premiere HDR"
+          ]
+        },
+        "BCU Reality HD": {
+          "id": "bcu-reality",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Reality HD",
+            "BCU Reality"
+          ]
+        },
+        "BCU Romantic HD": {
+          "id": "bcu-romantic",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Romantic HD",
+            "BCU Romantic"
+          ]
+        },
+        "BCU Russia 90s HD": {
+          "id": "bcu-russia90s",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Russia 90s",
+            "BCU Russia 90s HD"
+          ]
+        },
+        "BCU Stars HD": {
+          "id": "bcu-stars",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Stars HD",
+            "BCU Stars"
+          ]
+        },
+        "BCU Survival HD": {
+          "id": "bcu-survival",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Survival HD",
+            "BCU Survival"
+          ]
+        },
+        "BCU TruMotion HD": {
+          "id": "bcu-trumotion",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU TruMotion HD",
+            "BCU TruMotion"
+          ]
+        },
+        "BCU VHS HD": {
+          "id": "bcu-vhs",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU VHS HD",
+            "BCU VHS",
+            "BOX VHS"
+          ]
+        },
+        "BCU Сваты HD": {
+          "id": "bcu-svaty",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Сваты",
+            "BCU Сваты HD"
+          ]
+        },
+        "BCUMEDIA HD": {
+          "id": "bcu-media",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BCU Media",
+            "BCUMedia HD",
+            "BCUMedia"
+          ]
+        },
+        "belsattv": {
+          "id": "belsat",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BelSat",
+            "BelSat TV",
+            "Белсат ТВ"
+          ]
+        },
+        "bigudi": {
+          "id": "bigudi",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Бiгудi",
+            "Бигуди",
+            "Бiгудi HD"
+          ]
+        },
+        "bigudi-hd": {
+          "id": "bigudi",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Бiгудi",
+            "Бигуди",
+            "Бiгудi HD"
+          ]
+        },
+        "black": {
+          "id": "sony-turbo",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            ".black",
+            ".black HD",
+            "Sony Turbo"
+          ]
+        },
+        "Bollywood HD": {
+          "id": "bollywood-hd",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Bollywood",
+            "Bollywood HD"
+          ]
+        },
+        "Bolt HD UA": {
+          "id": "bolt",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Bolt [UA]",
+            "Bolt",
+            "Bolt HD"
+          ]
+        },
+        "BOX Anime HD": {
+          "id": "box-anime",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Anime HD",
+            "BOX Anime"
+          ]
+        },
+        "BOX Apocalypse HD": {
+          "id": "box-apocalipse",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BOX Apocalypse HD",
+            "BOX Apocalypse"
+          ]
+        },
+        "BOX Cyber HD": {
+          "id": "box-cyber",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Cyber HD",
+            "BOX Cyber"
+          ]
+        },
+        "BOX Fantasy HD": {
+          "id": "box-fantasy",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Fantasy HD",
+            "BOX Fantasy"
+          ]
+        },
+        "BOX Franchise HD": {
+          "id": "box-franchise",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Franchise HD",
+            "BOX Franchise"
+          ]
+        },
+        "BOX Gangster HD": {
+          "id": "box-gangster",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Gangster HD",
+            "BOX Gangster"
+          ]
+        },
+        "BOX Ghost HD": {
+          "id": "box-ghost",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Ghost HD",
+            "BOX Ghost"
+          ]
+        },
+        "BOX Hybrid HD": {
+          "id": "box-hybrid",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Hybrid HD",
+            "BOX Hybrid"
+          ]
+        },
+        "BOX Mayday HD": {
+          "id": "box-myday",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BOX Mayday HD",
+            "BOX Mayday HD"
+          ]
+        },
+        "BOX Memory HD": {
+          "id": "box-memory",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Memory HD",
+            "BOX Memory"
+          ]
+        },
+        "BOX Oscar HD": {
+          "id": "box-oscar",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Oscar HD",
+            "BOX Oscar"
+          ]
+        },
+        "BOX Serial HD": {
+          "id": "box-serial",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Serial HD",
+            "BOX Serial"
+          ]
+        },
+        "BOX Spy HD": {
+          "id": "box-spy",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Spy HD",
+            "BOX Spy"
+          ]
+        },
+        "BOX Western HD": {
+          "id": "box-western",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Western HD",
+            "BOX Western"
+          ]
+        },
+        "BOX Zombie HD": {
+          "id": "box-zombie",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "BOX Zombie HD",
+            "BOX Zombie"
+          ]
+        },
+        "CineMan HD": {
+          "id": "cineman",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "CineMan"
+          ]
+        },
+        "CineMan Marvel HD": {
+          "id": "cineman-marvel",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "CineMan Marvel"
+          ]
+        },
+        "CineMan MiniSeries HD": {
+          "id": "cineman-miniseries",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "CineMan MiniSeries"
+          ]
+        },
+        "CineMan Premium HD": {
+          "id": "cineman-premium",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "CineMan Premium"
+          ]
+        },
+        "CineMan TOP HD": {
+          "id": "cineman-top",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "CineMan Top"
+          ]
+        },
+        "CineMan VHS HD": {
+          "id": "cineman-vhs",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "CineMan VHS"
+          ]
+        },
+        "CineMan Дубляж СССР HD": {
+          "id": "cineman-dub-ssr",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Дубляж СССР"
+          ]
+        },
+        "CineMan Катастрофы HD": {
+          "id": "cineman-katastrofy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Катастрофы"
+          ]
+        },
+        "CineMan Комедийные сериалы HD": {
+          "id": "cineman-komseri",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Комедийные сериалы"
+          ]
+        },
+        "CineMan Криминальные Сериалы HD": {
+          "id": "cineman-gluhar",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Криминальные Сериалы"
+          ]
+        },
+        "CineMan Лесник HD": {
+          "id": "cineman-lesnik",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Лесник"
+          ]
+        },
+        "CineMan Ментовские войны HD": {
+          "id": "cineman-musw",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Ментовские Войны"
+          ]
+        },
+        "CineMan ПёС + ЛИХАЧ HD": {
+          "id": "cineman-pes",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan ПёС + Лихач"
+          ]
+        },
+        "CineMan Сваты HD": {
+          "id": "cineman-svaty",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Сваты"
+          ]
+        },
+        "CineMan Ужасы HD": {
+          "id": "cineman-uzhasy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Ужасы"
+          ]
+        },
+        "CineMan Фитнес HD": {
+          "id": "cineman-fitnes",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Фитнес"
+          ]
+        },
+        "continent-e": {
+          "id": "continent-e",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Continent E",
+            "Continent E HD"
+          ]
+        },
+        "d1hd": {
+          "id": "d1-dnepr",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "D1 [UA]",
+            "D1 (Днепр)",
+            "ТРК Регион"
+          ]
+        },
+        "dacha-hd": {
+          "id": "dacha",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Дача",
+            "Дача HD"
+          ]
+        },
+        "DetectiveJam": {
+          "id": "detectivejam",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "DetectiveJam",
+            "DetectiveJam HD",
+            "Detective Jam"
+          ]
+        },
+        "dim": {
+          "id": "dom",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дім",
+            "Дом"
+          ]
+        },
+        "dniprotv": {
+          "id": "dniprotv",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "ДнiпроTV",
+            "Днiпро TV"
+          ]
+        },
+        "eko-tb": {
+          "id": "eko-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ЕCO TV [UA]",
+            "Eco TV",
+            "Эко-ТВ"
+          ]
+        },
+        "English Class HD": {
+          "id": "english-class",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "English Class",
+            "English Class HD"
+          ]
+        },
+        "english-club-tv": {
+          "id": "english-club-tv",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "English Club TV",
+            "English Club",
+            "English Club TV HD"
+          ]
+        },
+        "enter-film": {
+          "id": "enter-film",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Enter-фiльм",
+            "Enter-фильм",
+            "Enter-фильм HD"
+          ]
+        },
+        "enter-film-hd": {
+          "id": "enter-film",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Enter-фiльм",
+            "Enter-фильм",
+            "Enter-фильм HD"
+          ]
+        },
+        "espreso-tv": {
+          "id": "espreso-tv",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Еспресо TV",
+            "Еспресо TV HD",
+            "Еспресо"
+          ]
+        },
+        "eu-music-hd": {
+          "id": "eu-music",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "EU.Music",
+            "EU.Music HD"
+          ]
+        },
+        "FAN HD": {
+          "id": "fanhd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FAN",
+            "FAN HD"
+          ]
+        },
+        "fashion-tv-hd": {
+          "id": "fashion-tv",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Fashion TV",
+            "Fashion TV HD"
+          ]
+        },
+        "fauna": {
+          "id": "fauna",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Фауна",
+            "Фауна HD"
+          ]
+        },
+        "FilmBox + festival HD": {
+          "id": "filmbox-arthouse",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FilmBox+ Festival",
+            "FilmBox+ Festival",
+            "FilmBox+ Festival International"
+          ]
+        },
+        "FILMUADRAMA HD UA": {
+          "id": "filmua-drama",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Film.Ua Drama",
+            "Film.Ua Drama HD"
+          ]
+        },
+        "FlixSnip": {
+          "id": "flixsnip",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "FlixSnip",
+            "FlixSnip HD"
+          ]
+        },
+        "france24": {
+          "id": "france-24",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "France 24",
+            "France 24 HD"
+          ]
+        },
+        "freedom": {
+          "id": "ua-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FreeДОМ [UA]",
+            "FreeДОМ",
+            "FreeDOM"
+          ]
+        },
+        "FREEДОМ HD UA": {
+          "id": "ua-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FreeДОМ [UA]",
+            "FreeДОМ",
+            "FreeDOM"
+          ]
+        },
+        "GoldLine Civilizations HD": {
+          "id": "goldline-civils",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Gold Line Civilizations",
+            "GL Civilizations"
+          ]
+        },
+        "GoldLine VHS HD": {
+          "id": "goldline-vhs",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Gold Line VHS",
+            "GL VHS"
+          ]
+        },
+        "GoldLine Детектив HD": {
+          "id": "goldline-detektiv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Gold Line Детектив",
+            "GL Детектив"
+          ]
+        },
+        "GoldLine Невский HD": {
+          "id": "goldline-nevski",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Gold Line Невский",
+            "GL Невский"
+          ]
+        },
+        "History 2 HD": {
+          "id": "h2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "H2",
+            "H2 HD",
+            "History2"
+          ]
+        },
+        "Hollywood HD": {
+          "id": "hollywood",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Hollywood"
+          ]
+        },
+        "inter": {
+          "id": "inter-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Iнтер",
+            "Iнтер HD",
+            "Iнтер"
+          ]
+        },
+        "inter-hd": {
+          "id": "inter-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Iнтер",
+            "Iнтер HD",
+            "Iнтер"
+          ]
+        },
+        "interplus": {
+          "id": "inter-plus-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Iнтер+ [UA]",
+            "Iнтер+ HD",
+            "Iнтер+"
+          ]
+        },
+        "interplus-hd": {
+          "id": "inter-plus-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Iнтер+ [UA]",
+            "Iнтер+ HD",
+            "Iнтер+"
+          ]
+        },
+        "k1": {
+          "id": "k1-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "К1 [UA]",
+            "К1",
+            "К1 HD"
+          ]
+        },
+        "k1-hd": {
+          "id": "k1-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "К1 [UA]",
+            "К1",
+            "К1 HD"
+          ]
+        },
+        "k2": {
+          "id": "k2-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "К2 [UA]",
+            "К2",
+            "К2 HD"
+          ]
+        },
+        "k2-hd": {
+          "id": "k2-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "К2 [UA]",
+            "К2",
+            "К2 HD"
+          ]
+        },
+        "karavan-tv": {
+          "id": "karavan-tv",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Караван ТВ",
+            "Караван ТВ HD"
+          ]
+        },
+        "Kernel TV Бумажный дом HD": {
+          "id": "kernel-bumdom",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kernel TV Бумажный дом"
+          ]
+        },
+        "Kernel TV Время HD": {
+          "id": "kernel-vremia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kernel TV Время"
+          ]
+        },
+        "Kernel TV Герой HD": {
+          "id": "kernel-geroj",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kernel TV Герой"
+          ]
+        },
+        "Kernel TV Доктор HD": {
+          "id": "kernel-doktor",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kernel TV Доктор"
+          ]
+        },
+        "Kernel TV Комедия HD": {
+          "id": "kernel-komedia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kernel TV Комедия"
+          ]
+        },
+        "Kernel TV Космос HD": {
+          "id": "kernel-kosmos",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kernel TV Космос"
+          ]
+        },
+        "Kernel TV Марвел vs DC HD": {
+          "id": "kernel-marveldc",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kernel TV Марвел vs DC"
+          ]
+        },
+        "Kernel TV Новинки HD": {
+          "id": "kernel-newmovies",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kernel TV Новинки"
+          ]
+        },
+        "Kernel TV Сваты HD": {
+          "id": "kernel-svaty",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kernel TV Сваты"
+          ]
+        },
+        "Kernel TV Счастливого нового года HD": {
+          "id": "kernel-hny",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kernel TV Счастливого нового года"
+          ]
+        },
+        "KinoLiving": {
+          "id": "kinoliving",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "KinoLiving",
+            "KinoLiving HD"
+          ]
+        },
+        "kinosweet": {
+          "id": "kinosweet",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Kinosweet",
+            "Kinosweet HD"
+          ]
+        },
+        "KIONХИТ HD": {
+          "id": "kion-xit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "KION Хит",
+            "KION Хит HD",
+            "КИОН Хит"
+          ]
+        },
+        "konkurent": {
+          "id": "konkurent-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Конкурент.Україна",
+            "Конкурент Україна"
+          ]
+        },
+        "konkurent_ua": {
+          "id": "konkurent-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Конкурент.Україна",
+            "Конкурент Україна"
+          ]
+        },
+        "kvartal_int": {
+          "id": "kvartal-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "RAZ 3",
+            "Квартал ТВ",
+            "Квартал"
+          ]
+        },
+        "lale": {
+          "id": "lale",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Lale [UA]",
+            "Lale",
+            "Lale HD"
+          ]
+        },
+        "mega-hd": {
+          "id": "mega-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Мега [UA]",
+            "Мега",
+            "Мега HD"
+          ]
+        },
+        "megogo-live-hd": {
+          "id": "megogo-live",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Megogo Music",
+            "Megogo Music HD",
+            "Megogo Live"
+          ]
+        },
+        "mi-ukraina": {
+          "id": "my-ukraina",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Ми - Україна",
+            "Ми - Україна HD"
+          ]
+        },
+        "mi-ukrainaplus": {
+          "id": "my-ukraina-plus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Ми - Україна+",
+            "Ми - Україна+ HD"
+          ]
+        },
+        "milady-tv": {
+          "id": "milady-television",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Milady Television",
+            "Milady TV"
+          ]
+        },
+        "MM 007 HD": {
+          "id": "minimax-007",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM 007 HD"
+          ]
+        },
+        "MM Celebrity HD": {
+          "id": "minimax-celebrity",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Celebrity HD"
+          ]
+        },
+        "MM Classic HD": {
+          "id": "minimax-classic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Classic HD"
+          ]
+        },
+        "MM Love HD": {
+          "id": "minimax-love",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Love HD"
+          ]
+        },
+        "MM NewFilm 1 HD": {
+          "id": "minimax-newfilm1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM NewFilm 1 HD"
+          ]
+        },
+        "MM NewFilm 2 HD": {
+          "id": "minimax-newfilm2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM NewFilm 2 HD"
+          ]
+        },
+        "MM NewFilm 3 HD": {
+          "id": "minimax-newfilm3",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM NewFilm 3 HD"
+          ]
+        },
+        "MM NewFilm RU HD": {
+          "id": "minimax-newfilmru",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM NewFilm RU HD"
+          ]
+        },
+        "MM OldSchool HD": {
+          "id": "minimax-oldschool",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM OldSchool HD"
+          ]
+        },
+        "MM Translation HD": {
+          "id": "minimax-translation",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Translation HD"
+          ]
+        },
+        "MM UFO HD": {
+          "id": "minimax-ufo",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM UFO HD"
+          ]
+        },
+        "MM USSR 1941-1945 HD": {
+          "id": "minimax-ussr-1941-1945",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM USSR 1941-1945 HD"
+          ]
+        },
+        "MM USSR Детектив HD": {
+          "id": "minimax-ussr-detektiv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM USSR Детектив HD"
+          ]
+        },
+        "MM USSR Драма HD": {
+          "id": "minimax-ussr-fantastika",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM USSR Драма HD"
+          ]
+        },
+        "MM USSR Комедия HD": {
+          "id": "minimax-ussr-komedija",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM USSR Комедия HD"
+          ]
+        },
+        "MM USSR Приключения HD": {
+          "id": "minimax-ussr-prikluchenija",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM USSR Приключения HD"
+          ]
+        },
+        "MM USSR Сказки HD": {
+          "id": "minimax-ussr-skazki",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM USSR Сказки HD"
+          ]
+        },
+        "MM Агата Кристи HD": {
+          "id": "minimax-agata",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Агата Кристи HD"
+          ]
+        },
+        "MM Боевик Classic HD": {
+          "id": "minimax-boevik_classic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Боевик Classic HD"
+          ]
+        },
+        "MM Боевик HD": {
+          "id": "minimax-boevik",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Боевик HD"
+          ]
+        },
+        "MM Вестерн HD": {
+          "id": "minimax-western",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Вестерн HD"
+          ]
+        },
+        "MM Воронины HD": {
+          "id": "minimax-voronini",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Воронины HD"
+          ]
+        },
+        "MM Грайндхаус HD": {
+          "id": "minimax-grindhouse",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Грайндхаус HD"
+          ]
+        },
+        "MM Драма HD": {
+          "id": "minimax-drama",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Драма HD"
+          ]
+        },
+        "MM Затмение HD": {
+          "id": "minimax-zatmenie",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Затмение HD"
+          ]
+        },
+        "MM Катастрофа HD": {
+          "id": "minimax-katastrofa",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Катастрофа HD"
+          ]
+        },
+        "MM Киберпанк HD": {
+          "id": "minimax-kiberpunk",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Киберпанк HD"
+          ]
+        },
+        "MM Кинофестиваль HD": {
+          "id": "minimax-kinofestival",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Кинофестиваль HD"
+          ]
+        },
+        "MM Комедия Classic HD": {
+          "id": "minimax-comedy_classic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Комедия Classic HD"
+          ]
+        },
+        "MM Комедия HD": {
+          "id": "minimax-comedy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Комедия HD"
+          ]
+        },
+        "MM Криминал HD": {
+          "id": "minimax-kriminal",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Криминал HD"
+          ]
+        },
+        "MM Крутые 90-е HD": {
+          "id": "minimax-krutie-90-e",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Крутые 90-е HD"
+          ]
+        },
+        "MM Кунг-Фу HD": {
+          "id": "minimax-kungfu",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Кунг-Фу HD"
+          ]
+        },
+        "MM Мифология HD": {
+          "id": "minimax-mifologija",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Мифология HD"
+          ]
+        },
+        "MM Нуар HD": {
+          "id": "minimax-nuar",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Нуар HD"
+          ]
+        },
+        "MM Погружение HD": {
+          "id": "minimax-pogrujenie",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Погружение HD"
+          ]
+        },
+        "MM Полицейский с Рублёвки HD": {
+          "id": "minimax-police",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Полицейский С Рублёвки HD"
+          ]
+        },
+        "MM Приключения HD": {
+          "id": "minimax-prikluchenija",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Приключения HD"
+          ]
+        },
+        "MM Сваты HD": {
+          "id": "minimax-svati",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Сваты HD"
+          ]
+        },
+        "MM Семейный 1 HD": {
+          "id": "minimax-family1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Семейный 1 HD"
+          ]
+        },
+        "MM Синематограф HD": {
+          "id": "minimax-sinematograf",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Синематограф HD"
+          ]
+        },
+        "MM Ситком 2.0 HD": {
+          "id": "minimax-sitkom20",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Ситком 2.0 HD"
+          ]
+        },
+        "MM Ситком HD": {
+          "id": "minimax-sitkom",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Ситком HD"
+          ]
+        },
+        "MM Скорость HD": {
+          "id": "minimax-skorost",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Скорость HD"
+          ]
+        },
+        "MM Спорт HD": {
+          "id": "minimax-sport",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Спорт HD"
+          ]
+        },
+        "MM Стивен Кинг HD": {
+          "id": "minimax-st-king",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Стивен Кинг HD"
+          ]
+        },
+        "MM Супергерои HD": {
+          "id": "minimax-supergeroi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Супергерои HD"
+          ]
+        },
+        "MM Триллер HD": {
+          "id": "minimax-triller",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Триллер HD"
+          ]
+        },
+        "MM Ужастик HD": {
+          "id": "minimax-ujastik",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Ужастик HD"
+          ]
+        },
+        "MM Ужасы Classic HD": {
+          "id": "minimax-ujasi-classic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Ужасы Classic HD"
+          ]
+        },
+        "MM Ужасы HD": {
+          "id": "minimax-ujasi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Ужасы HD"
+          ]
+        },
+        "MM Фантастика HD": {
+          "id": "minimax-fantastika",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Фантастика HD"
+          ]
+        },
+        "MM Фобия HD": {
+          "id": "minimax-fobija",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MM Фобия HD"
+          ]
+        },
+        "MS CRIME HD": {
+          "id": "minimax-ms-crime",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MS Crime HD"
+          ]
+        },
+        "MS PRISONS HD": {
+          "id": "minimax-ms-prisons",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MS Prisons HD"
+          ]
+        },
+        "MS YOUNG BLOOD HD": {
+          "id": "minimax-ms-young-blood",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "MS Young Blood HD"
+          ]
+        },
+        "nadiya": {
+          "id": "nadia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Надія",
+            "Надія HD"
+          ]
+        },
+        "nashe-music-hd": {
+          "id": "nashe-music-hd",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "#НАШЕ music",
+            "#НАШЕ music HD",
+            "#НАШЕ"
+          ]
+        },
+        "nashe-retro": {
+          "id": "nashe-retro",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "НАШЕ Ретро",
+            "НАШЕ Ретро HD"
+          ]
+        },
+        "nashe-ulyublene-kino-ua": {
+          "id": "nashe-lubimoe-kino-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kinogrande [UA]",
+            "Kinogrande",
+            "Kinogrande HD"
+          ]
+        },
+        "nastoyaschee-vremya-hd": {
+          "id": "nastoyaschee-vremia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Настоящее время",
+            "Настоящее время HD"
+          ]
+        },
+        "nauka": {
+          "id": "nauka",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Наука [UA]",
+            "Наука HD [UA]"
+          ]
+        },
+        "niki-junior": {
+          "id": "niki-junior",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Niki Junior [UA]",
+            "Niki Junior"
+          ]
+        },
+        "niki-kids": {
+          "id": "niki-kids",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Niki Kids [UA]",
+            "Niki Kids"
+          ]
+        },
+        "ntn": {
+          "id": "ntn-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "НТН [UA]",
+            "НТН",
+            "НТН HD"
+          ]
+        },
+        "ntn-hd": {
+          "id": "ntn-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "НТН [UA]",
+            "НТН",
+            "НТН HD"
+          ]
+        },
+        "oce-hd": {
+          "id": "otse",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Оце [UA]",
+            "Оце",
+            "Оце HD"
+          ]
+        },
+        "otb-galichina": {
+          "id": "otb-galychyna",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ОТБ Галичина",
+            "Галичина"
+          ]
+        },
+        "pershiy-zahidniy": {
+          "id": "pershy-zaxidny",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Перший Західний",
+            "Львів-ТБ"
+          ]
+        },
+        "Plan B HD": {
+          "id": "plan-b",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Plan B",
+            "Plan B HD",
+            "Plan_B"
+          ]
+        },
+        "plyus-plyus": {
+          "id": "plusplus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ПлюсПлюс",
+            "Плюс Плюс"
+          ]
+        },
+        "plyus-plyus-hd": {
+          "id": "plusplus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ПлюсПлюс",
+            "Плюс Плюс"
+          ]
+        },
+        "pryamiy-hd": {
+          "id": "priamyj",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Прямий",
+            "Прямий HD"
+          ]
+        },
+        "rada": {
+          "id": "rada-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Рада",
+            "Рада HD"
+          ]
+        },
+        "radio_promin": {
+          "id": "ukraine-radio2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "УР2 (Промінь)",
+            "УР2",
+            "Українське радіо 2"
+          ]
+        },
+        "rai": {
+          "id": "rai-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "РАІ (Ивано-Франковск)",
+            "РАІ"
+          ]
+        },
+        "RAZ 3 UA": {
+          "id": "kvartal-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "RAZ 3",
+            "Квартал ТВ",
+            "Квартал"
+          ]
+        },
+        "RELAX.cz": {
+          "id": "relax-cz",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Relax [CZ]",
+            "Relax TV [CZ]",
+            "Relax TV HD [CZ]"
+          ]
+        },
+        "ribalka-hd": {
+          "id": "rybalka",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Рыбалка",
+            "Рибалка"
+          ]
+        },
+        "Scream HD": {
+          "id": "scream",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Scream",
+            "Scream HD"
+          ]
+        },
+        "setanta-ukraine": {
+          "id": "setanta-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Setanta [UA]",
+            "Setanta Украина",
+            "Сетанта Украина"
+          ]
+        },
+        "setanta-ukraine-hd": {
+          "id": "setanta-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Setanta [UA]",
+            "Setanta Украина",
+            "Сетанта Украина"
+          ]
+        },
+        "setantaplus-ukraine-hd": {
+          "id": "setanta-plus-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Setanta+ [UA]",
+            "Setanta+ Украина",
+            "Сетанта+ Украина"
+          ]
+        },
+        "SHOT TV": {
+          "id": "shot-tv",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Shot TV",
+            "Shot TV HD",
+            "Эгоист ТВ"
+          ]
+        },
+        "sonce": {
+          "id": "sonce-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Сонце [UA]",
+            "Сонце"
+          ]
+        },
+        "Sport 1 UA": {
+          "id": "sport1-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Спорт 1 [UA]",
+            "Спорт 1 Україна"
+          ]
+        },
+        "Sport 2 UA": {
+          "id": "sport2-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Спорт 2 [UA]",
+            "Спорт 2 Україна"
+          ]
+        },
+        "Star Cinema HD": {
+          "id": "star-cinema-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Star Cinema [UA]"
+          ]
+        },
+        "Star Cinema HD UA": {
+          "id": "star-cinema-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Star Cinema [UA]"
+          ]
+        },
+        "START Air HD": {
+          "id": "start-air",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Start Air",
+            "Start Air HD"
+          ]
+        },
+        "START World HD": {
+          "id": "start-world",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Start World",
+            "Start World HD"
+          ]
+        },
+        "Sumiko HD": {
+          "id": "sumiko",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Sumiko",
+            "Sumiko HD"
+          ]
+        },
+        "super_plus": {
+          "id": "superplus",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Super+",
+            "Super+ HD"
+          ]
+        },
+        "Suspense HD": {
+          "id": "suspense",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "9-1-1",
+            "9-1-1 HD",
+            "Suspense"
+          ]
+        },
+        "suspilne-cherkasi": {
+          "id": "ua-cerkasy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Черкаси",
+            "UA:Черкаси",
+            "UA: Черкаси"
+          ]
+        },
+        "suspilne-chernigiv": {
+          "id": "ua-chernihiv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Чернігів",
+            "UA:Чернігів",
+            "UA:Чернигов"
+          ]
+        },
+        "suspilne-chernivtsi": {
+          "id": "ua-bukovyna",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Чернівці",
+            "UA:Буковина",
+            "UA: Буковина"
+          ]
+        },
+        "suspilne-dnipro": {
+          "id": "51kanal",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Дніпро",
+            "UA:Дніпро",
+            "UA: Дніпро"
+          ]
+        },
+        "suspilne-donbas": {
+          "id": "ua-donbas",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Донбас",
+            "UA:Донбас",
+            "UA:Донбасс"
+          ]
+        },
+        "suspilne-harkiv": {
+          "id": "ua-xarkiv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Харків",
+            "UA:Харків",
+            "UA: Харків"
+          ]
+        },
+        "suspilne-herson": {
+          "id": "ua-xerson",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Херсон",
+            "UA:Херсон",
+            "UA: Херсон"
+          ]
+        },
+        "suspilne-hmelnickiy": {
+          "id": "ua-podilla",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Хмельницький",
+            "UA:Поділля",
+            "UA: Поділля"
+          ]
+        },
+        "suspilne-ivano-frankivsk": {
+          "id": "ua-karpaty",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Івано-Франківськ",
+            "UA:Карпати",
+            "UA: Карпати"
+          ]
+        },
+        "suspilne-kiiv": {
+          "id": "ua-kyiv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Київ",
+            "UA:Київ",
+            "UA: Київ"
+          ]
+        },
+        "suspilne-krim": {
+          "id": "ua-krym",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Крим",
+            "UA:Крим",
+            "UA:Крым"
+          ]
+        },
+        "suspilne-kropivnickiy": {
+          "id": "ua-kropyvnycky",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Кропивницький",
+            "UA:Кропивницький",
+            "UA: Кропивницький"
+          ]
+        },
+        "suspilne-luck": {
+          "id": "ua-volyn",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Луцьк",
+            "UA:Волинь",
+            "UA: Волинь"
+          ]
+        },
+        "suspilne-lviv": {
+          "id": "ua-lviv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Львів",
+            "UA:Львів",
+            "UA: Львів"
+          ]
+        },
+        "suspilne-mikolaiv": {
+          "id": "ua-mykolaiv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Миколаїв",
+            "UA:Миколаїв",
+            "UA: Миколаїв"
+          ]
+        },
+        "suspilne-odesa": {
+          "id": "ua-odesa",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Одеса",
+            "UA:Одеса",
+            "UA:Одесса"
+          ]
+        },
+        "suspilne-poltava": {
+          "id": "ua-poltava",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Полтава",
+            "UA:Полтава",
+            "UA: Полтава"
+          ]
+        },
+        "suspilne-rivne": {
+          "id": "ua-rivne",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Рівне",
+            "UA:Рівне",
+            "UA: Рівне"
+          ]
+        },
+        "suspilne-sport": {
+          "id": "suspilne-sport-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Суспільне Спорт [UA]",
+            "Суспільне Спорт"
+          ]
+        },
+        "suspilne-sumi": {
+          "id": "ua-sumy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Суми",
+            "UA:Суми",
+            "UA: Суми"
+          ]
+        },
+        "suspilne-tb": {
+          "id": "ua-pershy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Перший",
+            "UA:Перший",
+            "UA: Перший"
+          ]
+        },
+        "suspilne-ternopil": {
+          "id": "ua-ternopil",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Тернопіль",
+            "UA:Тернопіль",
+            "UA: Тернопіль"
+          ]
+        },
+        "suspilne-uzhgorod": {
+          "id": "ua-zakarpattia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Ужгород",
+            "UA:Закарпаття",
+            "UA: Закарпаття"
+          ]
+        },
+        "suspilne-vinnicya": {
+          "id": "ua-vynnyca",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Вінниця",
+            "UA:Вінниця",
+            "UA: Вінниця"
+          ]
+        },
+        "suspilne-zaporizhzhya": {
+          "id": "ua-zaporizhzha",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Запоріжжя",
+            "UA:Запоріжжя",
+            "UA: Запоріжжя"
+          ]
+        },
+        "suspilne-zhitomir": {
+          "id": "ua-zhitomir",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Житомир",
+            "UA:Житомир",
+            "UA: Житомир"
+          ]
+        },
+        "svarozhichi": {
+          "id": "svarozhichi",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "Сварожичи",
+            "Сварожичи HD"
+          ]
+        },
+        "svit_plus": {
+          "id": "svit-plus-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Світ+ [UA]",
+            "Світ+",
+            "Світ+ HD"
+          ]
+        },
+        "svitlo-hd": {
+          "id": "epoque",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Світло [UA]",
+            "Світло",
+            "Epoque"
+          ]
+        },
+        "tet": {
+          "id": "tet-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "ТЕТ [UA]",
+            "ТЕТ",
+            "TET"
+          ]
+        },
+        "tet-hd": {
+          "id": "tet-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "ТЕТ [UA]",
+            "ТЕТ",
+            "TET"
+          ]
+        },
+        "The Explorers": {
+          "id": "the-explorers",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "The Explorers",
+            "The Explorers HD"
+          ]
+        },
+        "TLC": {
+          "id": "tlc",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "TLC",
+            "TLC HD"
+          ]
+        },
+        "tlc-hd": {
+          "id": "tlc",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "TLC",
+            "TLC HD"
+          ]
+        },
+        "Trash HD": {
+          "id": "trashtv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Trash",
+            "Trash TV",
+            "Trash HD"
+          ]
+        },
+        "Travel Channel": {
+          "id": "travel-channel",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Travel Channel",
+            "Travel Channel HD",
+            "Travel Channel Europe"
+          ]
+        },
+        "Travel Channel HD": {
+          "id": "travel-channel",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Travel Channel",
+            "Travel Channel HD",
+            "Travel Channel Europe"
+          ]
+        },
+        "Travel+Adventure HD": {
+          "id": "travel-adventure",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Travel+Adventure",
+            "Travel+Adventure HD"
+          ]
+        },
+        "travelchannel": {
+          "id": "travel-channel",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Travel Channel",
+            "Travel Channel HD",
+            "Travel Channel Europe"
+          ]
+        },
+        "trofey-hd": {
+          "id": "trofey",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Трофей",
+            "Трофей HD"
+          ]
+        },
+        "TV XXI": {
+          "id": "tvxxi",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "TV21",
+            "TV XXI",
+            "TV XXI (TV21)"
+          ]
+        },
+        "tva": {
+          "id": "tva-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "TVA [UA]",
+            "ТВА",
+            "TVA"
+          ]
+        },
+        "ua-kultura": {
+          "id": "kultura-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Суспільне Культура",
+            "UA:Культура",
+            "UA: Культура"
+          ]
+        },
+        "unian": {
+          "id": "unian-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "УНІАН Серіал",
+            "Унiан",
+            "Униан"
+          ]
+        },
+        "unian-hd": {
+          "id": "unian-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "УНІАН Серіал",
+            "Унiан",
+            "Униан"
+          ]
+        },
+        "upl-tv-hd": {
+          "id": "upltv",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "UPL.TV",
+            "УПЛ ТВ",
+            "UPL.TV HD"
+          ]
+        },
+        "utravel": {
+          "id": "utravel",
+          "method": "exact",
+          "confidence": 1.0,
+          "guideNames": [
+            "UTravel",
+            "UTravel HD"
+          ]
+        },
+        "VHS-ка HD": {
+          "id": "vhs-ka",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "VHS-ка",
+            "VHS-ка HD"
+          ]
+        },
+        "viasat_action": {
+          "id": "tv1000-action-cee",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Viasat Kino Action",
+            "Viasat Kino Action HD",
+            "TV1000 Action CEE"
+          ]
+        },
+        "viasat_comedy": {
+          "id": "vip-comedy-cee",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Viasat Kino Comedy",
+            "Viasat Kino Comedy HD",
+            "ViP Comedy CEE"
+          ]
+        },
+        "viasat_kino": {
+          "id": "tv1000-cee",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Viasat Kino",
+            "Viasat Kino HD",
+            "TV1000 CEE"
+          ]
+        },
+        "viasat_world": {
+          "id": "tv1000-worldkino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Viasat Kino World",
+            "Viasat Kino World HD",
+            "TV1000 World Kino"
+          ]
+        },
+        "viju Explore HD": {
+          "id": "viasat-explore",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju Explore",
+            "viju Explore HD",
+            "Viasat Explore"
+          ]
+        },
+        "viju History HD": {
+          "id": "viasat-history",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju History",
+            "viju History HD",
+            "Viasat History"
+          ]
+        },
+        "viju Nature HD": {
+          "id": "viasat-nature",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju Nature",
+            "viju Nature HD",
+            "Viasat Nature"
+          ]
+        },
+        "viju TV1000 action HD": {
+          "id": "tv1000-action",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000 Action",
+            "viju TV1000 Action HD",
+            "TV1000 Action East"
+          ]
+        },
+        "viju TV1000 HD": {
+          "id": "tv1000",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000",
+            "viju TV1000 HD",
+            "TV1000 East"
+          ]
+        },
+        "viju TV1000 новелла HD": {
+          "id": "viju-tv1000-novella",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000 Новелла",
+            "viju TV1000 Новелла HD",
+            "viju TV1000 Novella"
+          ]
+        },
+        "viju TV1000 русское HD": {
+          "id": "tv1000-russkoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000 Русское",
+            "viju TV1000 Русское HD",
+            "viju TV1000 Русское кино"
+          ]
+        },
+        "viju+ Comedy HD": {
+          "id": "vip-comedy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Comedy",
+            "viju+ Comedy HD",
+            "VIP Comedy HD"
+          ]
+        },
+        "viju+ Megahit HD": {
+          "id": "vip-megahit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Megahit",
+            "viju+ Megahit HD",
+            "VIP Megahit HD"
+          ]
+        },
+        "viju+ Premiere HD": {
+          "id": "vip-premiere",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Premiere",
+            "viju+ Premiere HD",
+            "VIP Premiere"
+          ]
+        },
+        "viju+ Serial HD": {
+          "id": "vip-serial",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Serial",
+            "viju+ Serial HD",
+            "VIP Serial"
+          ]
+        },
+        "zoom": {
+          "id": "zoom-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Zoom [UA]",
+            "Zoom",
+            "Zoom HD"
+          ]
+        },
+        "Zoom HD UA": {
+          "id": "zoom-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Zoom [UA]",
+            "Zoom",
+            "Zoom HD"
+          ]
+        },
+        "zoom-hd": {
+          "id": "zoom-ua",
+          "method": "normalized_id",
+          "confidence": 0.9,
+          "guideNames": [
+            "Zoom [UA]",
+            "Zoom",
+            "Zoom HD"
+          ]
+        },
+        "Авто Плюс": {
+          "id": "avto-plus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Авто Плюс",
+            "Авто Плюс HD",
+            "Авто+"
+          ]
+        },
+        "Блокбастер HD": {
+          "id": "blokbaster-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Блокбастер HD"
+          ]
+        },
+        "БОБЁР": {
+          "id": "bobior",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Бобёр",
+            "Бобер",
+            "Бобер HD"
+          ]
+        },
+        "Дикая охота HD": {
+          "id": "dikaya-oxota-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дикая охота",
+            "Дикая охота HD"
+          ]
+        },
+        "Дикий": {
+          "id": "dikiy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дикий",
+            "Дикий HD"
+          ]
+        },
+        "Доктор": {
+          "id": "doktor",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Доктор",
+            "Доктор HD"
+          ]
+        },
+        "Дом Кино": {
+          "id": "domkino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дом кино"
+          ]
+        },
+        "Дом Кино Премиум HD": {
+          "id": "domkino-premium",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дом кино Премиум",
+            "Дом кино Премиум HD"
+          ]
+        },
+        "Домашние животные": {
+          "id": "domashnie-zhivotnye",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Домашние животные",
+            "Домашние животные HD"
+          ]
+        },
+        "Дорама HD": {
+          "id": "dorama",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дорама",
+            "Дорама HD"
+          ]
+        },
+        "Душевное HD": {
+          "id": "dushevnoe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Душевное",
+            "Душевное SD",
+            "Наш кинороман"
+          ]
+        },
+        "ДІМ HD UA": {
+          "id": "dom",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дім",
+            "Дом"
+          ]
+        },
+        "Еврокино": {
+          "id": "evrokino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Еврокино",
+            "Еврокино HD"
+          ]
+        },
+        "ЕДА": {
+          "id": "eda",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Еда"
+          ]
+        },
+        "Еспресо HD UA": {
+          "id": "espreso-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Еспресо TV",
+            "Еспресо TV HD",
+            "Еспресо"
+          ]
+        },
+        "Здоровое ТВ": {
+          "id": "zdorovoe-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Здоровое ТВ",
+            "Здоровое ТВ HD"
+          ]
+        },
+        "Иллюзион+": {
+          "id": "illuzion-plus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Иллюзион+",
+            "Иллюзион +",
+            "Иллюзион + HD"
+          ]
+        },
+        "ИНДИЙСКОЕ КИНО": {
+          "id": "indiyskoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Индийское кино",
+            "Индийское кино HD"
+          ]
+        },
+        "Индия": {
+          "id": "zee-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Индия",
+            "Индия РВ",
+            "Zee-TV"
+          ]
+        },
+        "К1 HD UA": {
+          "id": "k1-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "К1 [UA]",
+            "К1",
+            "К1 HD"
+          ]
+        },
+        "К2 HD UA": {
+          "id": "k2-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "К2 [UA]",
+            "К2",
+            "К2 HD"
+          ]
+        },
+        "Камеди HD": {
+          "id": "kamedi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Камеди",
+            "Камеди HD"
+          ]
+        },
+        "КИНЕКО": {
+          "id": "kineko",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинеко",
+            "Кинеко HD"
+          ]
+        },
+        "КИНЕКО HD": {
+          "id": "kineko",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинеко",
+            "Кинеко HD"
+          ]
+        },
+        "Кино ТВ": {
+          "id": "kino-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноТВ",
+            "КиноТВ HD",
+            "Кино ТВ"
+          ]
+        },
+        "КИНОКОМЕДИЯ": {
+          "id": "kinokomedia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинокомедия",
+            "Кинокомедия HD"
+          ]
+        },
+        "КИНОКУЛЬТ HD": {
+          "id": "kinokult",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноКульт",
+            "КиноКульт HD"
+          ]
+        },
+        "КИНОМИКС": {
+          "id": "kinomiks",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноМикс",
+            "КиноМикс HD"
+          ]
+        },
+        "Кинопоказ": {
+          "id": "kinopokaz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинопоказ",
+            "Кинопоказ SD"
+          ]
+        },
+        "КИНОПРЕМЬЕРА": {
+          "id": "kinopremiera-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинопремьера",
+            "Кинопремьера HD"
+          ]
+        },
+        "КИНОСВИДАНИЕ": {
+          "id": "kinosvidanie",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киносвидание",
+            "Киносвидание HD"
+          ]
+        },
+        "КИНОСЕМЬЯ": {
+          "id": "kinosemiya",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киносемья",
+            "Киносемья HD"
+          ]
+        },
+        "КИНОСЕРИЯ": {
+          "id": "kinoseria",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киносерия",
+            "Киносерия HD",
+            "МногоТВ"
+          ]
+        },
+        "КИНОУЖАС": {
+          "id": "kinouzhas",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киноужас",
+            "Киноужас HD"
+          ]
+        },
+        "КИНОХИТ": {
+          "id": "kinoxit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинохит",
+            "Кинохит HD"
+          ]
+        },
+        "Классика Кино": {
+          "id": "klassika-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Классика Кино",
+            "Классика Кино HD"
+          ]
+        },
+        "Комедийное HD": {
+          "id": "komedijnoe-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Комедийное HD"
+          ]
+        },
+        "Комедия": {
+          "id": "russkaya-komedia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русская комедия",
+            "Комедия",
+            "Комедия HD"
+          ]
+        },
+        "Красная Линия": {
+          "id": "krasnaya-linia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Красная линия",
+            "Красная линия HD"
+          ]
+        },
+        "Лавстори HD": {
+          "id": "lavstori-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Лавстори HD"
+          ]
+        },
+        "Любимое HD": {
+          "id": "nashe-lubimoe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Любимое",
+            "Любимое SD",
+            "Наше любимое"
+          ]
+        },
+        "Любимое кино HD": {
+          "id": "lubimoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Любимое кино",
+            "Любимое кино HD",
+            "РТВ - Любимое кино"
+          ]
+        },
+        "Мега HD UA": {
+          "id": "mega-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мега [UA]",
+            "Мега",
+            "Мега HD"
+          ]
+        },
+        "Мир сериала HD": {
+          "id": "mir-seriala",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мир сериала",
+            "Мир сериала HD"
+          ]
+        },
+        "Мосфильм. Золотая коллекция": {
+          "id": "mosfilm",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мосфильм. Золотая коллекция",
+            "Мосфильм. Золотая коллекция HD"
+          ]
+        },
+        "Моя Планета": {
+          "id": "moya-planeta",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Моя Планета",
+            "Моя Планета HD",
+            "Планета HD"
+          ]
+        },
+        "МУЖСКОЕ КИНО": {
+          "id": "muzhskoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мужское кино",
+            "Мужское кино HD"
+          ]
+        },
+        "Нано HD": {
+          "id": "nano-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Нано",
+            "Нано ТВ"
+          ]
+        },
+        "Наука": {
+          "id": "nauka",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наука [UA]",
+            "Наука HD [UA]"
+          ]
+        },
+        "Наш Кинопоказ HD": {
+          "id": "nash-kinopokaz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наш Кинопоказ"
+          ]
+        },
+        "Наше Мужское HD": {
+          "id": "nashe-muzhskoe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наше Мужское",
+            "Наше Мужское"
+          ]
+        },
+        "НАШЕ НОВОЕ КИНО": {
+          "id": "nashe-novoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наше новое кино",
+            "Наше новое кино HD"
+          ]
+        },
+        "НСТ": {
+          "id": "nst",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "НСТ",
+            "НСТ HD",
+            "НСТ Страшное"
+          ]
+        },
+        "НТН HD UA": {
+          "id": "ntn-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "НТН [UA]",
+            "НТН",
+            "НТН HD"
+          ]
+        },
+        "Остросюжетное HD": {
+          "id": "ostrosiuzhetnoe-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Остросюжетное HD"
+          ]
+        },
+        "Охота и Рыбалка": {
+          "id": "oxota-i-rybalka",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Охота и рыбалка",
+            "Охота и рыбалка HD"
+          ]
+        },
+        "Охотник и рыболов HD": {
+          "id": "oxotnik-i-rybolov-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Охотник и рыболов HD"
+          ]
+        },
+        "ОЦЕ UA": {
+          "id": "otse",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Оце [UA]",
+            "Оце",
+            "Оце HD"
+          ]
+        },
+        "Перший HD UA": {
+          "id": "ua-pershy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Перший",
+            "UA:Перший",
+            "UA: Перший"
+          ]
+        },
+        "ПОБЕДА": {
+          "id": "pobeda",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Победа",
+            "Победа HD"
+          ]
+        },
+        "Премиальное HD": {
+          "id": "premialnoe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Премиальное",
+            "Премиальное SD"
+          ]
+        },
+        "Про Любовь HD": {
+          "id": "pro-lyubov",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Про Любовь",
+            "Про Любовь HD"
+          ]
+        },
+        "Прямий HD UA": {
+          "id": "priamyj",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Прямий",
+            "Прямий HD"
+          ]
+        },
+        "Рада HD UA": {
+          "id": "rada-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Рада",
+            "Рада HD"
+          ]
+        },
+        "РОДНОЕ КИНО": {
+          "id": "rodnoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Родное кино",
+            "Родное кино HD"
+          ]
+        },
+        "Романтичное HD": {
+          "id": "romantichnoe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Романтичное",
+            "Романтичное SD"
+          ]
+        },
+        "Русский бестселлер": {
+          "id": "russky-bestseller",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русский бестселлер",
+            "Русский бестселлер HD"
+          ]
+        },
+        "Русский детектив": {
+          "id": "russky-detektiv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русский детектив",
+            "Русский детектив HD"
+          ]
+        },
+        "Русский Иллюзион": {
+          "id": "russky-illuzion",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русский иллюзион",
+            "Русский иллюзион HD"
+          ]
+        },
+        "Русский роман": {
+          "id": "russky-roman",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русский роман",
+            "Русский роман HD"
+          ]
+        },
+        "САПФИР HD": {
+          "id": "sapfir",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Сапфир",
+            "Сапфир HD"
+          ]
+        },
+        "Совершенно Секретно": {
+          "id": "sovsek",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Совершенно секретно",
+            "Top Secret",
+            "Top Secret HD"
+          ]
+        },
+        "Советская киноклассика HD": {
+          "id": "sov-kinklass",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Советская киноклассика"
+          ]
+        },
+        "Страшное HD": {
+          "id": "strashnoe-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Страшное HD",
+            "Страшное-HD"
+          ]
+        },
+        "Суспільне Культура UA": {
+          "id": "kultura-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Культура",
+            "UA:Культура",
+            "UA: Культура"
+          ]
+        },
+        "Суспільне Спорт HD UA": {
+          "id": "suspilne-sport-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Спорт [UA]",
+            "Суспільне Спорт"
+          ]
+        },
+        "Т24": {
+          "id": "texno-24",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Т24",
+            "Т24 HD",
+            "24 Техно"
+          ]
+        },
+        "ТЕТ HD UA": {
+          "id": "tet-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ТЕТ [UA]",
+            "ТЕТ",
+            "TET"
+          ]
+        },
+        "Усадьба": {
+          "id": "usadba",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Усадьба",
+            "Усадьба HD"
+          ]
+        },
+        "Феникс+ Кино": {
+          "id": "feniks-plus-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Феникс+ Кино",
+            "Феникс+Кино",
+            "Феникс+ Кино HD"
+          ]
+        },
+        "Хит HD": {
+          "id": "khit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Хит",
+            "Хит SD"
+          ]
+        },
+        "Шокирующее HD": {
+          "id": "shokiruyushchee-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Шокирующее HD"
+          ]
+        }
+      },
+      "names": {
+        ".red HD": {
+          "id": "sony-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            ".red",
+            ".red HD",
+            "Sony ТВ HD"
+          ]
+        },
+        "1+1 International": {
+          "id": "1plus1-int",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "1+1 International",
+            "1+1 Int",
+            "1+1 International HD"
+          ]
+        },
+        "1+1 Марафон": {
+          "id": "1plus1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "1+1",
+            "1+1 HD",
+            "1+1 Марафон"
+          ]
+        },
+        "1+1 Україна": {
+          "id": "1plus1-ukraina",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "1+1 Україна",
+            "1+1 Україна HD"
+          ]
+        },
+        "1+1 Україна (UA)": {
+          "id": "1plus1-ukraina",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "1+1 Україна",
+            "1+1 Україна HD"
+          ]
+        },
+        "1-auto HD": {
+          "id": "1auto",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Перший автомобільний",
+            "Первый автомобильный",
+            "1 автомобильный"
+          ]
+        },
+        "2+2 HD": {
+          "id": "2plus2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "2+2 [UA]",
+            "2+2",
+            "2+2 HD"
+          ]
+        },
+        "24 Канал": {
+          "id": "24news-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "24 [UA]",
+            "24 Канал",
+            "Телеканал новостей 24"
+          ]
+        },
+        "24_NEWS HD": {
+          "id": "24news-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "24 [UA]",
+            "24 Канал",
+            "Телеканал новостей 24"
+          ]
+        },
+        "2x2": {
+          "id": "2na2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "2x2",
+            "2x2 HD",
+            "2 x 2"
+          ]
+        },
+        "36.6 HD": {
+          "id": "36-6-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "36,6 TV",
+            "36.6 TV",
+            "36,6 HD"
+          ]
+        },
+        "4ever Cinema HD": {
+          "id": "4ever-cinema",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "4ever Cinema",
+            "4ever Cinema HD"
+          ]
+        },
+        "4ever Drama HD": {
+          "id": "4ever-drama",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "4ever Drama",
+            "4ever Drama HD"
+          ]
+        },
+        "4ever Theater HD": {
+          "id": "4ever-theater",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "4ever Theater",
+            "4ever Theater HD"
+          ]
+        },
+        "5 Канал": {
+          "id": "5kanal-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "5 канал [UA]",
+            "5 канал HD [UA]",
+            "5 канал (Україна)"
+          ]
+        },
+        "6 SOTOK HD": {
+          "id": "6sotok",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "6 соток",
+            "6 соток HD"
+          ]
+        },
+        "8 Канал": {
+          "id": "pro-vsio",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "8 канал [UA]",
+            "Pro Всё",
+            "Pro Всё HD"
+          ]
+        },
+        "A1": {
+          "id": "amedia1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Amedia 1",
+            "A1",
+            "А1 HD"
+          ]
+        },
+        "A1 HD": {
+          "id": "amedia1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Amedia 1",
+            "A1",
+            "А1 HD"
+          ]
+        },
+        "A2": {
+          "id": "amedia2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Amedia 2",
+            "А2",
+            "A2"
+          ]
+        },
+        "A2 HD": {
+          "id": "amedia2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Amedia 2",
+            "А2",
+            "A2"
+          ]
+        },
+        "Amedia hit HD": {
+          "id": "amedia-hit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Amedia Hit",
+            "Amedia Hit HD",
+            "A HOME OF HBO 1"
+          ]
+        },
+        "Amedia Premium": {
+          "id": "amedia-premium",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Amedia Premium",
+            "Amedia Premium HD",
+            "A HOME OF HBO 2"
+          ]
+        },
+        "Amedia Premium HD": {
+          "id": "amedia-premium",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Amedia Premium",
+            "Amedia Premium HD",
+            "A HOME OF HBO 2"
+          ]
+        },
+        "amedia1": {
+          "id": "amedia1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Amedia 1",
+            "A1",
+            "А1 HD"
+          ]
+        },
+        "Ani": {
+          "id": "ani",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Ani",
+            "Ani HD"
+          ]
+        },
+        "Apostrof HD": {
+          "id": "apostrof",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Апостроф TV",
+            "Апостроф ТВ",
+            "Апостроф"
+          ]
+        },
+        "arirang": {
+          "id": "arirang",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Arirang",
+            "Arirang HD"
+          ]
+        },
+        "ATR HD": {
+          "id": "atr-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ATR [UA]",
+            "ATR",
+            "ATR HD"
+          ]
+        },
+        "Avto24": {
+          "id": "avto24",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Авто24",
+            "Авто 24",
+            "Авто24 HD"
+          ]
+        },
+        "bbc": {
+          "id": "bbc",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BBC",
+            "BBC HD",
+            "BBC World News"
+          ]
+        },
+        "BCU Action HD": {
+          "id": "bcu-action",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Action HD",
+            "BCU Action HDR"
+          ]
+        },
+        "BCU Catastrophe HD": {
+          "id": "bcu-catastrophe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Catastrophe HD",
+            "BCU Catastrophe"
+          ]
+        },
+        "BCU Cinema HD": {
+          "id": "bcu-cinema",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Cinema HD",
+            "BCU Cinema",
+            "BCU Cinema HDR"
+          ]
+        },
+        "BCU Comedy HD": {
+          "id": "bcu-comedy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Comedy HD",
+            "BCU Comedy",
+            "BCU Comedy HDR"
+          ]
+        },
+        "BCU Fantastic HD": {
+          "id": "bcu-fantastic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Fantastic HD",
+            "BCU Fantastic",
+            "BCU Fantastic HDR"
+          ]
+        },
+        "BCU FilMystic HD": {
+          "id": "bcu-filmystic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU FilMystic HD",
+            "BCU FilMystic HDR",
+            "FilMystic TV"
+          ]
+        },
+        "BCU History HD": {
+          "id": "bcu-history",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU History HD",
+            "BCU History"
+          ]
+        },
+        "BCU Kinorating HD": {
+          "id": "bcu-kinorating",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Kinorating HD",
+            "BCU Kinorating"
+          ]
+        },
+        "BCU Marvel": {
+          "id": "bcu-marvel",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Marvel HD",
+            "BCU Marvel DC",
+            "BCU Marvel"
+          ]
+        },
+        "BCU Premiere HD": {
+          "id": "bcu-premiere",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Premiere HD",
+            "BCU Premiere",
+            "BCU Premiere HDR"
+          ]
+        },
+        "BCU Premiere Ultra 4K": {
+          "id": "bcu-premiere-4k",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Premiere Ultra 4K"
+          ]
+        },
+        "BCU Romantic HD": {
+          "id": "bcu-romantic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Romantic HD",
+            "BCU Romantic"
+          ]
+        },
+        "BCU RuSerial HD": {
+          "id": "bcu-ruserial",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU RUSerial HD",
+            "BCU RUSerial"
+          ]
+        },
+        "BCU Russian HD": {
+          "id": "bcu-russian",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Russian HD",
+            "BCU Russian"
+          ]
+        },
+        "BCU STARS HD": {
+          "id": "bcu-stars",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Stars HD",
+            "BCU Stars"
+          ]
+        },
+        "BCU Ultra 4K": {
+          "id": "bcu-ultra4k",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU Ultra 4K"
+          ]
+        },
+        "BCU VHS HD": {
+          "id": "bcu-vhs",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "BCU VHS HD",
+            "BCU VHS",
+            "BOX VHS"
+          ]
+        },
+        "Bigudi HD": {
+          "id": "bigudi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Бiгудi",
+            "Бигуди",
+            "Бiгудi HD"
+          ]
+        },
+        "black": {
+          "id": "sony-turbo",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            ".black",
+            ".black HD",
+            "Sony Turbo"
+          ]
+        },
+        "Bollywood": {
+          "id": "bollywood-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Bollywood",
+            "Bollywood HD"
+          ]
+        },
+        "Bollywood HD": {
+          "id": "bollywood-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Bollywood",
+            "Bollywood HD"
+          ]
+        },
+        "BOLT": {
+          "id": "bolt",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Bolt [UA]",
+            "Bolt",
+            "Bolt HD"
+          ]
+        },
+        "Bolt HD": {
+          "id": "bolt",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Bolt [UA]",
+            "Bolt",
+            "Bolt HD"
+          ]
+        },
+        "CineMan": {
+          "id": "cineman",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan"
+          ]
+        },
+        "CineMan Action": {
+          "id": "cineman-action",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Action"
+          ]
+        },
+        "CineMan MiniSeries": {
+          "id": "cineman-miniseries",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan MiniSeries"
+          ]
+        },
+        "CineMan Premium": {
+          "id": "cineman-premium",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Premium"
+          ]
+        },
+        "CineMan Thriller": {
+          "id": "cineman-thriller",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Thriller"
+          ]
+        },
+        "CineMan Top": {
+          "id": "cineman-top",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Top"
+          ]
+        },
+        "CineMan VHS": {
+          "id": "cineman-vhs",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan VHS"
+          ]
+        },
+        "CineMan Катастрофы": {
+          "id": "cineman-katastrofy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Катастрофы"
+          ]
+        },
+        "CineMan Комедия": {
+          "id": "cineman-comedy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Комедия"
+          ]
+        },
+        "CineMan РуКино": {
+          "id": "cineman-rukino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan РуКино"
+          ]
+        },
+        "CineMan Ужасы": {
+          "id": "cineman-uzhasy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "CineMan Ужасы"
+          ]
+        },
+        "Continente HD": {
+          "id": "continent-e",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Continent E",
+            "Continent E HD"
+          ]
+        },
+        "D1": {
+          "id": "d1-dnepr",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "D1 [UA]",
+            "D1 (Днепр)",
+            "ТРК Регион"
+          ]
+        },
+        "DetectiveJam": {
+          "id": "detectivejam",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "DetectiveJam",
+            "DetectiveJam HD",
+            "Detective Jam"
+          ]
+        },
+        "Divi Sport": {
+          "id": "divisport",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "DiviSport",
+            "DiviSport HD"
+          ]
+        },
+        "DIVISPORT HD": {
+          "id": "divisport",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "DiviSport",
+            "DiviSport HD"
+          ]
+        },
+        "Dom Kino": {
+          "id": "domkino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дом кино"
+          ]
+        },
+        "Eco-TV HD": {
+          "id": "eko-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ЕCO TV [UA]",
+            "Eco TV",
+            "Эко-ТВ"
+          ]
+        },
+        "Epic Drama HD": {
+          "id": "epik-drama",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Epic Drama",
+            "Epic Drama",
+            "Viasat Epic Drama"
+          ]
+        },
+        "Espreso TV": {
+          "id": "espreso-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Еспресо TV",
+            "Еспресо TV HD",
+            "Еспресо"
+          ]
+        },
+        "Euronews EN": {
+          "id": "euronews-en",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Euronews [EN]",
+            "Euronews (английский)"
+          ]
+        },
+        "Eurosport 1 HD": {
+          "id": "eurosport1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Eurosport 1",
+            "Eurosport 1 HD",
+            "Eurosport 1 HD CEE"
+          ]
+        },
+        "Eurosport_2_HD": {
+          "id": "eurosport2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Eurosport 2",
+            "Eurosport 2 HD",
+            "Eurosport 2 HD CEE"
+          ]
+        },
+        "FamilyJam": {
+          "id": "familyjam",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FamilyJam",
+            "FamilyJam HD",
+            "Family Jam"
+          ]
+        },
+        "FIGHTBOX HD": {
+          "id": "fightbox-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FightBox",
+            "FightBox HD"
+          ]
+        },
+        "Filmbox Arthouse": {
+          "id": "filmbox-arthouse",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FilmBox+ Festival",
+            "FilmBox+ Festival",
+            "FilmBox+ Festival International"
+          ]
+        },
+        "Filmbox Russia": {
+          "id": "filmbox-ru",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FilmBox+ One",
+            "FilmBox+ One HD",
+            "FilmBox+ One International"
+          ]
+        },
+        "Filmuadrama HD": {
+          "id": "filmua-drama",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Film.Ua Drama",
+            "Film.Ua Drama HD"
+          ]
+        },
+        "FlixSnip": {
+          "id": "flixsnip",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FlixSnip",
+            "FlixSnip HD"
+          ]
+        },
+        "france24": {
+          "id": "france-24",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "France 24",
+            "France 24 HD"
+          ]
+        },
+        "FREE ДОМ": {
+          "id": "ua-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FreeДОМ [UA]",
+            "FreeДОМ",
+            "FreeDOM"
+          ]
+        },
+        "FREEDOM UA HD": {
+          "id": "ua-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FreeДОМ [UA]",
+            "FreeДОМ",
+            "FreeDOM"
+          ]
+        },
+        "Front HD": {
+          "id": "front-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Фронт [UA]",
+            "Фронт"
+          ]
+        },
+        "Gagsnetwork HD": {
+          "id": "gags-network",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Gags Network",
+            "Gags Network HD"
+          ]
+        },
+        "Gulli girl": {
+          "id": "gulli-girl",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Gulli Girl",
+            "Gulli Girl HD",
+            "Gulli"
+          ]
+        },
+        "Hollywood": {
+          "id": "hollywood",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Hollywood"
+          ]
+        },
+        "Hollywood HD": {
+          "id": "hollywood",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Hollywood"
+          ]
+        },
+        "Indiyskoe Kino": {
+          "id": "indiyskoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Индийское кино",
+            "Индийское кино HD"
+          ]
+        },
+        "karusel": {
+          "id": "karusel",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Карусель",
+            "Карусель HD"
+          ]
+        },
+        "Kineko": {
+          "id": "kineko",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинеко",
+            "Кинеко HD"
+          ]
+        },
+        "Kino 1": {
+          "id": "kino-1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kino 1",
+            "Kino 1 HD"
+          ]
+        },
+        "Kino 24": {
+          "id": "kino-24",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kino 24",
+            "Kino24"
+          ]
+        },
+        "Kino Jam": {
+          "id": "kinojam",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "KinoJam"
+          ]
+        },
+        "Kino TV": {
+          "id": "kino-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноТВ",
+            "КиноТВ HD",
+            "Кино ТВ"
+          ]
+        },
+        "Kinojam 2": {
+          "id": "kinojam2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kinojam 2",
+            "Kinojam 2 HD",
+            "Киноджем 2"
+          ]
+        },
+        "KinoKazka HD": {
+          "id": "kinokazka",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "KinoKazka",
+            "KinoKazka HD"
+          ]
+        },
+        "Kinoliving HD": {
+          "id": "kinoliving",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "KinoLiving",
+            "KinoLiving HD"
+          ]
+        },
+        "Kinomiks": {
+          "id": "kinomiks",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноМикс",
+            "КиноМикс HD"
+          ]
+        },
+        "Kinosweet HD": {
+          "id": "kinosweet",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kinosweet",
+            "Kinosweet HD"
+          ]
+        },
+        "KINOWOOD HD": {
+          "id": "kinowood",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kinowood",
+            "Kinowood HD"
+          ]
+        },
+        "KION ХИТ": {
+          "id": "kion-xit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "KION Хит",
+            "KION Хит HD",
+            "КИОН Хит"
+          ]
+        },
+        "Lale HD": {
+          "id": "lale",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Lale [UA]",
+            "Lale",
+            "Lale HD"
+          ]
+        },
+        "magic disney": {
+          "id": "magic-disney",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Magic Disney"
+          ]
+        },
+        "magic vhs": {
+          "id": "magic-vhs",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Magic VHS"
+          ]
+        },
+        "magnat HD": {
+          "id": "magnat",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Magnat",
+            "Magnat HD"
+          ]
+        },
+        "Match_Football_1_HD": {
+          "id": "match-football1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Матч! Футбол 1",
+            "Матч! Футбол 1 HD",
+            "Матч Футбол 1"
+          ]
+        },
+        "Match_Football_2_HD": {
+          "id": "match-football2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Матч! Футбол 2",
+            "Матч! Футбол 2 HD",
+            "Матч Футбол 2"
+          ]
+        },
+        "Match_Football_3_HD": {
+          "id": "match-football3",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Матч! Футбол 3",
+            "Матч! Футбол 3 HD",
+            "Матч Футбол 3"
+          ]
+        },
+        "Mega": {
+          "id": "mega-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мега [UA]",
+            "Мега",
+            "Мега HD"
+          ]
+        },
+        "Megogo live HD": {
+          "id": "megogo-live",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Megogo Music",
+            "Megogo Music HD",
+            "Megogo Live"
+          ]
+        },
+        "mirseriala": {
+          "id": "mir-seriala",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мир сериала",
+            "Мир сериала HD"
+          ]
+        },
+        "Mosfilm": {
+          "id": "mosfilm",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мосфильм. Золотая коллекция",
+            "Мосфильм. Золотая коллекция HD"
+          ]
+        },
+        "mult": {
+          "id": "mult",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мульт",
+            "Мульт HD",
+            "Тлум"
+          ]
+        },
+        "Muzhskoe Kino": {
+          "id": "muzhskoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мужское кино",
+            "Мужское кино HD"
+          ]
+        },
+        "my-ukraina HD": {
+          "id": "my-ukraina",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Ми - Україна",
+            "Ми - Україна HD"
+          ]
+        },
+        "Nashe Novoe Kino": {
+          "id": "nashe-novoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наше новое кино",
+            "Наше новое кино HD"
+          ]
+        },
+        "NEXT Aura": {
+          "id": "next-aura",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Aura"
+          ]
+        },
+        "NEXT Blaze": {
+          "id": "next-blaze",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Blaze"
+          ]
+        },
+        "NEXT Bolt": {
+          "id": "next-bolt",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Bolt"
+          ]
+        },
+        "NEXT Echo": {
+          "id": "next-echo",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Echo"
+          ]
+        },
+        "NEXT Epic": {
+          "id": "next-epic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Epic"
+          ]
+        },
+        "NEXT Fusion": {
+          "id": "next-fusion",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Fusion"
+          ]
+        },
+        "NEXT Horizon": {
+          "id": "next-horizon",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Horizon"
+          ]
+        },
+        "NEXT Joy": {
+          "id": "next-joy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Joy"
+          ]
+        },
+        "NEXT Mythic": {
+          "id": "next-mythic",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Mythic"
+          ]
+        },
+        "NEXT Nova": {
+          "id": "next-nova",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Nova"
+          ]
+        },
+        "NEXT Peak": {
+          "id": "next-peak",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Peak"
+          ]
+        },
+        "NEXT Pulse": {
+          "id": "next-pulse",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Pulse"
+          ]
+        },
+        "NEXT Quest": {
+          "id": "next-quest",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Quest"
+          ]
+        },
+        "NEXT Shadow": {
+          "id": "next-shadow",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Shadow"
+          ]
+        },
+        "NEXT Spark": {
+          "id": "next-spark",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Spark"
+          ]
+        },
+        "NEXT Strike": {
+          "id": "next-strike",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Strike"
+          ]
+        },
+        "NEXT Venture": {
+          "id": "next-venture",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Venture"
+          ]
+        },
+        "NEXT Vibe": {
+          "id": "next-vibe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Vibe"
+          ]
+        },
+        "NEXT Vision": {
+          "id": "next-vision",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Vision"
+          ]
+        },
+        "NEXT Volt": {
+          "id": "next-volt",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NEXT Volt"
+          ]
+        },
+        "NOW Series HD": {
+          "id": "now-series",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "NOW Series",
+            "NOW Series HD"
+          ]
+        },
+        "NST": {
+          "id": "nst",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "НСТ",
+            "НСТ HD",
+            "НСТ Страшное"
+          ]
+        },
+        "NTN": {
+          "id": "ntn-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "НТН [UA]",
+            "НТН",
+            "НТН HD"
+          ]
+        },
+        "OnePlanet HD": {
+          "id": "one-planet",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "One Planet",
+            "One Planet HD"
+          ]
+        },
+        "pes-i-ko": {
+          "id": "pes-i-ko",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Пёс и Ко",
+            "Пес и Ко"
+          ]
+        },
+        "piatnica": {
+          "id": "piatnica",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Пятница!",
+            "Пятница HD",
+            "Пятница"
+          ]
+        },
+        "PL.TV HD": {
+          "id": "ua-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FreeДОМ [UA]",
+            "FreeДОМ",
+            "FreeDOM"
+          ]
+        },
+        "Plan B": {
+          "id": "plan-b",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Plan B",
+            "Plan B HD",
+            "Plan_B"
+          ]
+        },
+        "PlusPlus HD": {
+          "id": "plusplus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ПлюсПлюс",
+            "Плюс Плюс"
+          ]
+        },
+        "red": {
+          "id": "sony-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            ".red",
+            ".red HD",
+            "Sony ТВ HD"
+          ]
+        },
+        "RetroMusic": {
+          "id": "retro-music-cz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Retro Music [CZ]",
+            "Retro Music",
+            "Retro Music TV"
+          ]
+        },
+        "Romance": {
+          "id": "romance",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Vesna",
+            "Vesna HD",
+            "Romance"
+          ]
+        },
+        "romance_hd HD": {
+          "id": "romance",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Vesna",
+            "Vesna HD",
+            "Romance"
+          ]
+        },
+        "RTG TV": {
+          "id": "rtg-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "RTG TV",
+            "RTG"
+          ]
+        },
+        "Scream HD": {
+          "id": "scream",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Scream",
+            "Scream HD"
+          ]
+        },
+        "setanta2 🇬🇪": {
+          "id": "setanta-sports-plus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Setanta 2",
+            "Setanta Sports+",
+            "Сетанта Спорт+"
+          ]
+        },
+        "SHOT TV": {
+          "id": "shot-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Shot TV",
+            "Shot TV HD",
+            "Эгоист ТВ"
+          ]
+        },
+        "SONY Sci-Fi": {
+          "id": "sony-scifi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            ".sci-fi",
+            ".sci-fi HD",
+            "Sony Sci-Fi"
+          ]
+        },
+        "Star cinema": {
+          "id": "star-cinema-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Star Cinema [UA]"
+          ]
+        },
+        "STAR CINEMA HD": {
+          "id": "star-cinema-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Star Cinema [UA]"
+          ]
+        },
+        "START AIR": {
+          "id": "start-air",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Start Air",
+            "Start Air HD"
+          ]
+        },
+        "START WORLD": {
+          "id": "start-world",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Start World",
+            "Start World HD"
+          ]
+        },
+        "STB HD": {
+          "id": "stb-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "СТБ [UA]",
+            "СТБ",
+            "СТБ HD"
+          ]
+        },
+        "Stingray Classica": {
+          "id": "stingray-classica",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Stingray Classica [FR]",
+            "Stingray Classica HD [FR]"
+          ]
+        },
+        "Stingray CMusic": {
+          "id": "c-music-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Stingray CMusic",
+            "C Music TV",
+            "C Music TV HD"
+          ]
+        },
+        "Stingray DJAZZ": {
+          "id": "stingray-djazz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Stingray Djazz [FR]",
+            "Stingray Djazz",
+            "Stingray Djazz HD"
+          ]
+        },
+        "STS": {
+          "id": "sts",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "СТС",
+            "СТС HD"
+          ]
+        },
+        "STV HD": {
+          "id": "zhara",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Жара",
+            "Жара HD",
+            "STV"
+          ]
+        },
+        "super+ HD": {
+          "id": "superplus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Super+",
+            "Super+ HD"
+          ]
+        },
+        "suspense_hd HD": {
+          "id": "suspense",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "9-1-1",
+            "9-1-1 HD",
+            "Suspense"
+          ]
+        },
+        "Suspilne:Sport HD": {
+          "id": "suspilne-sport-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Спорт [UA]",
+            "Суспільне Спорт"
+          ]
+        },
+        "Svarozhichi HD": {
+          "id": "svarozhichi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Сварожичи",
+            "Сварожичи HD"
+          ]
+        },
+        "TET HD": {
+          "id": "tet-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ТЕТ [UA]",
+            "ТЕТ",
+            "TET"
+          ]
+        },
+        "Tiji": {
+          "id": "tiji",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "TiJi",
+            "TiJi HD"
+          ]
+        },
+        "Timeless Dizi Channel": {
+          "id": "timeless-dizi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Timeless Dizi Channel",
+            "Timeless Dizi Channel HD"
+          ]
+        },
+        "TLC HD": {
+          "id": "tlc",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "TLC",
+            "TLC HD"
+          ]
+        },
+        "TNT": {
+          "id": "tnt",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ТНТ",
+            "ТНТ HD"
+          ]
+        },
+        "Trace Urban HD": {
+          "id": "trace-urban",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Trace Urban",
+            "Trace Urban HD"
+          ]
+        },
+        "Trash HD": {
+          "id": "trashtv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Trash",
+            "Trash TV",
+            "Trash HD"
+          ]
+        },
+        "Travel Guide TV": {
+          "id": "travel-guide-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Travel Guide-TV",
+            "Travel Guide-TV HD"
+          ]
+        },
+        "Travelxp HD": {
+          "id": "travel-xp-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "TravelXP HD",
+            "Travel XP HD"
+          ]
+        },
+        "TV XXI": {
+          "id": "tvxxi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "TV21",
+            "TV XXI",
+            "TV XXI (TV21)"
+          ]
+        },
+        "tv21": {
+          "id": "tvxxi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "TV21",
+            "TV XXI",
+            "TV XXI (TV21)"
+          ]
+        },
+        "TvBoom-ViP": {
+          "id": "tvboomvip",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "TVBoom.VIP"
+          ]
+        },
+        "UA:Перший": {
+          "id": "ua-pershy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Перший",
+            "UA:Перший",
+            "UA: Перший"
+          ]
+        },
+        "Utravel HD": {
+          "id": "utravel",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "UTravel",
+            "UTravel HD"
+          ]
+        },
+        "VeleS 60FPS": {
+          "id": "veles-60fps",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "VeleS 60FPS"
+          ]
+        },
+        "VeleS Movie Hits": {
+          "id": "veles-mh",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "VeleS Movie Hits"
+          ]
+        },
+        "VeleS Premiere": {
+          "id": "veles-prem",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "VeleS Premiere"
+          ]
+        },
+        "VeleS Киноплёнка": {
+          "id": "veles-kinoplonk",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "VeleS Киноплёнка"
+          ]
+        },
+        "VeleS Киносерия": {
+          "id": "veles-kinoser",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "VeleS Киносерия"
+          ]
+        },
+        "VeleS Криминальный": {
+          "id": "veles-krim",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "VeleS Криминальный"
+          ]
+        },
+        "VeleS СССР": {
+          "id": "veles-sssr",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "VeleS СССР"
+          ]
+        },
+        "VeleS Страшное": {
+          "id": "veles-strash",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "VeleS Страшное"
+          ]
+        },
+        "VHS-ка": {
+          "id": "vhs-ka",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "VHS-ка",
+            "VHS-ка HD"
+          ]
+        },
+        "Viasat Epic Drama HD": {
+          "id": "epik-drama",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Epic Drama",
+            "Epic Drama",
+            "Viasat Epic Drama"
+          ]
+        },
+        "Viasat Kino Action HD": {
+          "id": "tv1000-action-cee",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Viasat Kino Action",
+            "Viasat Kino Action HD",
+            "TV1000 Action CEE"
+          ]
+        },
+        "Viasat Kino Comedy HD": {
+          "id": "vip-comedy-cee",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Viasat Kino Comedy",
+            "Viasat Kino Comedy HD",
+            "ViP Comedy CEE"
+          ]
+        },
+        "Viasat Kino HD": {
+          "id": "tv1000-cee",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Viasat Kino",
+            "Viasat Kino HD",
+            "TV1000 CEE"
+          ]
+        },
+        "Viasat Kino World": {
+          "id": "tv1000-worldkino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Viasat Kino World",
+            "Viasat Kino World HD",
+            "TV1000 World Kino"
+          ]
+        },
+        "Viasat Kino World HD": {
+          "id": "tv1000-worldkino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Viasat Kino World",
+            "Viasat Kino World HD",
+            "TV1000 World Kino"
+          ]
+        },
+        "Viasat Serial HD": {
+          "id": "viasat-serial",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Viasat Serial [UA]",
+            "Viasat Serial"
+          ]
+        },
+        "Viasat_Sport": {
+          "id": "viasat-sport",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Sport",
+            "viju+ Sport HD",
+            "Viasat Sport HD"
+          ]
+        },
+        "VIJU TV 1000 HD": {
+          "id": "tv1000",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000",
+            "viju TV1000 HD",
+            "TV1000 East"
+          ]
+        },
+        "viju TV1000 action": {
+          "id": "tv1000-action",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000 Action",
+            "viju TV1000 Action HD",
+            "TV1000 Action East"
+          ]
+        },
+        "Viju TV1000 Action HD": {
+          "id": "tv1000-action",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000 Action",
+            "viju TV1000 Action HD",
+            "TV1000 Action East"
+          ]
+        },
+        "Viju TV1000 Новелла": {
+          "id": "viju-tv1000-novella",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000 Новелла",
+            "viju TV1000 Новелла HD",
+            "viju TV1000 Novella"
+          ]
+        },
+        "Viju TV1000 Русское HD": {
+          "id": "tv1000-russkoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000 Русское",
+            "viju TV1000 Русское HD",
+            "viju TV1000 Русское кино"
+          ]
+        },
+        "Viju TV1000 Русское Кино": {
+          "id": "tv1000-russkoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000 Русское",
+            "viju TV1000 Русское HD",
+            "viju TV1000 Русское кино"
+          ]
+        },
+        "viju+ Comedy": {
+          "id": "vip-comedy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Comedy",
+            "viju+ Comedy HD",
+            "VIP Comedy HD"
+          ]
+        },
+        "viju+ Comedy HD": {
+          "id": "vip-comedy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Comedy",
+            "viju+ Comedy HD",
+            "VIP Comedy HD"
+          ]
+        },
+        "viju+ Megahit": {
+          "id": "vip-megahit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Megahit",
+            "viju+ Megahit HD",
+            "VIP Megahit HD"
+          ]
+        },
+        "viju+ Megahit HD": {
+          "id": "vip-megahit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Megahit",
+            "viju+ Megahit HD",
+            "VIP Megahit HD"
+          ]
+        },
+        "viju+ Premiere": {
+          "id": "vip-premiere",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Premiere",
+            "viju+ Premiere HD",
+            "VIP Premiere"
+          ]
+        },
+        "viju+ Premiere HD": {
+          "id": "vip-premiere",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Premiere",
+            "viju+ Premiere HD",
+            "VIP Premiere"
+          ]
+        },
+        "viju+ Serial": {
+          "id": "vip-serial",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Serial",
+            "viju+ Serial HD",
+            "VIP Serial"
+          ]
+        },
+        "VIJU+SPORT": {
+          "id": "viasat-sport",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Sport",
+            "viju+ Sport HD",
+            "Viasat Sport HD"
+          ]
+        },
+        "vijuhistory": {
+          "id": "viasat-history",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju History",
+            "viju History HD",
+            "Viasat History"
+          ]
+        },
+        "vijunature": {
+          "id": "viasat-nature",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju Nature",
+            "viju Nature HD",
+            "Viasat Nature"
+          ]
+        },
+        "vijuTV1000": {
+          "id": "tv1000",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju TV1000",
+            "viju TV1000 HD",
+            "TV1000 East"
+          ]
+        },
+        "VIP Serial HD": {
+          "id": "vip-serial",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "viju+ Serial",
+            "viju+ Serial HD",
+            "VIP Serial"
+          ]
+        },
+        "Zee-TV": {
+          "id": "zee-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Индия",
+            "Индия РВ",
+            "Zee-TV"
+          ]
+        },
+        "АВТО ПЛЮС": {
+          "id": "avto-plus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Авто Плюс",
+            "Авто Плюс HD",
+            "Авто+"
+          ]
+        },
+        "Апостроф TV HD": {
+          "id": "apostrof",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Апостроф TV",
+            "Апостроф ТВ",
+            "Апостроф"
+          ]
+        },
+        "Армія ТБ": {
+          "id": "armia-tv-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Армія ТБ",
+            "Армія ТБ HD"
+          ]
+        },
+        "Блокбастер HD": {
+          "id": "blokbaster-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Блокбастер HD"
+          ]
+        },
+        "Бокс ТВ": {
+          "id": "box-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Бокс ТВ",
+            "Бокс ТВ HD"
+          ]
+        },
+        "В гостях у сказки": {
+          "id": "v-gostiax-u-skazki",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "В гостях у сказки",
+            "В гостях у сказки HD"
+          ]
+        },
+        "В гостях у сказки HD": {
+          "id": "v-gostiax-u-skazki",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "В гостях у сказки",
+            "В гостях у сказки HD"
+          ]
+        },
+        "Военное кино": {
+          "id": "voenkino-tviksel",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Военное кино"
+          ]
+        },
+        "ДАЧА HD": {
+          "id": "dacha",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дача",
+            "Дача HD"
+          ]
+        },
+        "День Победы": {
+          "id": "denpobedy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "День Победы",
+            "День Победы HD"
+          ]
+        },
+        "Детское кино International": {
+          "id": "detkinoint-tviksel",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Детское кино International"
+          ]
+        },
+        "ДОЖДЬ": {
+          "id": "dozhd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дождь",
+            "Дождь HD"
+          ]
+        },
+        "Доктор": {
+          "id": "doktor",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Доктор",
+            "Доктор HD"
+          ]
+        },
+        "Дом Кино": {
+          "id": "domkino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дом кино"
+          ]
+        },
+        "Дом кино премиум": {
+          "id": "domkino-premium",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дом кино Премиум",
+            "Дом кино Премиум HD"
+          ]
+        },
+        "Дом кино Премиум HD": {
+          "id": "domkino-premium",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дом кино Премиум",
+            "Дом кино Премиум HD"
+          ]
+        },
+        "Домашний": {
+          "id": "domashny",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Домашний",
+            "Домашний HD"
+          ]
+        },
+        "Дорама": {
+          "id": "dorama",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дорама",
+            "Дорама HD"
+          ]
+        },
+        "Дорама HD": {
+          "id": "dorama",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Дорама",
+            "Дорама HD"
+          ]
+        },
+        "Драйв": {
+          "id": "drive",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Драйв",
+            "Драйв HD",
+            "Drive"
+          ]
+        },
+        "ЕВРОКИНО HD": {
+          "id": "evrokino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Еврокино",
+            "Еврокино HD"
+          ]
+        },
+        "Еда": {
+          "id": "eda",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Еда"
+          ]
+        },
+        "Еспресо HD": {
+          "id": "espreso-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Еспресо TV",
+            "Еспресо TV HD",
+            "Еспресо"
+          ]
+        },
+        "Еспресо TV HD": {
+          "id": "espreso-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Еспресо TV",
+            "Еспресо TV HD",
+            "Еспресо"
+          ]
+        },
+        "Живая планета": {
+          "id": "zhivaya-planeta",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Живая планета",
+            "Живая планета HD"
+          ]
+        },
+        "Загородный International": {
+          "id": "zagorodny-int",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Загородный International",
+            "Загородный Int"
+          ]
+        },
+        "Игра": {
+          "id": "igra",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Игра",
+            "Игра HD"
+          ]
+        },
+        "Иллюзион+": {
+          "id": "illuzion-plus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Иллюзион+",
+            "Иллюзион +",
+            "Иллюзион + HD"
+          ]
+        },
+        "ИНДИЙСКОЕ КИНО": {
+          "id": "indiyskoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Индийское кино",
+            "Индийское кино HD"
+          ]
+        },
+        "ИНДИЯ": {
+          "id": "zee-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Индия",
+            "Индия РВ",
+            "Zee-TV"
+          ]
+        },
+        "Камеди HD": {
+          "id": "kamedi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Камеди",
+            "Камеди HD"
+          ]
+        },
+        "КАМИН": {
+          "id": "kamin",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Горящий камин",
+            "Ланет HOME",
+            "Lanet Home"
+          ]
+        },
+        "Капучино TV": {
+          "id": "kapuchyno-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Капучино TV",
+            "Капучино TV HD"
+          ]
+        },
+        "Карусель": {
+          "id": "karusel",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Карусель",
+            "Карусель HD"
+          ]
+        },
+        "КИНЕКО": {
+          "id": "kineko",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинеко",
+            "Кинеко HD"
+          ]
+        },
+        "КИНЕКО HD": {
+          "id": "kineko",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинеко",
+            "Кинеко HD"
+          ]
+        },
+        "Кино 1": {
+          "id": "kino1-tviksel",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кино 1"
+          ]
+        },
+        "Кино 1 International": {
+          "id": "kino1int-tviksel",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кино 1 International"
+          ]
+        },
+        "Кино 2": {
+          "id": "kino2-tviksel",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кино 2"
+          ]
+        },
+        "Кино и Жизнь": {
+          "id": "kino-i-zhizn",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кино и Жизнь",
+            "Кино и Жизнь HD"
+          ]
+        },
+        "Кино ТВ": {
+          "id": "kino-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноТВ",
+            "КиноТВ HD",
+            "Кино ТВ"
+          ]
+        },
+        "КиноБоевик HD KZ": {
+          "id": "kinoboevik-kz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноБоевик [KZ]",
+            "КиноБоевик HD [KZ]"
+          ]
+        },
+        "Киноджем 1 HD": {
+          "id": "kinojam1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kinojam 1",
+            "Kinojam 1 HD",
+            "Киноджем 1"
+          ]
+        },
+        "Киноджем 2 HD": {
+          "id": "kinojam2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Kinojam 2",
+            "Kinojam 2 HD",
+            "Киноджем 2"
+          ]
+        },
+        "Киножелезо": {
+          "id": "kinozelezo",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киножелезо"
+          ]
+        },
+        "Кинокомедия": {
+          "id": "kinokomedia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинокомедия",
+            "Кинокомедия HD"
+          ]
+        },
+        "Кинокомедия HD": {
+          "id": "kinokomedia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинокомедия",
+            "Кинокомедия HD"
+          ]
+        },
+        "Кинолаффка": {
+          "id": "kinolaffka",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинолаффка"
+          ]
+        },
+        "Киномикс": {
+          "id": "kinomiks",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноМикс",
+            "КиноМикс HD"
+          ]
+        },
+        "Киномикс HD": {
+          "id": "kinomiks",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноМикс",
+            "КиноМикс HD"
+          ]
+        },
+        "Кинопоказ": {
+          "id": "kinopokaz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинопоказ",
+            "Кинопоказ SD"
+          ]
+        },
+        "Кинопоказ HD": {
+          "id": "kinopokaz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинопоказ",
+            "Кинопоказ SD"
+          ]
+        },
+        "КИНОПРЕМЬЕРА HD": {
+          "id": "kinopremiera-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинопремьера",
+            "Кинопремьера HD"
+          ]
+        },
+        "КИНОСАТ": {
+          "id": "kinosat",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киноман",
+            "Киноман HD",
+            "Киносат"
+          ]
+        },
+        "Киносезон": {
+          "id": "kinosezon",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноСезон",
+            "КиноСезон HD"
+          ]
+        },
+        "Киносемья": {
+          "id": "kinosemiya",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киносемья",
+            "Киносемья HD"
+          ]
+        },
+        "Киносемья HD": {
+          "id": "kinosemiya",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киносемья",
+            "Киносемья HD"
+          ]
+        },
+        "Киносерия": {
+          "id": "kinoseria",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киносерия",
+            "Киносерия HD",
+            "МногоТВ"
+          ]
+        },
+        "Киносерия HD": {
+          "id": "kinoseria",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киносерия",
+            "Киносерия HD",
+            "МногоТВ"
+          ]
+        },
+        "КиноТВ HD": {
+          "id": "kino-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "КиноТВ",
+            "КиноТВ HD",
+            "Кино ТВ"
+          ]
+        },
+        "Киноужас": {
+          "id": "kinouzhas",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киноужас",
+            "Киноужас HD"
+          ]
+        },
+        "КИНОУЖАС HD": {
+          "id": "kinouzhas",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Киноужас",
+            "Киноужас HD"
+          ]
+        },
+        "Кинохит HD": {
+          "id": "kinoxit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кинохит",
+            "Кинохит HD"
+          ]
+        },
+        "Київ HD UA": {
+          "id": "ua-kyiv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Київ",
+            "UA:Київ",
+            "UA: Київ"
+          ]
+        },
+        "Комедийное HD": {
+          "id": "komedijnoe-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Комедийное HD"
+          ]
+        },
+        "Криминальное HD": {
+          "id": "kriminalnoe-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Криминальное",
+            "Криминальное HD"
+          ]
+        },
+        "КУС КУС HD": {
+          "id": "kus-kus",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кус-кус",
+            "Кус-кус HD"
+          ]
+        },
+        "КУХНЯ ТВ": {
+          "id": "kuxnia-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Кухня ТВ",
+            "Кухня ТВ HD"
+          ]
+        },
+        "Лапки Live": {
+          "id": "lapki-live",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Лапки Live",
+            "Лапки Live HD"
+          ]
+        },
+        "Любимое Кино": {
+          "id": "lubimoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Любимое кино",
+            "Любимое кино HD",
+            "РТВ - Любимое кино"
+          ]
+        },
+        "Любимое Кино HD": {
+          "id": "lubimoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Любимое кино",
+            "Любимое кино HD",
+            "РТВ - Любимое кино"
+          ]
+        },
+        "МАСОН ТВ": {
+          "id": "mason-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Масон ТВ",
+            "Масон ТВ HD"
+          ]
+        },
+        "МАТЧ БОЕЦ": {
+          "id": "match-boets",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Матч! Боец",
+            "Матч! Боец HD",
+            "Матч Боец"
+          ]
+        },
+        "МАТЧ ПЛАНЕТА": {
+          "id": "match-planeta",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Матч! Планета",
+            "Матч! Планета HD",
+            "Матч Планета"
+          ]
+        },
+        "Матч ТВ": {
+          "id": "match-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Матч!",
+            "Матч! HD",
+            "МатчТВ"
+          ]
+        },
+        "МАТЧ ФУТБОЛ 1 HD": {
+          "id": "match-football1",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Матч! Футбол 1",
+            "Матч! Футбол 1 HD",
+            "Матч Футбол 1"
+          ]
+        },
+        "МАТЧ ФУТБОЛ 2 HD": {
+          "id": "match-football2",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Матч! Футбол 2",
+            "Матч! Футбол 2 HD",
+            "Матч Футбол 2"
+          ]
+        },
+        "Мир сериала": {
+          "id": "mir-seriala",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мир сериала",
+            "Мир сериала HD"
+          ]
+        },
+        "Мир сериала HD": {
+          "id": "mir-seriala",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мир сериала",
+            "Мир сериала HD"
+          ]
+        },
+        "Мировое Кино HD KZ": {
+          "id": "mirovoe-kino-kz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мировое Кино [KZ]",
+            "Мировое Кино HD [KZ]"
+          ]
+        },
+        "Мосфильм. Золотая коллекция": {
+          "id": "mosfilm",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мосфильм. Золотая коллекция",
+            "Мосфильм. Золотая коллекция HD"
+          ]
+        },
+        "Мосфильм. Золотая коллекция HD": {
+          "id": "mosfilm",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мосфильм. Золотая коллекция",
+            "Мосфильм. Золотая коллекция HD"
+          ]
+        },
+        "Моя планета HD": {
+          "id": "moya-planeta",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Моя Планета",
+            "Моя Планета HD",
+            "Планета HD"
+          ]
+        },
+        "Мужское кино": {
+          "id": "muzhskoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мужское кино",
+            "Мужское кино HD"
+          ]
+        },
+        "МУЖСКОЕ КИНО HD": {
+          "id": "muzhskoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мужское кино",
+            "Мужское кино HD"
+          ]
+        },
+        "МузТВ": {
+          "id": "muztv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "МузТВ",
+            "Муз ТВ",
+            "Муз-ТВ"
+          ]
+        },
+        "Мульт": {
+          "id": "mult",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мульт",
+            "Мульт HD",
+            "Тлум"
+          ]
+        },
+        "Мульт HD": {
+          "id": "mult",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Мульт",
+            "Мульт HD",
+            "Тлум"
+          ]
+        },
+        "Надія": {
+          "id": "nadia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Надія",
+            "Надія HD"
+          ]
+        },
+        "Нано ТВ": {
+          "id": "nano-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Нано",
+            "Нано ТВ"
+          ]
+        },
+        "Наталі": {
+          "id": "natali",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наталі",
+            "Натали"
+          ]
+        },
+        "Наука": {
+          "id": "nauka",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наука [UA]",
+            "Наука HD [UA]"
+          ]
+        },
+        "Наука 2.0": {
+          "id": "nauka-20",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наука",
+            "Наука 2.0",
+            "Наука 2.0 HD"
+          ]
+        },
+        "Наш Кинопоказ HD": {
+          "id": "nash-kinopokaz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наш Кинопоказ"
+          ]
+        },
+        "Наш кинороман HD": {
+          "id": "dushevnoe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Душевное",
+            "Душевное SD",
+            "Наш кинороман"
+          ]
+        },
+        "Наше Мужское HD": {
+          "id": "nashe-muzhskoe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наше Мужское",
+            "Наше Мужское"
+          ]
+        },
+        "НАШЕ НОВОЕ КИНО": {
+          "id": "nashe-novoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Наше новое кино",
+            "Наше новое кино HD"
+          ]
+        },
+        "НСТ": {
+          "id": "nst",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "НСТ",
+            "НСТ HD",
+            "НСТ Страшное"
+          ]
+        },
+        "НТВ Сериал": {
+          "id": "ntv-serial",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "НТВ Сериал",
+            "НТВ Сериал HD",
+            "НТВ-Сериал HD"
+          ]
+        },
+        "НТВ Хит": {
+          "id": "ntv-xit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "НТВ Хит",
+            "НТВ-Хит",
+            "НТВ Хит HD"
+          ]
+        },
+        "НТН": {
+          "id": "ntn-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "НТН [UA]",
+            "НТН",
+            "НТН HD"
+          ]
+        },
+        "Остросюжетное HD": {
+          "id": "ostrosiuzhetnoe-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Остросюжетное HD"
+          ]
+        },
+        "Охотник и рыболов": {
+          "id": "oxotnik-i-rybolov-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Охотник и рыболов HD"
+          ]
+        },
+        "Охотник и рыболов HD": {
+          "id": "oxotnik-i-rybolov-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Охотник и рыболов HD"
+          ]
+        },
+        "Патриот": {
+          "id": "patriot",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Патриот",
+            "Патриот HD"
+          ]
+        },
+        "ПЕРШИЙ HD": {
+          "id": "ua-pershy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Перший",
+            "UA:Перший",
+            "UA: Перший"
+          ]
+        },
+        "Перший західний HD": {
+          "id": "pershy-zaxidny",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Перший Західний",
+            "Львів-ТБ"
+          ]
+        },
+        "Пес и Ко": {
+          "id": "pes-i-ko",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Пёс и Ко",
+            "Пес и Ко"
+          ]
+        },
+        "Победа": {
+          "id": "pobeda",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Победа",
+            "Победа HD"
+          ]
+        },
+        "Победа HD": {
+          "id": "pobeda",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Победа",
+            "Победа HD"
+          ]
+        },
+        "Премиальное HD": {
+          "id": "premialnoe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Премиальное",
+            "Премиальное SD"
+          ]
+        },
+        "Премиум Кино HD KZ": {
+          "id": "premium-kino-kz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Премиум Кино [KZ]",
+            "Премиум Кино HD [KZ]"
+          ]
+        },
+        "Про Любовь HD": {
+          "id": "pro-lyubov",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Про Любовь",
+            "Про Любовь HD"
+          ]
+        },
+        "Прямий": {
+          "id": "priamyj",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Прямий",
+            "Прямий HD"
+          ]
+        },
+        "Пятница": {
+          "id": "piatnica",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Пятница!",
+            "Пятница HD",
+            "Пятница"
+          ]
+        },
+        "Рада": {
+          "id": "rada-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Рада",
+            "Рада HD"
+          ]
+        },
+        "Рада HD (UA)": {
+          "id": "rada-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Рада",
+            "Рада HD"
+          ]
+        },
+        "Ретро": {
+          "id": "retro-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Ретро",
+            "Ретро ТВ",
+            "Ретро ТВ HD"
+          ]
+        },
+        "Рибалка": {
+          "id": "rybalka",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Рыбалка",
+            "Рибалка"
+          ]
+        },
+        "Родное кино": {
+          "id": "rodnoe-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Родное кино",
+            "Родное кино HD"
+          ]
+        },
+        "Романтичное HD": {
+          "id": "romantichnoe",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Романтичное",
+            "Романтичное SD"
+          ]
+        },
+        "Русская Комедия": {
+          "id": "russkaya-komedia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русская комедия",
+            "Комедия",
+            "Комедия HD"
+          ]
+        },
+        "Русский Бестселлер": {
+          "id": "russky-bestseller",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русский бестселлер",
+            "Русский бестселлер HD"
+          ]
+        },
+        "Русский детектив": {
+          "id": "russky-detektiv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русский детектив",
+            "Русский детектив HD"
+          ]
+        },
+        "Русский иллюзион": {
+          "id": "russky-illuzion",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русский иллюзион",
+            "Русский иллюзион HD"
+          ]
+        },
+        "Русский Роман": {
+          "id": "russky-roman",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русский роман",
+            "Русский роман HD"
+          ]
+        },
+        "Русский роман HD": {
+          "id": "russky-roman",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Русский роман",
+            "Русский роман HD"
+          ]
+        },
+        "Рыбалка": {
+          "id": "rybalka",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Рыбалка",
+            "Рибалка"
+          ]
+        },
+        "САПФИР": {
+          "id": "sapfir",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Сапфир",
+            "Сапфир HD"
+          ]
+        },
+        "САПФИР HD": {
+          "id": "sapfir",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Сапфир",
+            "Сапфир HD"
+          ]
+        },
+        "Сварожичи HD": {
+          "id": "svarozhichi",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Сварожичи",
+            "Сварожичи HD"
+          ]
+        },
+        "Семейное Кино HD KZ": {
+          "id": "semejnoe-kino-kz",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Семейное Кино [KZ]",
+            "Семейное Кино HD [KZ]"
+          ]
+        },
+        "СК1 (Житомир)": {
+          "id": "ck1-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "СК1",
+            "СК1 (Житомир)"
+          ]
+        },
+        "Смотрим 100% Любовь": {
+          "id": "smotrim-100-lubov",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Смотрим 100% Любовь",
+            "Смотрим 100% Любовь HD"
+          ]
+        },
+        "Советская Киноклассика": {
+          "id": "sov-kinklass",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Советская киноклассика"
+          ]
+        },
+        "Солнце": {
+          "id": "solnce",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Солнце",
+            "Солнце HD"
+          ]
+        },
+        "Сонце": {
+          "id": "sonce-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Сонце [UA]",
+            "Сонце"
+          ]
+        },
+        "Старт Триумф": {
+          "id": "start-triumf",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Старт Триумф",
+            "Старт Триумф HD"
+          ]
+        },
+        "Страшное HD": {
+          "id": "strashnoe-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Страшное HD",
+            "Страшное-HD"
+          ]
+        },
+        "СТС": {
+          "id": "sts",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "СТС",
+            "СТС HD"
+          ]
+        },
+        "СТС HD": {
+          "id": "sts",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "СТС",
+            "СТС HD"
+          ]
+        },
+        "Супергерои": {
+          "id": "malysh",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Супергерои",
+            "Малыш"
+          ]
+        },
+        "Суспільне Київ": {
+          "id": "ua-kyiv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Київ",
+            "UA:Київ",
+            "UA: Київ"
+          ]
+        },
+        "Суспільне Крим": {
+          "id": "ua-krym",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Крим",
+            "UA:Крим",
+            "UA:Крым"
+          ]
+        },
+        "Суспільне Культура": {
+          "id": "kultura-ua",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Культура",
+            "UA:Культура",
+            "UA: Культура"
+          ]
+        },
+        "СУСПІЛЬНЕ СУМИ HD": {
+          "id": "ua-sumy",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Суми",
+            "UA:Суми",
+            "UA: Суми"
+          ]
+        },
+        "Суспільне УЖГОРОД": {
+          "id": "ua-zakarpattia",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Суспільне Ужгород",
+            "UA:Закарпаття",
+            "UA: Закарпаття"
+          ]
+        },
+        "Тайна": {
+          "id": "tayna",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Тайна",
+            "Тайна HD"
+          ]
+        },
+        "ТНТ": {
+          "id": "tnt",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ТНТ",
+            "ТНТ HD"
+          ]
+        },
+        "ТНТ Music": {
+          "id": "tnt-music",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "FON music",
+            "FON music HD",
+            "ТНТ-Music"
+          ]
+        },
+        "Уникум": {
+          "id": "detsky",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Детский",
+            "Уникум",
+            "Детский HD"
+          ]
+        },
+        "Феникс+ Кино": {
+          "id": "feniks-plus-kino",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Феникс+ Кино",
+            "Феникс+Кино",
+            "Феникс+ Кино HD"
+          ]
+        },
+        "Хит HD": {
+          "id": "khit",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Хит",
+            "Хит SD"
+          ]
+        },
+        "Че!": {
+          "id": "che",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Че",
+            "Че HD",
+            "Че!"
+          ]
+        },
+        "Шокирующее": {
+          "id": "shokiruyushchee-hd",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Шокирующее HD"
+          ]
+        },
+        "Эко-ТВ": {
+          "id": "eko-tv",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "ЕCO TV [UA]",
+            "Eco TV",
+            "Эко-ТВ"
+          ]
+        },
+        "Ю": {
+          "id": "yu",
+          "method": "normalized_name",
+          "confidence": 0.75,
+          "guideNames": [
+            "Ю",
+            "Ю HD",
+            "Ю ТВ"
+          ]
+        }
+      },
+      "review": [
+        {
+          "playlist": "full-avto",
+          "channel": "1+1 UA",
+          "tvgId": null,
+          "reason": "Ukrainian version unclear: 1plus1 or 1plus1-ukraina"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Setanta Sports HD UA",
+          "tvgId": "Setanta Sports HD UA",
+          "reason": "Ukrainian version unclear: setanta-sports or setanta-ua"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Setanta Sports + HD UA",
+          "tvgId": "Setanta Sports + HD UA",
+          "reason": "Ukrainian version unclear: setanta-sports-plus or setanta-plus-ua"
+        },
+        {
+          "playlist": "ukraine-avto-org-ua",
+          "channel": "UA.Music HD",
+          "tvgId": "ua-music-hd",
+          "reason": "only a foreign version"
+        },
+        {
+          "playlist": "55",
+          "channel": "Animal Planet",
+          "tvgId": "Animal Planet",
+          "reason": "only a foreign version: animal-planet-eu"
+        },
+        {
+          "playlist": "55",
+          "channel": "Animal Planet HD",
+          "tvgId": "Animal Planet HD",
+          "reason": "only a foreign version: animal-planet-eu"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "ANIMAL PLANET HD",
+          "tvgId": null,
+          "reason": "only a foreign version: animal-planet-eu"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Թավա ՏՎ HD",
+          "tvgId": null,
+          "reason": "only a foreign version: atv-filmzone"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Կինոման HD",
+          "tvgId": null,
+          "reason": "only a foreign version: atv-filmzone"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Ֆիթնես ՏՎ HD",
+          "tvgId": null,
+          "reason": "only a foreign version: atv-filmzone"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Cinema",
+          "tvgId": null,
+          "reason": "only a foreign version: cinema"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Cinema HD",
+          "tvgId": null,
+          "reason": "only a foreign version: cinema"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Cinema HD",
+          "tvgId": "Cinema HD",
+          "reason": "only a foreign version: cinema"
+        },
+        {
+          "playlist": "55",
+          "channel": "Da Vinci",
+          "tvgId": "Da Vinci",
+          "reason": "only a foreign version: da-vinci-eu"
+        },
+        {
+          "playlist": "ukraine-avto-org-ua",
+          "channel": "DW",
+          "tvgId": "deutsche-welle",
+          "reason": "only a foreign version: deutsche-welle-eu"
+        },
+        {
+          "playlist": "55",
+          "channel": "Discovery Channel",
+          "tvgId": "Discovery Channel",
+          "reason": "only a foreign version: discovery-channel"
+        },
+        {
+          "playlist": "55",
+          "channel": "Discovery Channel HD",
+          "tvgId": "Discovery Channel HD",
+          "reason": "only a foreign version: discovery-channel"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Discovery Channel HD",
+          "tvgId": "discovery-channel-hd",
+          "reason": "only a foreign version: discovery-channel"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Disney XD",
+          "tvgId": null,
+          "reason": "only a foreign version: disney-xd"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "ESPN",
+          "tvgId": null,
+          "reason": "only a foreign version: espn-us"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "ESPN 3",
+          "tvgId": null,
+          "reason": "only a foreign version: espn3-us"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "FAST SPORT HD",
+          "tvgId": null,
+          "reason": "only a foreign version: fast-sport-am"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Լայֆ Հաք HD FILMZONE",
+          "tvgId": null,
+          "reason": "only a foreign version: filmzone-ru"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Food Network",
+          "tvgId": "food-network",
+          "reason": "only a foreign version: food-network-eu"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "FOX",
+          "tvgId": null,
+          "reason": "only a foreign version: fox"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Fox HD",
+          "tvgId": null,
+          "reason": "only a foreign version: fox"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Fox Life",
+          "tvgId": null,
+          "reason": "only a foreign version: foxlife"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "FX Life",
+          "tvgId": "FX Life",
+          "reason": "only a foreign version: foxlife"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "NAT.GEO.WILD HD",
+          "tvgId": null,
+          "reason": "only a foreign version: nat-geo-wild"
+        },
+        {
+          "playlist": "55",
+          "channel": "National Geographic Wild",
+          "tvgId": "National Geographic Wild",
+          "reason": "only a foreign version: nat-geo-wild-pl"
+        },
+        {
+          "playlist": "55",
+          "channel": "National Geographic Wild HD",
+          "tvgId": "National Geographic Wild HD",
+          "reason": "only a foreign version: nat-geo-wild-pl"
+        },
+        {
+          "playlist": "55",
+          "channel": "National Geographic",
+          "tvgId": "National Geographic",
+          "reason": "only a foreign version: national-geographic"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "NATIONAL GEOGRAPHIC",
+          "tvgId": null,
+          "reason": "only a foreign version: national-geographic"
+        },
+        {
+          "playlist": "55",
+          "channel": "National Geographic HD",
+          "tvgId": "National Geographic HD",
+          "reason": "only a foreign version: national-geographic"
+        },
+        {
+          "playlist": "ukraine-avto-org-ua",
+          "channel": "Коломия НТК",
+          "tvgId": "ntk",
+          "reason": "only a foreign version: ntk-kz"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "НТК",
+          "tvgId": null,
+          "reason": "only a foreign version: ntk-kz"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Red Bull TV",
+          "tvgId": null,
+          "reason": "only a foreign version: red-bull-tv"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Русский Экстрим",
+          "tvgId": "Русский Экстрим",
+          "reason": "only a foreign version: russky-ekstrim"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "setanta3",
+          "tvgId": null,
+          "reason": "only a foreign version: setanta3-ge"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Star Family",
+          "tvgId": null,
+          "reason": "only a foreign version: star-family"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Star Family HD",
+          "tvgId": null,
+          "reason": "only a foreign version: star-family"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Star Family HD",
+          "tvgId": "Star Family HD",
+          "reason": "only a foreign version: star-family"
+        },
+        {
+          "playlist": "55",
+          "channel": "TERRA",
+          "tvgId": "TERRA",
+          "reason": "only a foreign version: terra-ru"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "ТВ-3 HD",
+          "tvgId": null,
+          "reason": "only a foreign version: tv3-ru"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "ТВ3",
+          "tvgId": null,
+          "reason": "only a foreign version: tv3-ru"
+        },
+        {
+          "playlist": "ukraine-avto-org-ua",
+          "channel": "TVP Polonia",
+          "tvgId": "tvp_polonia",
+          "reason": "only a foreign version: tvp-polonia"
+        },
+        {
+          "playlist": "ukraine-avto-org-ua",
+          "channel": "TVP World",
+          "tvgId": "tvp_world",
+          "reason": "only a foreign version: tvp-world"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "FilmBox + ONE",
+          "tvgId": "FilmBox + ONE",
+          "reason": "several channels: filmbox-ru, kino-tv-pl"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "FX",
+          "tvgId": "FX",
+          "reason": "several channels: fox, fx-pl, fx-tr"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "FX HD",
+          "tvgId": "FX HD",
+          "reason": "several channels: fox, fx-pl, fx-tr"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Наше HD",
+          "tvgId": "Наше HD",
+          "reason": "several channels: nashe-music-hd, nashehd, nashesd"
+        },
+        {
+          "playlist": "full-avto",
+          "channel": "Наше крутое HD",
+          "tvgId": null,
+          "reason": "several channels: nashehd, nashesd"
+        }
+      ]
+    }
+  ]
+}
