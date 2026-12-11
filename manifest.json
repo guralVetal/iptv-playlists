@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 19,
-  "updatedAt": "2026-12-11T11:19:48Z",
+  "version": 20,
+  "updatedAt": "2026-12-11T11:49:47Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -20,9 +20,9 @@
       "description": "Popular Ukrainian radio stations (official streams)",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio.m3u",
-      "version": 4,
+      "version": 5,
       "enabled": true,
-      "sha256": "efed588e770b6b7033ebf677f878538460a3d795f6f18aeb54e79a3d48115e2d",
+      "sha256": "ddfed7245eff95603f2b01d7cfd9812c9ffe99f7b691a3637e5a1b3668d8a0fb",
       "shortUrl": "https://is.gd/gtv_default_radio"
     },
     {
@@ -31,9 +31,9 @@
       "description": "Additional TV and radio",
       "type": "MIXED",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/additional.m3u",
-      "version": 3,
+      "version": 4,
       "enabled": true,
-      "sha256": "170a9e5c39fd072d91c98c0347f57376a8143630044c00c2b9fee25781e825f9",
+      "sha256": "3001f1f0cde83a26a0fdcacae8d41cc08dd534e6b5a5e0949a81a7b6373e44c0",
       "shortUrl": "https://is.gd/gtv_default_additional"
     },
     {
@@ -63,9 +63,9 @@
       "name": "Радіо UA",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-ua.m3u",
-      "version": 2,
+      "version": 3,
       "enabled": true,
-      "sha256": "0aa9e0ea8c4320ee99be529454b0301add9577ed2766d1da9be8674192bee06d",
+      "sha256": "38ae6ca27918897bcb232c5eeb355eb5ccf6429f4682ed64e183ee0d87cf5c5a",
       "shortUrl": "https://is.gd/gtv_radio_ua"
     },
     {
@@ -73,9 +73,9 @@
       "name": "Radio EN",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-en.m3u",
-      "version": 2,
+      "version": 3,
       "enabled": true,
-      "sha256": "5462a841687637bf7ce7b508c3bf535b18f698647dc753def1845e16218450cf",
+      "sha256": "d0269b65a72b99893dd8be334483dea61dc05b3d5e466f144dce9a46501bf311",
       "shortUrl": "https://is.gd/gtv_radio_en"
     },
     {

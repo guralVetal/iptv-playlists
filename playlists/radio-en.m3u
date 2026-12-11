@@ -1,397 +1,397 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Radio Paradise Main Mix (EU) 320k AAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9617a958-0601-11e8-ae97-52543be04c81",Radio Paradise Main Mix (EU) 320k AAC
+#EXTINF:-1 tvg-name="Radio Paradise Main Mix (EU) 320k AAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="Інше" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9617a958-0601-11e8-ae97-52543be04c81",Radio Paradise Main Mix (EU) 320k AAC
 http://stream-uk1.radioparadise.com/aac-320
-#EXTINF:-1 tvg-name="Classic Vinyl HD" tvg-logo="https://icecast.walmradio.com:8443/classic.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="d1a54d2e-623e-4970-ab11-35f7b56c5ec3",Classic Vinyl HD
+#EXTINF:-1 tvg-name="Classic Vinyl HD" tvg-logo="https://icecast.walmradio.com:8443/classic.jpg" group-title="Класична" tvg-language="English" tvg-country="US" radio="true" rb-uuid="d1a54d2e-623e-4970-ab11-35f7b56c5ec3",Classic Vinyl HD
 https://icecast.walmradio.com:8443/classic
-#EXTINF:-1 tvg-name="WALM 2 HD" tvg-logo="https://icecast.walmradio.com:8443/walm.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="64bb1467-2585-4454-a96f-34cfbc864d41",WALM 2 HD
+#EXTINF:-1 tvg-name="WALM 2 HD" tvg-logo="https://icecast.walmradio.com:8443/walm.jpg" group-title="Релігійні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="64bb1467-2585-4454-a96f-34cfbc864d41",WALM 2 HD
 https://icecast.walmradio.com:8443/walm2
-#EXTINF:-1 tvg-name="101 SMOOTH JAZZ" tvg-logo="http://101smoothjazz.com/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="d28420a4-eccf-47a2-ace1-088c7e7cb7e0",101 SMOOTH JAZZ
+#EXTINF:-1 tvg-name="101 SMOOTH JAZZ" tvg-logo="http://101smoothjazz.com/favicon.ico" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="d28420a4-eccf-47a2-ace1-088c7e7cb7e0",101 SMOOTH JAZZ
 http://jking.cdnstream1.com/b22139_128mp3
-#EXTINF:-1 tvg-name="Your Classical - Relax" tvg-logo="http://www.yourclassical.org/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960ac54b-0601-11e8-ae97-52543be04c81",Your Classical - Relax
+#EXTINF:-1 tvg-name="Your Classical - Relax" tvg-logo="http://www.yourclassical.org/apple-touch-icon.png" group-title="Класична" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960ac54b-0601-11e8-ae97-52543be04c81",Your Classical - Relax
 http://relax.stream.publicradio.org/relax.mp3
-#EXTINF:-1 tvg-name=".977 Country" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961d9b63-0601-11e8-ae97-52543be04c81",.977 Country
+#EXTINF:-1 tvg-name=".977 Country" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961d9b63-0601-11e8-ae97-52543be04c81",.977 Country
 http://15113.live.streamtheworld.com/977_COUNTRY_SC
-#EXTINF:-1 tvg-name=".977 80s" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961b7325-0601-11e8-ae97-52543be04c81",.977 80s
+#EXTINF:-1 tvg-name=".977 80s" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961b7325-0601-11e8-ae97-52543be04c81",.977 80s
 http://29318.live.streamtheworld.com/977_80_SC
-#EXTINF:-1 tvg-name=".977 Hitz" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961d5c4e-0601-11e8-ae97-52543be04c81",.977 Hitz
+#EXTINF:-1 tvg-name=".977 Hitz" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961d5c4e-0601-11e8-ae97-52543be04c81",.977 Hitz
 http://15313.live.streamtheworld.com:3690/977_HITS_SC
-#EXTINF:-1 tvg-name="Ambient Sleeping Pill" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961fa288-0601-11e8-ae97-52543be04c81",Ambient Sleeping Pill
+#EXTINF:-1 tvg-name="Ambient Sleeping Pill" group-title="Релакс і лаунж" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961fa288-0601-11e8-ae97-52543be04c81",Ambient Sleeping Pill
 http://radio.stereoscenic.com/asp-h
-#EXTINF:-1 tvg-name="Frisky" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961787d1-0601-11e8-ae97-52543be04c81",Frisky
+#EXTINF:-1 tvg-name="Frisky" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961787d1-0601-11e8-ae97-52543be04c81",Frisky
 http://stream2.friskyradio.com/frisky_mp3_hi
-#EXTINF:-1 tvg-name="Classic Vinyl HD Opus" tvg-logo="https://icecast.walmradio.com:8443/classic.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="6ce8da92-859f-4f96-a5e4-503c1ddfbfbf",Classic Vinyl HD Opus
+#EXTINF:-1 tvg-name="Classic Vinyl HD Opus" tvg-logo="https://icecast.walmradio.com:8443/classic.jpg" group-title="Класична" tvg-language="English" tvg-country="US" radio="true" rb-uuid="6ce8da92-859f-4f96-a5e4-503c1ddfbfbf",Classic Vinyl HD Opus
 https://icecast.walmradio.com:8443/classic_opus
-#EXTINF:-1 tvg-name="LBC Radio" tvg-logo="http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9614bbb6-0601-11e8-ae97-52543be04c81",LBC Radio
+#EXTINF:-1 tvg-name="LBC Radio" tvg-logo="http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9614bbb6-0601-11e8-ae97-52543be04c81",LBC Radio
 http://media-sov.musicradio.com/LBC973MP3Low
-#EXTINF:-1 tvg-name="Radio Caroline" tvg-logo="http://www.radiocaroline.co.uk/favicon.ico" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9606ceae-0601-11e8-ae97-52543be04c81",Radio Caroline
+#EXTINF:-1 tvg-name="Radio Caroline" tvg-logo="http://www.radiocaroline.co.uk/favicon.ico" group-title="Кантрі та фолк" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9606ceae-0601-11e8-ae97-52543be04c81",Radio Caroline
 http://78.129.202.200:8040/;
-#EXTINF:-1 tvg-name="SomaFM Groove Salad (128k MP3)" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960cf833-0601-11e8-ae97-52543be04c81",SomaFM Groove Salad (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Groove Salad (128k MP3)" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="Релакс і лаунж" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960cf833-0601-11e8-ae97-52543be04c81",SomaFM Groove Salad (128k MP3)
 https://ice4.somafm.com/groovesalad-128-mp3
-#EXTINF:-1 tvg-name=".977 The Mix" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961dbb40-0601-11e8-ae97-52543be04c81",.977 The Mix
+#EXTINF:-1 tvg-name=".977 The Mix" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961dbb40-0601-11e8-ae97-52543be04c81",.977 The Mix
 http://26343.live.streamtheworld.com:3690/977_MIX_SC
-#EXTINF:-1 tvg-name="Big R Radio - 80s Metal FM" tvg-logo="http://www.bigrradio.com/image/favicon/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96274cbb-0601-11e8-ae97-52543be04c81",Big R Radio - 80s Metal FM
+#EXTINF:-1 tvg-name="Big R Radio - 80s Metal FM" tvg-logo="http://www.bigrradio.com/image/favicon/apple-touch-icon.png" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96274cbb-0601-11e8-ae97-52543be04c81",Big R Radio - 80s Metal FM
 http://bigrradio.cdnstream1.com/5186_128
-#EXTINF:-1 tvg-name="Capital FM London" tvg-logo="http://assets6.capitalfm.com/2016/11/capital-3d-network-logo-large-canvas-1458228638-herowidev4-0.jpg" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="96200095-0601-11e8-ae97-52543be04c81",Capital FM London
+#EXTINF:-1 tvg-name="Capital FM London" tvg-logo="http://assets6.capitalfm.com/2016/11/capital-3d-network-logo-large-canvas-1458228638-herowidev4-0.jpg" group-title="Поп" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="96200095-0601-11e8-ae97-52543be04c81",Capital FM London
 http://media-ice.musicradio.com/CapitalMP3
-#EXTINF:-1 tvg-name="Heart 80s" tvg-logo="https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="c4077677-dc2f-11e9-a8ba-52543be04c81",Heart 80s
+#EXTINF:-1 tvg-name="Heart 80s" tvg-logo="https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" group-title="Ретро" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="c4077677-dc2f-11e9-a8ba-52543be04c81",Heart 80s
 https://media-ssl.musicradio.com/Heart80sMP3
-#EXTINF:-1 tvg-name="SomaFM Secret Agent (128k MP3)" tvg-logo="https://somafm.com/img3/secretagent-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960c7c81-0601-11e8-ae97-52543be04c81",SomaFM Secret Agent (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Secret Agent (128k MP3)" tvg-logo="https://somafm.com/img3/secretagent-400.jpg" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960c7c81-0601-11e8-ae97-52543be04c81",SomaFM Secret Agent (128k MP3)
 https://ice4.somafm.com/secretagent-128-mp3
-#EXTINF:-1 tvg-name="Hard Rock Heaven" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96336b01-0601-11e8-ae97-52543be04c81",Hard Rock Heaven
+#EXTINF:-1 tvg-name="Hard Rock Heaven" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96336b01-0601-11e8-ae97-52543be04c81",Hard Rock Heaven
 http://hydra.cdnstream.com/1521_128
-#EXTINF:-1 tvg-name="NPR 24 Hour Program Stream" tvg-logo="https://static-assets.npr.org/static/images/favicon/favicon-96x96.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="7ba4c184-fc2b-11e9-bbf2-52543be04c81",NPR 24 Hour Program Stream
+#EXTINF:-1 tvg-name="NPR 24 Hour Program Stream" tvg-logo="https://static-assets.npr.org/static/images/favicon/favicon-96x96.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="7ba4c184-fc2b-11e9-bbf2-52543be04c81",NPR 24 Hour Program Stream
 http://npr-ice.streamguys1.com/live.mp3
-#EXTINF:-1 tvg-name="LOVE RADIO Only Love Songs 70s80s90s - www.love.radio" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="7ab5fcfc-46ed-40be-9c47-27da8f8ef56c",LOVE RADIO Only Love Songs 70s80s90s - www.love.radio
+#EXTINF:-1 tvg-name="LOVE RADIO Only Love Songs 70s80s90s - www.love.radio" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="7ab5fcfc-46ed-40be-9c47-27da8f8ef56c",LOVE RADIO Only Love Songs 70s80s90s - www.love.radio
 http://shoutcast3.streamingmedia.it:3162/
-#EXTINF:-1 tvg-name="SomaFM Underground 80s (128k MP3)" tvg-logo="https://somafm.com/img3/u80s-400.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9614b5e5-0601-11e8-ae97-52543be04c81",SomaFM Underground 80s (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Underground 80s (128k MP3)" tvg-logo="https://somafm.com/img3/u80s-400.png" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9614b5e5-0601-11e8-ae97-52543be04c81",SomaFM Underground 80s (128k MP3)
 https://ice2.somafm.com/u80s-128-mp3
-#EXTINF:-1 tvg-name="Bassdrive" tvg-logo="https://thumbnailer.mixcloud.com/unsafe/160x160/extaudio/8/5/8/a/f8e6-9555-4eb9-8005-1ec4dabd55ce.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960cc332-0601-11e8-ae97-52543be04c81",Bassdrive
+#EXTINF:-1 tvg-name="Bassdrive" tvg-logo="https://thumbnailer.mixcloud.com/unsafe/160x160/extaudio/8/5/8/a/f8e6-9555-4eb9-8005-1ec4dabd55ce.jpg" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960cc332-0601-11e8-ae97-52543be04c81",Bassdrive
 http://bassdrive.radioca.st:8702/
-#EXTINF:-1 tvg-name="SomaFM Space Station Soma (128k AAC)" tvg-logo="https://somafm.com/img3/spacestation-400.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d3f6f-0601-11e8-ae97-52543be04c81",SomaFM Space Station Soma (128k AAC)
+#EXTINF:-1 tvg-name="SomaFM Space Station Soma (128k AAC)" tvg-logo="https://somafm.com/img3/spacestation-400.png" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d3f6f-0601-11e8-ae97-52543be04c81",SomaFM Space Station Soma (128k AAC)
 https://ice4.somafm.com/spacestation-128-aac
-#EXTINF:-1 tvg-name="NBC News Radio" tvg-logo="https://iscale.iheart.com/catalog/live/6043" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="8f6646dc-222a-4cbf-9f48-4bd60fea4493",NBC News Radio
+#EXTINF:-1 tvg-name="NBC News Radio" tvg-logo="https://iscale.iheart.com/catalog/live/6043" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="8f6646dc-222a-4cbf-9f48-4bd60fea4493",NBC News Radio
 http://stream.revma.ihrhls.com/zc6043
-#EXTINF:-1 tvg-name="WALM - Old Time Radio Opus" tvg-logo="https://icecast.walmradio.com:8443/otr.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="64b357e7-d9e9-4cb6-99b5-4cb6cef785cc",WALM - Old Time Radio Opus
+#EXTINF:-1 tvg-name="WALM - Old Time Radio Opus" tvg-logo="https://icecast.walmradio.com:8443/otr.jpg" group-title="Релакс і лаунж" tvg-language="English" tvg-country="US" radio="true" rb-uuid="64b357e7-d9e9-4cb6-99b5-4cb6cef785cc",WALM - Old Time Radio Opus
 https://icecast.walmradio.com:8443/otr_opus
-#EXTINF:-1 tvg-name="SomaFM PopTron (128k MP3)" tvg-logo="https://somafm.com/img3/poptron-400.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960e0117-0601-11e8-ae97-52543be04c81",SomaFM PopTron (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM PopTron (128k MP3)" tvg-logo="https://somafm.com/img3/poptron-400.png" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960e0117-0601-11e8-ae97-52543be04c81",SomaFM PopTron (128k MP3)
 https://ice2.somafm.com/poptron-128-mp3
-#EXTINF:-1 tvg-name="TMM 1" tvg-logo="https://cdn-profiles.tunein.com/s159857/images/logod.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9619e7d7-0601-11e8-ae97-52543be04c81",TMM 1
+#EXTINF:-1 tvg-name="TMM 1" tvg-logo="https://cdn-profiles.tunein.com/s159857/images/logod.png" group-title="Рок" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9619e7d7-0601-11e8-ae97-52543be04c81",TMM 1
 https://listen-msmn.sharp-stream.com/nme1.mp3
-#EXTINF:-1 tvg-name=".977 Smooth Jazz" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9610c519-0601-11e8-ae97-52543be04c81",.977 Smooth Jazz
+#EXTINF:-1 tvg-name=".977 Smooth Jazz" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9610c519-0601-11e8-ae97-52543be04c81",.977 Smooth Jazz
 http://18063.live.streamtheworld.com/977_SMOOJAZZ_SC
-#EXTINF:-1 tvg-name="SomaFM Indie Pop Rocks! (128k AAC)" tvg-logo="https://somafm.com/img3/indiepop-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96394224-0601-11e8-ae97-52543be04c81",SomaFM Indie Pop Rocks! (128k AAC)
+#EXTINF:-1 tvg-name="SomaFM Indie Pop Rocks! (128k AAC)" tvg-logo="https://somafm.com/img3/indiepop-400.jpg" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96394224-0601-11e8-ae97-52543be04c81",SomaFM Indie Pop Rocks! (128k AAC)
 https://ice2.somafm.com/indiepop-128-aac
-#EXTINF:-1 tvg-name="181.FM - Highway 181" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d4889-0601-11e8-ae97-52543be04c81",181.FM - Highway 181
+#EXTINF:-1 tvg-name="181.FM - Highway 181" tvg-logo="http://www.181.fm/favicon.ico" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d4889-0601-11e8-ae97-52543be04c81",181.FM - Highway 181
 http://listen.181fm.com/181-highway_128k.mp3
-#EXTINF:-1 tvg-name="SomaFM Left Coast 70s (320k MP3)" tvg-logo="https://somafm.com/img3/seventies400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961e37ee-0601-11e8-ae97-52543be04c81",SomaFM Left Coast 70s (320k MP3)
+#EXTINF:-1 tvg-name="SomaFM Left Coast 70s (320k MP3)" tvg-logo="https://somafm.com/img3/seventies400.jpg" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961e37ee-0601-11e8-ae97-52543be04c81",SomaFM Left Coast 70s (320k MP3)
 https://ice5.somafm.com/seventies-320-mp3
-#EXTINF:-1 tvg-name="Gold" tvg-logo="https://www.mygoldmusic.co.uk/assets_v4r/gold/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="0a1e0bb0-dc37-11e9-a8ba-52543be04c81",Gold
+#EXTINF:-1 tvg-name="Gold" tvg-logo="https://www.mygoldmusic.co.uk/assets_v4r/gold/img/favicon-196x196.png" group-title="Ретро" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="0a1e0bb0-dc37-11e9-a8ba-52543be04c81",Gold
 https://media-ssl.musicradio.com/GoldMP3
-#EXTINF:-1 tvg-name="LBC London (National stream)" tvg-logo="http://lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="963ad02f-0601-11e8-ae97-52543be04c81",LBC London (National stream)
+#EXTINF:-1 tvg-name="LBC London (National stream)" tvg-logo="http://lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="963ad02f-0601-11e8-ae97-52543be04c81",LBC London (National stream)
 http://media-ice.musicradio.com/LBCUKMP3Low
-#EXTINF:-1 tvg-name="BBC World Service" tvg-logo="https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="598c4d0e-6b06-43fb-bff4-717c591213a9",BBC World Service
+#EXTINF:-1 tvg-name="BBC World Service" tvg-logo="https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="598c4d0e-6b06-43fb-bff4-717c591213a9",BBC World Service
 https://stream.live.vc.bbcmedia.co.uk/bbc_world_service
-#EXTINF:-1 tvg-name=".977 Oldies" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961e6ff1-0601-11e8-ae97-52543be04c81",.977 Oldies
+#EXTINF:-1 tvg-name=".977 Oldies" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961e6ff1-0601-11e8-ae97-52543be04c81",.977 Oldies
 http://26433.live.streamtheworld.com:3690/977_OLDIES_SC
-#EXTINF:-1 tvg-name="Miami Beach Radio" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="cd477c35-d625-11e8-a54a-52543be04c81",Miami Beach Radio
+#EXTINF:-1 tvg-name="Miami Beach Radio" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="cd477c35-d625-11e8-a54a-52543be04c81",Miami Beach Radio
 https://streaming.radiostreamlive.com/miamibeachradio_devices
-#EXTINF:-1 tvg-name="Classic FM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Classic_FM_logo.svg/472px-Classic_FM_logo.svg.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="32da2113-229c-11e9-a80b-52543be04c81",Classic FM
+#EXTINF:-1 tvg-name="Classic FM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Classic_FM_logo.svg/472px-Classic_FM_logo.svg.png" group-title="Класична" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="32da2113-229c-11e9-a80b-52543be04c81",Classic FM
 http://media-ice.musicradio.com/ClassicFMMP3
-#EXTINF:-1 tvg-name="Smooth Chill" tvg-logo="https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="478fd7f4-dc36-11e9-a8ba-52543be04c81",Smooth Chill
+#EXTINF:-1 tvg-name="Smooth Chill" tvg-logo="https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" group-title="Релакс і лаунж" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="478fd7f4-dc36-11e9-a8ba-52543be04c81",Smooth Chill
 https://media-ssl.musicradio.com/ChillMP3
-#EXTINF:-1 tvg-name="Heart Dance" tvg-logo="https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="fa76f16f-dc31-11e9-a8ba-52543be04c81",Heart Dance
+#EXTINF:-1 tvg-name="Heart Dance" tvg-logo="https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="fa76f16f-dc31-11e9-a8ba-52543be04c81",Heart Dance
 https://media-ssl.musicradio.com/HeartDanceMP3
-#EXTINF:-1 tvg-name="Heart 90s" tvg-logo="https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="52bb00fe-dc31-11e9-a8ba-52543be04c81",Heart 90s
+#EXTINF:-1 tvg-name="Heart 90s" tvg-logo="https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" group-title="Ретро" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="52bb00fe-dc31-11e9-a8ba-52543be04c81",Heart 90s
 https://media-ssl.musicradio.com/Heart90sMP3
-#EXTINF:-1 tvg-name="2000 FM - RnB & Hip-Hop" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9628a1ee-0601-11e8-ae97-52543be04c81",2000 FM - RnB & Hip-Hop
+#EXTINF:-1 tvg-name="2000 FM - RnB & Hip-Hop" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9628a1ee-0601-11e8-ae97-52543be04c81",2000 FM - RnB & Hip-Hop
 http://bigrradio.cdnstream1.com/5105_128
-#EXTINF:-1 tvg-name="SomaFM Lush (128k MP3)" tvg-logo="https://somafm.com/img3/lush-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961173b5-0601-11e8-ae97-52543be04c81",SomaFM Lush (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Lush (128k MP3)" tvg-logo="https://somafm.com/img3/lush-400.jpg" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961173b5-0601-11e8-ae97-52543be04c81",SomaFM Lush (128k MP3)
 https://ice4.somafm.com/lush-128-mp3
-#EXTINF:-1 tvg-name="TMM 2" tvg-logo="https://cdn-profiles.tunein.com/s155539/images/logod.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9619e894-0601-11e8-ae97-52543be04c81",TMM 2
+#EXTINF:-1 tvg-name="TMM 2" tvg-logo="https://cdn-profiles.tunein.com/s155539/images/logod.png" group-title="Рок" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9619e894-0601-11e8-ae97-52543be04c81",TMM 2
 https://listen-msmn.sharp-stream.com/nme2.mp3
-#EXTINF:-1 tvg-name="Soft Classic Rock Radio" tvg-logo="https://cdn-radiotime-logos.tunein.com/s106474q.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="964071af-0601-11e8-ae97-52543be04c81",Soft Classic Rock Radio
+#EXTINF:-1 tvg-name="Soft Classic Rock Radio" tvg-logo="https://cdn-radiotime-logos.tunein.com/s106474q.png" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="964071af-0601-11e8-ae97-52543be04c81",Soft Classic Rock Radio
 http://64.71.133.122:8000/;
-#EXTINF:-1 tvg-name="WEOW FM 92.7" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="6325b56f-42b9-45d4-8e21-4a3b03791bbf",WEOW FM 92.7
+#EXTINF:-1 tvg-name="WEOW FM 92.7" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="6325b56f-42b9-45d4-8e21-4a3b03791bbf",WEOW FM 92.7
 http://ice42.securenetsystems.net/WEOW
-#EXTINF:-1 tvg-name="Chilltrax" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9614537a-0601-11e8-ae97-52543be04c81",Chilltrax
+#EXTINF:-1 tvg-name="Chilltrax" group-title="Релакс і лаунж" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9614537a-0601-11e8-ae97-52543be04c81",Chilltrax
 http://server1.chilltrax.com:9000/
-#EXTINF:-1 tvg-name="Fox News Radio" tvg-logo="https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="510aeeac-e7a0-41c2-aea2-e572e811ffe7",Fox News Radio
+#EXTINF:-1 tvg-name="Fox News Radio" tvg-logo="https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="510aeeac-e7a0-41c2-aea2-e572e811ffe7",Fox News Radio
 https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web
-#EXTINF:-1 tvg-name="101 SMOOTH JAZZ MELLOW MIX" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="934d1811-3412-4d2d-86c8-dd1d8fbb51a7",101 SMOOTH JAZZ MELLOW MIX
+#EXTINF:-1 tvg-name="101 SMOOTH JAZZ MELLOW MIX" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="934d1811-3412-4d2d-86c8-dd1d8fbb51a7",101 SMOOTH JAZZ MELLOW MIX
 http://streaming.live365.com/b48071_128mp3
-#EXTINF:-1 tvg-name="ChroniX Radio Metalcore" tvg-logo="https://storage.googleapis.com/wzukusers/user-27172421/images/fav-6a63dee4b19e4b57a9038cc5f853f41a/apple-touch-icon-120x120.png?v=fav-6a63dee4b19e4b57a9038cc5f853f41a" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="961185f5-0601-11e8-ae97-52543be04c81",ChroniX Radio Metalcore
+#EXTINF:-1 tvg-name="ChroniX Radio Metalcore" tvg-logo="https://storage.googleapis.com/wzukusers/user-27172421/images/fav-6a63dee4b19e4b57a9038cc5f853f41a/apple-touch-icon-120x120.png?v=fav-6a63dee4b19e4b57a9038cc5f853f41a" group-title="Рок" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="961185f5-0601-11e8-ae97-52543be04c81",ChroniX Radio Metalcore
 http://usa17.fastcast4u.com:5508/stream
-#EXTINF:-1 tvg-name="181.FM - Kickin' Country" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d4bdc-0601-11e8-ae97-52543be04c81",181.FM - Kickin' Country
+#EXTINF:-1 tvg-name="181.FM - Kickin' Country" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d4bdc-0601-11e8-ae97-52543be04c81",181.FM - Kickin' Country
 https://listen.181fm.com/181-kickincountry_128k.mp3
-#EXTINF:-1 tvg-name="70s 80s Disco Funk ModernSoul Boogie" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="bafbd6cc-65e0-4af7-907b-dd1c425e8917",70s 80s Disco Funk ModernSoul Boogie
+#EXTINF:-1 tvg-name="70s 80s Disco Funk ModernSoul Boogie" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="bafbd6cc-65e0-4af7-907b-dd1c425e8917",70s 80s Disco Funk ModernSoul Boogie
 https://discofunk.streamingmedia.it/usa
-#EXTINF:-1 tvg-name="RadioX UK" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="03387f8e-4a8b-4b2b-8740-5d35a5cc8c48",RadioX UK
+#EXTINF:-1 tvg-name="RadioX UK" group-title="Інше" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="03387f8e-4a8b-4b2b-8740-5d35a5cc8c48",RadioX UK
 http://icecast.thisisdax.com/RadioXUKMP3
-#EXTINF:-1 tvg-name="Radio Paradise Mellow Mix 320k AAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="d88c0d24-adb2-11e9-88f4-52543be04c81",Radio Paradise Mellow Mix 320k AAC
+#EXTINF:-1 tvg-name="Radio Paradise Mellow Mix 320k AAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="d88c0d24-adb2-11e9-88f4-52543be04c81",Radio Paradise Mellow Mix 320k AAC
 http://stream.radioparadise.com/mellow-320
-#EXTINF:-1 tvg-name="metal rock radio" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ceb6b3af-3bfb-4135-bace-9fa6fac9e8ac",metal rock radio
+#EXTINF:-1 tvg-name="metal rock radio" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ceb6b3af-3bfb-4135-bace-9fa6fac9e8ac",metal rock radio
 https://kathy.torontocast.com:2800/;
-#EXTINF:-1 tvg-name="LBC London (London stream) AAC" tvg-logo="http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961917f2-0601-11e8-ae97-52543be04c81",LBC London (London stream) AAC
+#EXTINF:-1 tvg-name="LBC London (London stream) AAC" tvg-logo="http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961917f2-0601-11e8-ae97-52543be04c81",LBC London (London stream) AAC
 http://media-sov.musicradio.com/LBCLondon
-#EXTINF:-1 tvg-name="181.FM - True Blues" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961e719c-0601-11e8-ae97-52543be04c81",181.FM - True Blues
+#EXTINF:-1 tvg-name="181.FM - True Blues" tvg-logo="http://www.181.fm/favicon.ico" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961e719c-0601-11e8-ae97-52543be04c81",181.FM - True Blues
 http://listen.181fm.com/181-blues_128k.mp3
-#EXTINF:-1 tvg-name="SomaFM Metal Detector (128k AAC)" tvg-logo="https://somafm.com/img3/metal-400.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960de41d-0601-11e8-ae97-52543be04c81",SomaFM Metal Detector (128k AAC)
+#EXTINF:-1 tvg-name="SomaFM Metal Detector (128k AAC)" tvg-logo="https://somafm.com/img3/metal-400.png" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960de41d-0601-11e8-ae97-52543be04c81",SomaFM Metal Detector (128k AAC)
 https://ice2.somafm.com/metal-128-aac
-#EXTINF:-1 tvg-name="SMOOTH JAZZ 24/7" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="3e2183ea-6fa4-40ec-93b3-887ce68ae67a",SMOOTH JAZZ 24/7
+#EXTINF:-1 tvg-name="SMOOTH JAZZ 24/7" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="3e2183ea-6fa4-40ec-93b3-887ce68ae67a",SMOOTH JAZZ 24/7
 http://jking.cdnstream1.com/b75154_128mp3
-#EXTINF:-1 tvg-name="Heart London 106.2 [AAC]" tvg-logo="http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9639448b-0601-11e8-ae97-52543be04c81",Heart London 106.2 [AAC]
+#EXTINF:-1 tvg-name="Heart London 106.2 [AAC]" tvg-logo="http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" group-title="Рок" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9639448b-0601-11e8-ae97-52543be04c81",Heart London 106.2 [AAC]
 http://media-ice.musicradio.com/HeartLondon
-#EXTINF:-1 tvg-name=".977 Comedy" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d2014-0601-11e8-ae97-52543be04c81",.977 Comedy
+#EXTINF:-1 tvg-name=".977 Comedy" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d2014-0601-11e8-ae97-52543be04c81",.977 Comedy
 http://17573.live.streamtheworld.com/977_COMEDY_SC
-#EXTINF:-1 tvg-name="Frisky Deep" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9612308f-0601-11e8-ae97-52543be04c81",Frisky Deep
+#EXTINF:-1 tvg-name="Frisky Deep" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9612308f-0601-11e8-ae97-52543be04c81",Frisky Deep
 http://deep.friskyradio.com/friskydeep_aachi
-#EXTINF:-1 tvg-name="Hot 108 JAMZ" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="c550de06-48be-11e8-b1b0-52543be04c81",Hot 108 JAMZ
+#EXTINF:-1 tvg-name="Hot 108 JAMZ" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="c550de06-48be-11e8-b1b0-52543be04c81",Hot 108 JAMZ
 http://sc.hot108.com:4000/
-#EXTINF:-1 tvg-name="LBC London News" tvg-logo="http://lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="973c88e9-bf3d-11e8-aaf2-52543be04c81",LBC London News
+#EXTINF:-1 tvg-name="LBC London News" tvg-logo="http://lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="973c88e9-bf3d-11e8-aaf2-52543be04c81",LBC London News
 http://media-ice.musicradio.com/LBC1152
-#EXTINF:-1 tvg-name="SmoothJazz.com 128k mp3" tvg-logo="https://www.smoothjazz.com/sites/default/files/theme/sj-circle-logo.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0eb3dbcf-05f7-480e-83f4-7718102a4820",SmoothJazz.com 128k mp3
+#EXTINF:-1 tvg-name="SmoothJazz.com 128k mp3" tvg-logo="https://www.smoothjazz.com/sites/default/files/theme/sj-circle-logo.png" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0eb3dbcf-05f7-480e-83f4-7718102a4820",SmoothJazz.com 128k mp3
 https://smoothjazz.cdnstream1.com/2585_128.mp3
-#EXTINF:-1 tvg-name="Radio Paradise Main Mix 128 AAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="d61e880e-e8f0-11e9-a96c-52543be04c81",Radio Paradise Main Mix 128 AAC
+#EXTINF:-1 tvg-name="Radio Paradise Main Mix 128 AAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="Інше" tvg-language="English" tvg-country="US" radio="true" rb-uuid="d61e880e-e8f0-11e9-a96c-52543be04c81",Radio Paradise Main Mix 128 AAC
 http://stream.radioparadise.com/aac-128
-#EXTINF:-1 tvg-name="Heart UK" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="283402b5-dc2e-11e9-a8ba-52543be04c81",Heart UK
+#EXTINF:-1 tvg-name="Heart UK" group-title="Поп" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="283402b5-dc2e-11e9-a8ba-52543be04c81",Heart UK
 http://media-ice.musicradio.com/HeartUKMP3
-#EXTINF:-1 tvg-name="Classic FM UK" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="1ee17d63-1702-11e8-ae97-52543be04c81",Classic FM UK
+#EXTINF:-1 tvg-name="Classic FM UK" group-title="Класична" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="1ee17d63-1702-11e8-ae97-52543be04c81",Classic FM UK
 http://media-the.musicradio.com/ClassicFM
-#EXTINF:-1 tvg-name="Calm Radio - Solo Piano" tvg-logo="https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="963b8a47-0601-11e8-ae97-52543be04c81",Calm Radio - Solo Piano
+#EXTINF:-1 tvg-name="Calm Radio - Solo Piano" tvg-logo="https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png" group-title="Релакс і лаунж" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="963b8a47-0601-11e8-ae97-52543be04c81",Calm Radio - Solo Piano
 http://streams.calmradio.com:1228/
-#EXTINF:-1 tvg-name="181.FM - Super 70s" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9627dc36-0601-11e8-ae97-52543be04c81",181.FM - Super 70s
+#EXTINF:-1 tvg-name="181.FM - Super 70s" tvg-logo="http://www.181.fm/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9627dc36-0601-11e8-ae97-52543be04c81",181.FM - Super 70s
 https://listen.181fm.com/181-70s_128k.mp3
-#EXTINF:-1 tvg-name="100hitz - Top 40" tvg-logo="https://100hitz.com/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="801f1ac1-7cf1-4fe6-befc-cce8a9263d9c",100hitz - Top 40
+#EXTINF:-1 tvg-name="100hitz - Top 40" tvg-logo="https://100hitz.com/favicon.ico" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="801f1ac1-7cf1-4fe6-befc-cce8a9263d9c",100hitz - Top 40
 http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM
-#EXTINF:-1 tvg-name="MSNBC" tvg-logo="https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/favicon-96x96.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0b2c57db-885d-46d8-bbee-0651449759f1",MSNBC
+#EXTINF:-1 tvg-name="MSNBC" tvg-logo="https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/favicon-96x96.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0b2c57db-885d-46d8-bbee-0651449759f1",MSNBC
 https://tunein.cdnstream1.com/3511_96.mp3
-#EXTINF:-1 tvg-name="BBC Afrique Radio" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/afrique/images/icons/icon-128x128.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="33d17f6d-df26-4524-8e55-79acfc796ac7",BBC Afrique Radio
+#EXTINF:-1 tvg-name="BBC Afrique Radio" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/afrique/images/icons/icon-128x128.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="33d17f6d-df26-4524-8e55-79acfc796ac7",BBC Afrique Radio
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_afrique_radio.m3u8
-#EXTINF:-1 tvg-name="SomaFM Fluid (128k MP3)" tvg-logo="https://somafm.com/img3/fluid-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9614e0a1-0601-11e8-ae97-52543be04c81",SomaFM Fluid (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Fluid (128k MP3)" tvg-logo="https://somafm.com/img3/fluid-400.jpg" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9614e0a1-0601-11e8-ae97-52543be04c81",SomaFM Fluid (128k MP3)
 https://ice6.somafm.com/fluid-128-mp3
-#EXTINF:-1 tvg-name="Techno.FM" tvg-logo="https://techno.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="b342f658-2726-11e8-91bf-52543be04c81",Techno.FM
+#EXTINF:-1 tvg-name="Techno.FM" tvg-logo="https://techno.fm/favicon.ico" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="b342f658-2726-11e8-91bf-52543be04c81",Techno.FM
 http://stream.techno.fm/radio.mp3
-#EXTINF:-1 tvg-name="181.FM - 90's Country" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638a3a5-0601-11e8-ae97-52543be04c81",181.FM - 90's Country
+#EXTINF:-1 tvg-name="181.FM - 90's Country" tvg-logo="http://www.181.fm/favicon.ico" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638a3a5-0601-11e8-ae97-52543be04c81",181.FM - 90's Country
 https://listen.181fm.com/181-90scountry_128k.mp3
-#EXTINF:-1 tvg-name="Radio Country Live New York" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962b764a-0601-11e8-ae97-52543be04c81",Radio Country Live New York
+#EXTINF:-1 tvg-name="Radio Country Live New York" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962b764a-0601-11e8-ae97-52543be04c81",Radio Country Live New York
 https://streaming.radiostreamlive.com/radiocountrylive_devices
-#EXTINF:-1 tvg-name="Megarock Radio 320k" tvg-logo="https://megarockradio.net/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="e5b81ad3-bb7d-41a5-a3d3-0f715434778e",Megarock Radio 320k
+#EXTINF:-1 tvg-name="Megarock Radio 320k" tvg-logo="https://megarockradio.net/favicon.ico" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="e5b81ad3-bb7d-41a5-a3d3-0f715434778e",Megarock Radio 320k
 https://stream3.megarockradio.net:80/
-#EXTINF:-1 tvg-name="Today's Hot Country" tvg-logo="https://www.todayshotcountry.com/wp-content/uploads/2016/10/cropped-siteicon-180x180.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="5facce98-2f87-11e8-91bf-52543be04c81",Today's Hot Country
+#EXTINF:-1 tvg-name="Today's Hot Country" tvg-logo="https://www.todayshotcountry.com/wp-content/uploads/2016/10/cropped-siteicon-180x180.png" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="5facce98-2f87-11e8-91bf-52543be04c81",Today's Hot Country
 http://ice.stream101.com:9016/stream
-#EXTINF:-1 tvg-name="2000 FM - Country" tvg-logo="http://2000fm.net/images/logo.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9628a3bb-0601-11e8-ae97-52543be04c81",2000 FM - Country
+#EXTINF:-1 tvg-name="2000 FM - Country" tvg-logo="http://2000fm.net/images/logo.png" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9628a3bb-0601-11e8-ae97-52543be04c81",2000 FM - Country
 http://bigrradio.cdnstream1.com/5103_128
-#EXTINF:-1 tvg-name="LBC London (London stream) MP3" tvg-logo="http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961bdac0-0601-11e8-ae97-52543be04c81",LBC London (London stream) MP3
+#EXTINF:-1 tvg-name="LBC London (London stream) MP3" tvg-logo="http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961bdac0-0601-11e8-ae97-52543be04c81",LBC London (London stream) MP3
 http://media-ice.musicradio.com/LBCLondonMP3Low
-#EXTINF:-1 tvg-name="CFRB News/Talk 1010 (Toronto, ON)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Newstalk_1010.png/200px-Newstalk_1010.png" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="9620b36f-0601-11e8-ae97-52543be04c81",CFRB News/Talk 1010 (Toronto, ON)
+#EXTINF:-1 tvg-name="CFRB News/Talk 1010 (Toronto, ON)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Newstalk_1010.png/200px-Newstalk_1010.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="9620b36f-0601-11e8-ae97-52543be04c81",CFRB News/Talk 1010 (Toronto, ON)
 http://29324.live.streamtheworld.com:3690/CFRBAMAAC_SC
-#EXTINF:-1 tvg-name="Radio X" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9617bbd8-0601-11e8-ae97-52543be04c81",Radio X
+#EXTINF:-1 tvg-name="Radio X" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="Рок" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9617bbd8-0601-11e8-ae97-52543be04c81",Radio X
 http://media-the.musicradio.com/RadioXUK
-#EXTINF:-1 tvg-name="Different Drumz DnB Radio" tvg-logo="http://www.differentdrumz.co.uk/wp-content/uploads/fbrfg/apple-touch-icon-114x114.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961bd688-0601-11e8-ae97-52543be04c81",Different Drumz DnB Radio
+#EXTINF:-1 tvg-name="Different Drumz DnB Radio" tvg-logo="http://www.differentdrumz.co.uk/wp-content/uploads/fbrfg/apple-touch-icon-114x114.png" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961bd688-0601-11e8-ae97-52543be04c81",Different Drumz DnB Radio
 http://andromeda.shoutca.st:8031/
-#EXTINF:-1 tvg-name="CBC Radio 1 Toronto" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP._kBBu0jkxW7vsBMbUIlxpwHaJA%26pid%3DApi&f=1" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="147a830e-fbc3-4260-9504-6dcc62530923",CBC Radio 1 Toronto
+#EXTINF:-1 tvg-name="CBC Radio 1 Toronto" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP._kBBu0jkxW7vsBMbUIlxpwHaJA%26pid%3DApi&f=1" group-title="Новини та розмовні" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="147a830e-fbc3-4260-9504-6dcc62530923",CBC Radio 1 Toronto
 https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
-#EXTINF:-1 tvg-name="SomaFM Heavyweight Reggae (256k MP3)" tvg-logo="https://somafm.com/img3/reggae400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="701106b9-59e3-11ea-be63-52543be04c81",SomaFM Heavyweight Reggae (256k MP3)
+#EXTINF:-1 tvg-name="SomaFM Heavyweight Reggae (256k MP3)" tvg-logo="https://somafm.com/img3/reggae400.jpg" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="701106b9-59e3-11ea-be63-52543be04c81",SomaFM Heavyweight Reggae (256k MP3)
 https://ice2.somafm.com/reggae-256-mp3
-#EXTINF:-1 tvg-name="# RdMix Classic Rock 70s 80s 90s" tvg-logo="https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="7afae7e3-8d06-42f5-b59e-a52d6e09e60e",# RdMix Classic Rock 70s 80s 90s
+#EXTINF:-1 tvg-name="# RdMix Classic Rock 70s 80s 90s" tvg-logo="https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg" group-title="Джаз і блюз" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="7afae7e3-8d06-42f5-b59e-a52d6e09e60e",# RdMix Classic Rock 70s 80s 90s
 https://cast1.torontocast.com:4610/stream
-#EXTINF:-1 tvg-name="100hitz The Mix - 80s 90s & Today's Hits" tvg-logo="https://100hitz.com/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="8383c13f-1dd5-4f33-a2dc-33e911b17048",100hitz The Mix - 80s 90s & Today's Hits
+#EXTINF:-1 tvg-name="100hitz The Mix - 80s 90s & Today's Hits" tvg-logo="https://100hitz.com/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="8383c13f-1dd5-4f33-a2dc-33e911b17048",100hitz The Mix - 80s 90s & Today's Hits
 http://pureplay.cdnstream1.com/6038_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1Nzc4NCwiaXNzIjoidGlzcnYifQ.pcgS3hF5YBvvbD9rJO3OMBWPgEGE037nPVwPu4hamPY%22
-#EXTINF:-1 tvg-name="Bob's Ska Radio" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="50071895-eda0-407d-ac37-08b4c157e1d7",Bob's Ska Radio
+#EXTINF:-1 tvg-name="Bob's Ska Radio" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="50071895-eda0-407d-ac37-08b4c157e1d7",Bob's Ska Radio
 http://51.255.235.165:5528/stream
-#EXTINF:-1 tvg-name="Radio Love Live New York" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961cc45e-0601-11e8-ae97-52543be04c81",Radio Love Live New York
+#EXTINF:-1 tvg-name="Radio Love Live New York" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961cc45e-0601-11e8-ae97-52543be04c81",Radio Love Live New York
 https://streaming.radiostreamlive.com/radiolovelive_devices
-#EXTINF:-1 tvg-name="LOVE.radio Only Love Songs 70s80s90s" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="6dea6c7d-9b22-4698-889f-e7c34203ee6a",LOVE.radio Only Love Songs 70s80s90s
+#EXTINF:-1 tvg-name="LOVE.radio Only Love Songs 70s80s90s" group-title="Поп" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="6dea6c7d-9b22-4698-889f-e7c34203ee6a",LOVE.radio Only Love Songs 70s80s90s
 https://loveradio.streamingmedia.it/england
-#EXTINF:-1 tvg-name="My70sRadio" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962b79be-0601-11e8-ae97-52543be04c81",My70sRadio
+#EXTINF:-1 tvg-name="My70sRadio" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962b79be-0601-11e8-ae97-52543be04c81",My70sRadio
 http://usa14.fastcast4u.com:5132/stream
-#EXTINF:-1 tvg-name="Radio X Manchester" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961796d7-0601-11e8-ae97-52543be04c81",Radio X Manchester
+#EXTINF:-1 tvg-name="Radio X Manchester" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="Інше" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961796d7-0601-11e8-ae97-52543be04c81",Radio X Manchester
 http://media-the.musicradio.com/RadioXManchester
-#EXTINF:-1 tvg-name="PulseEDM Dance Music Radio" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="963f9bfc-0601-11e8-ae97-52543be04c81",PulseEDM Dance Music Radio
+#EXTINF:-1 tvg-name="PulseEDM Dance Music Radio" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="963f9bfc-0601-11e8-ae97-52543be04c81",PulseEDM Dance Music Radio
 http://pulseedm.cdnstream1.com:8124/1373_128
-#EXTINF:-1 tvg-name="BBC Arabic Radio" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/arabic/images/icons/icon-128x128.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="fc4319aa-3c6a-4111-9529-dee11d079981",BBC Arabic Radio
+#EXTINF:-1 tvg-name="BBC Arabic Radio" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/arabic/images/icons/icon-128x128.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="fc4319aa-3c6a-4111-9529-dee11d079981",BBC Arabic Radio
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8
-#EXTINF:-1 tvg-name="WBBR 1130 Bloomberg Radio New York, NY" tvg-logo="https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96224885-0601-11e8-ae97-52543be04c81",WBBR 1130 Bloomberg Radio New York, NY
+#EXTINF:-1 tvg-name="WBBR 1130 Bloomberg Radio New York, NY" tvg-logo="https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96224885-0601-11e8-ae97-52543be04c81",WBBR 1130 Bloomberg Radio New York, NY
 http://15313.live.streamtheworld.com:3690/WBBRAMAAC_SC
-#EXTINF:-1 tvg-name="181.FM - 80's HairBand" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9637d635-0601-11e8-ae97-52543be04c81",181.FM - 80's HairBand
+#EXTINF:-1 tvg-name="181.FM - 80's HairBand" tvg-logo="http://www.181.fm/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9637d635-0601-11e8-ae97-52543be04c81",181.FM - 80's HairBand
 http://listen.181fm.com/181-hairband_128k.mp3
-#EXTINF:-1 tvg-name="St Louis Classic Rock" tvg-logo="http://stlouisclassicrock.com/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="20c223c9-f287-11e8-a471-52543be04c81",St Louis Classic Rock
+#EXTINF:-1 tvg-name="St Louis Classic Rock" tvg-logo="http://stlouisclassicrock.com/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="20c223c9-f287-11e8-a471-52543be04c81",St Louis Classic Rock
 http://74.208.89.18:8000/SLCR_highdef.mp3;
-#EXTINF:-1 tvg-name="BBC News HD (720P)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/2/24/BBC_News_HD_Logo.svg/2560px-BBC_News_HD_Logo.svg.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="ea391ded-00f0-47e0-841c-d92663e11854",BBC News HD (720P)
+#EXTINF:-1 tvg-name="BBC News HD (720P)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/2/24/BBC_News_HD_Logo.svg/2560px-BBC_News_HD_Logo.svg.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="ea391ded-00f0-47e0-841c-d92663e11854",BBC News HD (720P)
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
-#EXTINF:-1 tvg-name="BBC Radio 2 (128k)" tvg-logo="https://cdn-radiotime-logos.tunein.com/s24940q.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="3606ef8c-cd58-4440-8c47-dbf1e0cacdac",BBC Radio 2 (128k)
+#EXTINF:-1 tvg-name="BBC Radio 2 (128k)" tvg-logo="https://cdn-radiotime-logos.tunein.com/s24940q.png" group-title="Поп" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="3606ef8c-cd58-4440-8c47-dbf1e0cacdac",BBC Radio 2 (128k)
 http://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d128000.norewind.m3u8
-#EXTINF:-1 tvg-name="WSM 650 Nashville, TN" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96107c68-0601-11e8-ae97-52543be04c81",WSM 650 Nashville, TN
+#EXTINF:-1 tvg-name="WSM 650 Nashville, TN" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96107c68-0601-11e8-ae97-52543be04c81",WSM 650 Nashville, TN
 http://stream01048.westreamradio.com/wsm-am-mp3
-#EXTINF:-1 tvg-name="BBC Radio 5 Live (128k)" tvg-logo="https://cdn-radiotime-logos.tunein.com/s24943q.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="cae35448-1285-4f12-b3e0-2f4fdde00002",BBC Radio 5 Live (128k)
+#EXTINF:-1 tvg-name="BBC Radio 5 Live (128k)" tvg-logo="https://cdn-radiotime-logos.tunein.com/s24943q.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="cae35448-1285-4f12-b3e0-2f4fdde00002",BBC Radio 5 Live (128k)
 http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8
-#EXTINF:-1 tvg-name="181.FM - Comedy Club" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638b168-0601-11e8-ae97-52543be04c81",181.FM - Comedy Club
+#EXTINF:-1 tvg-name="181.FM - Comedy Club" tvg-logo="http://www.181.fm/favicon.ico" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638b168-0601-11e8-ae97-52543be04c81",181.FM - Comedy Club
 http://listen.181fm.com/181-comedy_128k.mp3
-#EXTINF:-1 tvg-name="181.FM - 90's Alternative" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638a4fb-0601-11e8-ae97-52543be04c81",181.FM - 90's Alternative
+#EXTINF:-1 tvg-name="181.FM - 90's Alternative" tvg-logo="http://www.181.fm/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638a4fb-0601-11e8-ae97-52543be04c81",181.FM - 90's Alternative
 http://listen.181fm.com/181-90salt_128k.mp3
-#EXTINF:-1 tvg-name="SomaFM Drone Zone (128k MP3)" tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960eb2e9-0601-11e8-ae97-52543be04c81",SomaFM Drone Zone (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Drone Zone (128k MP3)" tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="Релакс і лаунж" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960eb2e9-0601-11e8-ae97-52543be04c81",SomaFM Drone Zone (128k MP3)
 https://ice2.somafm.com/dronezone-128-mp3
-#EXTINF:-1 tvg-name="181.FM - Awesome 80's" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960ddb70-0601-11e8-ae97-52543be04c81",181.FM - Awesome 80's
+#EXTINF:-1 tvg-name="181.FM - Awesome 80's" tvg-logo="http://www.181.fm/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960ddb70-0601-11e8-ae97-52543be04c81",181.FM - Awesome 80's
 http://listen.181fm.com/181-awesome80s_128k.mp3
-#EXTINF:-1 tvg-name="70 80 90 Vibrazioni Rock Radio" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="d60869db-46e8-445f-8aaf-d09816e1d73e",70 80 90 Vibrazioni Rock Radio
+#EXTINF:-1 tvg-name="70 80 90 Vibrazioni Rock Radio" group-title="Джаз і блюз" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="d60869db-46e8-445f-8aaf-d09816e1d73e",70 80 90 Vibrazioni Rock Radio
 https://maggie.torontocast.com:2020/stream/vibrazionirockradio
-#EXTINF:-1 tvg-name="Ambient Modern" tvg-logo="https://ambientmodern.com/wp-content/uploads/2020/05/cropped-ambient-modern-3000-180x180.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961aeb3b-0601-11e8-ae97-52543be04c81",Ambient Modern
+#EXTINF:-1 tvg-name="Ambient Modern" tvg-logo="https://ambientmodern.com/wp-content/uploads/2020/05/cropped-ambient-modern-3000-180x180.png" group-title="Релакс і лаунж" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961aeb3b-0601-11e8-ae97-52543be04c81",Ambient Modern
 http://radio.stereoscenic.com/mod-h
-#EXTINF:-1 tvg-name="BBC Radio 6 Music" tvg-logo="https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="1c6dcd6f-88c6-4fd4-8191-078435168e85",BBC Radio 6 Music
+#EXTINF:-1 tvg-name="BBC Radio 6 Music" tvg-logo="https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png" group-title="Джаз і блюз" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="1c6dcd6f-88c6-4fd4-8191-078435168e85",BBC Radio 6 Music
 http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8
-#EXTINF:-1 tvg-name="CTV News Audio Channel" tvg-logo="http://www.ctvnews.ca/pf/resources/images/ctvnews/favicon.ico?d=111" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="9644c8f4-0601-11e8-ae97-52543be04c81",CTV News Audio Channel
+#EXTINF:-1 tvg-name="CTV News Audio Channel" tvg-logo="http://www.ctvnews.ca/pf/resources/images/ctvnews/favicon.ico?d=111" group-title="Новини та розмовні" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="9644c8f4-0601-11e8-ae97-52543be04c81",CTV News Audio Channel
 http://26103.live.streamtheworld.com/TV_CTV_NEWSAAC_SC
-#EXTINF:-1 tvg-name="181.FM - The Rock! (HardRock)" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962af33f-0601-11e8-ae97-52543be04c81",181.FM - The Rock! (HardRock)
+#EXTINF:-1 tvg-name="181.FM - The Rock! (HardRock)" tvg-logo="http://www.181.fm/favicon.ico" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962af33f-0601-11e8-ae97-52543be04c81",181.FM - The Rock! (HardRock)
 http://listen.181fm.com/181-hardrock_128k.mp3
-#EXTINF:-1 tvg-name="Nature Radio Rain" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="95277bca-2c9a-4c08-b2e7-0854e5793f8e",Nature Radio Rain
+#EXTINF:-1 tvg-name="Nature Radio Rain" group-title="Релакс і лаунж" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="95277bca-2c9a-4c08-b2e7-0854e5793f8e",Nature Radio Rain
 https://maggie.torontocast.com:2020/stream/natureradiorain
-#EXTINF:-1 tvg-name="DanceRadioUK - Dance UK" tvg-logo="https://danceradiouk.com/wp-content/uploads/2021/02/druk300-150x150.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="962a93da-0601-11e8-ae97-52543be04c81",DanceRadioUK - Dance UK
+#EXTINF:-1 tvg-name="DanceRadioUK - Dance UK" tvg-logo="https://danceradiouk.com/wp-content/uploads/2021/02/druk300-150x150.png" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="962a93da-0601-11e8-ae97-52543be04c81",DanceRadioUK - Dance UK
 http://uk2.internet-radio.com:8024/stream
-#EXTINF:-1 tvg-name="TRAP RADIO TRAP.radio" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="63c56fba-2e27-4983-a78e-5798aba8d73a",TRAP RADIO TRAP.radio
+#EXTINF:-1 tvg-name="TRAP RADIO TRAP.radio" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="63c56fba-2e27-4983-a78e-5798aba8d73a",TRAP RADIO TRAP.radio
 https://trapradio.streamingmedia.it/play
-#EXTINF:-1 tvg-name="KPFA" tvg-logo="https://kpfa.org/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="662f715d-0b0c-4986-84e2-0cfb465caaf2",KPFA
+#EXTINF:-1 tvg-name="KPFA" tvg-logo="https://kpfa.org/favicon.ico" group-title="Інше" tvg-language="English" tvg-country="US" radio="true" rb-uuid="662f715d-0b0c-4986-84e2-0cfb465caaf2",KPFA
 https://streams.kpfa.org:8443/kpfa
-#EXTINF:-1 tvg-name="181.FM - Real Country" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960cb16e-0601-11e8-ae97-52543be04c81",181.FM - Real Country
+#EXTINF:-1 tvg-name="181.FM - Real Country" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960cb16e-0601-11e8-ae97-52543be04c81",181.FM - Real Country
 http://listen.181fm.com/181-realcountry_128k.mp3
-#EXTINF:-1 tvg-name="Truckers Radio USA" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ef54fc76-d141-11e9-a861-52543be04c81",Truckers Radio USA
+#EXTINF:-1 tvg-name="Truckers Radio USA" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ef54fc76-d141-11e9-a861-52543be04c81",Truckers Radio USA
 http://streamer.radio.co/s81d30349a/low
-#EXTINF:-1 tvg-name="Comedy 104 - Radiostorm" tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="c2958dcc-75ad-4ece-8781-6a465f4fb09f",Comedy 104 - Radiostorm
+#EXTINF:-1 tvg-name="Comedy 104 - Radiostorm" tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="c2958dcc-75ad-4ece-8781-6a465f4fb09f",Comedy 104 - Radiostorm
 https://ais-sa5.cdnstream1.com/b42761_64mp3
-#EXTINF:-1 tvg-name="Linn Jazz" tvg-logo="https://www.linn.co.uk/" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="73490696-3343-4fa2-8045-b8d11e3bb0fb",Linn Jazz
+#EXTINF:-1 tvg-name="Linn Jazz" tvg-logo="https://www.linn.co.uk/" group-title="Джаз і блюз" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="73490696-3343-4fa2-8045-b8d11e3bb0fb",Linn Jazz
 http://radio.linn.co.uk:8000/autodj
-#EXTINF:-1 tvg-name="# 100 GREATEST HEAVY METAL" tvg-logo="https://static.wixstatic.com/media/f361b3_a5ce07773ea14d209785044fbeb26dca~mv2.jpg" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="d0df2a51-9cd3-4f3e-977d-aab92ddef7a3",# 100 GREATEST HEAVY METAL
+#EXTINF:-1 tvg-name="# 100 GREATEST HEAVY METAL" tvg-logo="https://static.wixstatic.com/media/f361b3_a5ce07773ea14d209785044fbeb26dca~mv2.jpg" group-title="Ретро" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="d0df2a51-9cd3-4f3e-977d-aab92ddef7a3",# 100 GREATEST HEAVY METAL
 https://cast1.torontocast.com:4660/stream
-#EXTINF:-1 tvg-name="Radio Paradise Rock Mix FLAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="786d2939-00eb-479d-b3f0-f0f7673ea7e0",Radio Paradise Rock Mix FLAC
+#EXTINF:-1 tvg-name="Radio Paradise Rock Mix FLAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="786d2939-00eb-479d-b3f0-f0f7673ea7e0",Radio Paradise Rock Mix FLAC
 https://stream.radioparadise.com/rock-flac
-#EXTINF:-1 tvg-name="Linn Classical" tvg-logo="https://small.linncdn.com/website/responsive/images/icons/linn-icon-x120.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="686a0847-a519-460d-b351-831e1a80d516",Linn Classical
+#EXTINF:-1 tvg-name="Linn Classical" tvg-logo="https://small.linncdn.com/website/responsive/images/icons/linn-icon-x120.png" group-title="Класична" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="686a0847-a519-460d-b351-831e1a80d516",Linn Classical
 http://radio.linn.co.uk:8004/autodj
-#EXTINF:-1 tvg-name="SomaFM Secret Agent (32k AAC)" tvg-logo="https://somafm.com/img3/secretagent-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d68cf-0601-11e8-ae97-52543be04c81",SomaFM Secret Agent (32k AAC)
+#EXTINF:-1 tvg-name="SomaFM Secret Agent (32k AAC)" tvg-logo="https://somafm.com/img3/secretagent-400.jpg" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d68cf-0601-11e8-ae97-52543be04c81",SomaFM Secret Agent (32k AAC)
 https://ice4.somafm.com/secretagent-32-aac
-#EXTINF:-1 tvg-name="FUNKY RADIO - Only Funk Music (60's & 70's)" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="439fafd7-b35b-4a6c-b22f-d9e4fbd9dfd4",FUNKY RADIO - Only Funk Music (60's & 70's)
+#EXTINF:-1 tvg-name="FUNKY RADIO - Only Funk Music (60's & 70's)" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="439fafd7-b35b-4a6c-b22f-d9e4fbd9dfd4",FUNKY RADIO - Only Funk Music (60's & 70's)
 https://funkyradio.streamingmedia.it/audio.aac
-#EXTINF:-1 tvg-name="Exclusively Dire Straits" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="70ce5567-4d1e-4a07-baa5-f5f08ca4b2f6",Exclusively Dire Straits
+#EXTINF:-1 tvg-name="Exclusively Dire Straits" group-title="Рок" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="70ce5567-4d1e-4a07-baa5-f5f08ca4b2f6",Exclusively Dire Straits
 https://streaming.exclusive.radio/er/direstraits/icecast.audio
-#EXTINF:-1 tvg-name="SomaFM Deep Space One (32k AAC)" tvg-logo="http://somafm.com/img3/deepspaceone-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="6f73bc13-3c4b-11e8-b74d-52543be04c81",SomaFM Deep Space One (32k AAC)
+#EXTINF:-1 tvg-name="SomaFM Deep Space One (32k AAC)" tvg-logo="http://somafm.com/img3/deepspaceone-400.jpg" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="6f73bc13-3c4b-11e8-b74d-52543be04c81",SomaFM Deep Space One (32k AAC)
 https://ice4.somafm.com/deepspaceone-32-aac
-#EXTINF:-1 tvg-name="BBC Radio 4 Extra (128k)" tvg-logo="https://cdn-radiotime-logos.tunein.com/s6839q.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="ccd9d009-b369-4451-9ebb-a2138bed734f",BBC Radio 4 Extra (128k)
+#EXTINF:-1 tvg-name="BBC Radio 4 Extra (128k)" tvg-logo="https://cdn-radiotime-logos.tunein.com/s6839q.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="ccd9d009-b369-4451-9ebb-a2138bed734f",BBC Radio 4 Extra (128k)
 http://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio%3d128000.norewind.m3u8
-#EXTINF:-1 tvg-name="BBC Radio 3 (128k)" tvg-logo="https://cdn-radiotime-logos.tunein.com/s24941q.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="03e68f6d-1ca3-459f-891a-c55d84711646",BBC Radio 3 (128k)
+#EXTINF:-1 tvg-name="BBC Radio 3 (128k)" tvg-logo="https://cdn-radiotime-logos.tunein.com/s24941q.png" group-title="Класична" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="03e68f6d-1ca3-459f-891a-c55d84711646",BBC Radio 3 (128k)
 http://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d128000.norewind.m3u8
-#EXTINF:-1 tvg-name="SomaFM Left Coast 70s (128k MP3)" tvg-logo="https://somafm.com/img3/seventies400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961210eb-0601-11e8-ae97-52543be04c81",SomaFM Left Coast 70s (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Left Coast 70s (128k MP3)" tvg-logo="https://somafm.com/img3/seventies400.jpg" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961210eb-0601-11e8-ae97-52543be04c81",SomaFM Left Coast 70s (128k MP3)
 https://ice2.somafm.com/seventies-128-mp3
-#EXTINF:-1 tvg-name=".100 Hip hop and RNB FM" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="7eb9e8ed-47f6-4cae-889a-774f6462db5f",.100 Hip hop and RNB FM
+#EXTINF:-1 tvg-name=".100 Hip hop and RNB FM" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="7eb9e8ed-47f6-4cae-889a-774f6462db5f",.100 Hip hop and RNB FM
 https://ice64.securenetsystems.net/LFTM
-#EXTINF:-1 tvg-name="SomaFM Boot Liquor (320k MP3)" tvg-logo="https://somafm.com/img3/bootliquor-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ffe33802-6417-11e9-a622-52543be04c81",SomaFM Boot Liquor (320k MP3)
+#EXTINF:-1 tvg-name="SomaFM Boot Liquor (320k MP3)" tvg-logo="https://somafm.com/img3/bootliquor-400.jpg" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ffe33802-6417-11e9-a622-52543be04c81",SomaFM Boot Liquor (320k MP3)
 https://ice5.somafm.com/bootliquor-320-mp3
-#EXTINF:-1 tvg-name="Gold AM 1548 London" tvg-logo="http://www.mygoldmusic.co.uk/assets_v4r/gold/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="96222e78-0601-11e8-ae97-52543be04c81",Gold AM 1548 London
+#EXTINF:-1 tvg-name="Gold AM 1548 London" tvg-logo="http://www.mygoldmusic.co.uk/assets_v4r/gold/img/favicon-196x196.png" group-title="Ретро" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="96222e78-0601-11e8-ae97-52543be04c81",Gold AM 1548 London
 http://media-ice.musicradio.com/GoldMP3
-#EXTINF:-1 tvg-name="SomaFM Sonic Universe (128k MP3)" tvg-logo="https://somafm.com/img3/sonicuniverse-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961249b2-0601-11e8-ae97-52543be04c81",SomaFM Sonic Universe (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Sonic Universe (128k MP3)" tvg-logo="https://somafm.com/img3/sonicuniverse-400.jpg" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961249b2-0601-11e8-ae97-52543be04c81",SomaFM Sonic Universe (128k MP3)
 https://ice6.somafm.com/sonicuniverse-128-mp3
-#EXTINF:-1 tvg-name=".977 90s" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960761d5-0601-11e8-ae97-52543be04c81",.977 90s
+#EXTINF:-1 tvg-name=".977 90s" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960761d5-0601-11e8-ae97-52543be04c81",.977 90s
 http://29318.live.streamtheworld.com/977_90_SC
-#EXTINF:-1 tvg-name="Radio Paradise Mellow Mix FLAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="02f3876d-ee77-449b-bae4-6cbb335d414b",Radio Paradise Mellow Mix FLAC
+#EXTINF:-1 tvg-name="Radio Paradise Mellow Mix FLAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="02f3876d-ee77-449b-bae4-6cbb335d414b",Radio Paradise Mellow Mix FLAC
 https://stream.radioparadise.com/mellow-flac
-#EXTINF:-1 tvg-name="Frisky Chill" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96185a6d-0601-11e8-ae97-52543be04c81",Frisky Chill
+#EXTINF:-1 tvg-name="Frisky Chill" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96185a6d-0601-11e8-ae97-52543be04c81",Frisky Chill
 http://chill.friskyradio.com/friskychill_mp3_high
-#EXTINF:-1 tvg-name="Christian Power Praise Dot Net" tvg-logo="https://www.christianpowerpraise.net/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96147f07-0601-11e8-ae97-52543be04c81",Christian Power Praise Dot Net
+#EXTINF:-1 tvg-name="Christian Power Praise Dot Net" tvg-logo="https://www.christianpowerpraise.net/apple-touch-icon.png" group-title="Релігійні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96147f07-0601-11e8-ae97-52543be04c81",Christian Power Praise Dot Net
 https://listen.christianrock.net/stream/13/
-#EXTINF:-1 tvg-name="Crucial Velocity Radio" tvg-logo="http://crucialvelocity.ca/CrucialVelocityLogo.jpg" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="768a27cc-bb26-11e9-acb2-52543be04c81",Crucial Velocity Radio
+#EXTINF:-1 tvg-name="Crucial Velocity Radio" tvg-logo="http://crucialvelocity.ca/CrucialVelocityLogo.jpg" group-title="Рок" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="768a27cc-bb26-11e9-acb2-52543be04c81",Crucial Velocity Radio
 http://ais-sa2.cdnstream1.com/1369_128
-#EXTINF:-1 tvg-name="Radio X London (MP3)" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="96112075-0601-11e8-ae97-52543be04c81",Radio X London (MP3)
+#EXTINF:-1 tvg-name="Radio X London (MP3)" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="Інше" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="96112075-0601-11e8-ae97-52543be04c81",Radio X London (MP3)
 http://media-the.musicradio.com/RadioXLondonMP3
-#EXTINF:-1 tvg-name="GotRadio - Top 40" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="4d0e856c-3766-41a3-9c89-fc947611ff11",GotRadio - Top 40
+#EXTINF:-1 tvg-name="GotRadio - Top 40" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="4d0e856c-3766-41a3-9c89-fc947611ff11",GotRadio - Top 40
 http://pureplay.cdnstream1.com/6024_128.mp3
-#EXTINF:-1 tvg-name="SomaFM Suburbs of Goa (128k AAC)" tvg-logo="https://somafm.com/img3/suburbsofgoa-400.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9614f116-0601-11e8-ae97-52543be04c81",SomaFM Suburbs of Goa (128k AAC)
+#EXTINF:-1 tvg-name="SomaFM Suburbs of Goa (128k AAC)" tvg-logo="https://somafm.com/img3/suburbsofgoa-400.png" group-title="Інше" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9614f116-0601-11e8-ae97-52543be04c81",SomaFM Suburbs of Goa (128k AAC)
 https://ice6.somafm.com/suburbsofgoa-128-aac
-#EXTINF:-1 tvg-name=".977 Jamz" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961ec4b7-0601-11e8-ae97-52543be04c81",.977 Jamz
+#EXTINF:-1 tvg-name=".977 Jamz" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961ec4b7-0601-11e8-ae97-52543be04c81",.977 Jamz
 http://15113.live.streamtheworld.com:3690/977_JAMZ_SC
-#EXTINF:-1 tvg-name="Big R Radio - 80s and 90s Pop Mix" tvg-logo="http://www.bigrradio.com/image/favicon/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96288fcc-0601-11e8-ae97-52543be04c81",Big R Radio - 80s and 90s Pop Mix
+#EXTINF:-1 tvg-name="Big R Radio - 80s and 90s Pop Mix" tvg-logo="http://www.bigrradio.com/image/favicon/apple-touch-icon.png" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96288fcc-0601-11e8-ae97-52543be04c81",Big R Radio - 80s and 90s Pop Mix
 http://bigrradio.cdnstream1.com/5183_128
-#EXTINF:-1 tvg-name="181.FM - Classic Hits 181" tvg-logo="http://www.181.fm/images/playerlanding/181.FM.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961fa34a-0601-11e8-ae97-52543be04c81",181.FM - Classic Hits 181
+#EXTINF:-1 tvg-name="181.FM - Classic Hits 181" tvg-logo="http://www.181.fm/images/playerlanding/181.FM.jpg" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961fa34a-0601-11e8-ae97-52543be04c81",181.FM - Classic Hits 181
 http://listen.181fm.com/181-greatoldies_128k.mp3
-#EXTINF:-1 tvg-name="GotRadio - 90s Alternative" tvg-logo="http://www.gotradio.com/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="738363a2-edee-4ac6-b110-2ef70c4d06b9",GotRadio - 90s Alternative
+#EXTINF:-1 tvg-name="GotRadio - 90s Alternative" tvg-logo="http://www.gotradio.com/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="738363a2-edee-4ac6-b110-2ef70c4d06b9",GotRadio - 90s Alternative
 http://pureplay.cdnstream1.com/6039_128.mp3
-#EXTINF:-1 tvg-name="SomaFM Beat Blender (128k MP3)" tvg-logo="https://somafm.com/img3/beatblender-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960eb232-0601-11e8-ae97-52543be04c81",SomaFM Beat Blender (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Beat Blender (128k MP3)" tvg-logo="https://somafm.com/img3/beatblender-400.jpg" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960eb232-0601-11e8-ae97-52543be04c81",SomaFM Beat Blender (128k MP3)
 https://ice2.somafm.com/beatblender-128-mp3
-#EXTINF:-1 tvg-name="181.FM - Classical Guitar" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96257742-0601-11e8-ae97-52543be04c81",181.FM - Classical Guitar
+#EXTINF:-1 tvg-name="181.FM - Classical Guitar" tvg-logo="http://www.181.fm/favicon.ico" group-title="Класична" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96257742-0601-11e8-ae97-52543be04c81",181.FM - Classical Guitar
 https://listen.181fm.com/181-classicalguitar_128k.mp3
-#EXTINF:-1 tvg-name="Radiostorm - Comedy 104" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="a030301c-2fcc-4621-94f6-e09002c47fc1",Radiostorm - Comedy 104
+#EXTINF:-1 tvg-name="Radiostorm - Comedy 104" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="a030301c-2fcc-4621-94f6-e09002c47fc1",Radiostorm - Comedy 104
 http://streaming.live365.com/b42761_64mp3
-#EXTINF:-1 tvg-name="Radiostorm - Rock 104 - Classic Rock" tvg-logo="https://cdn-profiles.tunein.com/s48938/images/logod.png?t=637036447340000000" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="080499ac-362b-4331-ab81-e518c37d6792",Radiostorm - Rock 104 - Classic Rock
+#EXTINF:-1 tvg-name="Radiostorm - Rock 104 - Classic Rock" tvg-logo="https://cdn-profiles.tunein.com/s48938/images/logod.png?t=637036447340000000" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="080499ac-362b-4331-ab81-e518c37d6792",Radiostorm - Rock 104 - Classic Rock
 http://streaming.live365.com/b47785_128mp3
-#EXTINF:-1 tvg-name="hd radio - classic rock" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9582fa91-6aa7-49ef-bdf0-c1c2831f2003",hd radio - classic rock
+#EXTINF:-1 tvg-name="hd radio - classic rock" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9582fa91-6aa7-49ef-bdf0-c1c2831f2003",hd radio - classic rock
 http://rosetta.shoutca.st:8352/stream
-#EXTINF:-1 tvg-name="Weymouth Rocks (Medium Bitrate)" tvg-logo="https://android2.blob.core.windows.net/castmyurl/WeymouthRocks400.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="62ef2552-35e9-433a-b747-efdae52bfe4f",Weymouth Rocks (Medium Bitrate)
+#EXTINF:-1 tvg-name="Weymouth Rocks (Medium Bitrate)" tvg-logo="https://android2.blob.core.windows.net/castmyurl/WeymouthRocks400.png" group-title="Рок" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="62ef2552-35e9-433a-b747-efdae52bfe4f",Weymouth Rocks (Medium Bitrate)
 http://cast1.asurahosting.com:8621/med
-#EXTINF:-1 tvg-name="TruckersFM" tvg-logo="https://truckers.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="b445d099-6958-11ea-b1cf-52543be04c81",TruckersFM
+#EXTINF:-1 tvg-name="TruckersFM" tvg-logo="https://truckers.fm/favicon.ico" group-title="Поп" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="b445d099-6958-11ea-b1cf-52543be04c81",TruckersFM
 http://radio.truckers.fm/
-#EXTINF:-1 tvg-name="Cool Jazz Florida" tvg-logo="https://cdn-radiotime-logos.tunein.com/s218788q.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="1b1c9885-484f-11e9-aa55-52543be04c81",Cool Jazz Florida
+#EXTINF:-1 tvg-name="Cool Jazz Florida" tvg-logo="https://cdn-radiotime-logos.tunein.com/s218788q.png" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="1b1c9885-484f-11e9-aa55-52543be04c81",Cool Jazz Florida
 http://162.244.80.20:6948/
-#EXTINF:-1 tvg-name="Radio Free Phoenix" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="49073dad-70d4-456c-a074-007a6aff1ad2",Radio Free Phoenix
+#EXTINF:-1 tvg-name="Radio Free Phoenix" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="49073dad-70d4-456c-a074-007a6aff1ad2",Radio Free Phoenix
 http://69.162.73.34:8124/;stream.nsv
-#EXTINF:-1 tvg-name="Calm Radio - Bach" tvg-logo="https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="962ece3f-0601-11e8-ae97-52543be04c81",Calm Radio - Bach
+#EXTINF:-1 tvg-name="Calm Radio - Bach" tvg-logo="https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png" group-title="Класична" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="962ece3f-0601-11e8-ae97-52543be04c81",Calm Radio - Bach
 http://streams.calmradio.com:6828/stream
-#EXTINF:-1 tvg-name="Heart" tvg-logo="http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="963c8518-0601-11e8-ae97-52543be04c81",Heart
+#EXTINF:-1 tvg-name="Heart" tvg-logo="http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" group-title="Ретро" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="963c8518-0601-11e8-ae97-52543be04c81",Heart
 http://media-the.musicradio.com/HeartNorthLancsCumbria
-#EXTINF:-1 tvg-name="The Independent FM" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="a722ad53-b10d-4087-85d8-5fabe061f758",The Independent FM
+#EXTINF:-1 tvg-name="The Independent FM" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="a722ad53-b10d-4087-85d8-5fabe061f758",The Independent FM
 https://listen.radioking.com/radio/293701/stream/340084
-#EXTINF:-1 tvg-name="1460 ESPN Deportes" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ebc56104-6898-4609-aa8c-7cfe7a66cb3f",1460 ESPN Deportes
+#EXTINF:-1 tvg-name="1460 ESPN Deportes" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ebc56104-6898-4609-aa8c-7cfe7a66cb3f",1460 ESPN Deportes
 https://playerservices.streamtheworld.com/api/livestream-redirect/KENOAMAAC.aac
-#EXTINF:-1 tvg-name="Radiostorm - At Work 104" tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="7145c05c-8b59-4553-85a0-6e9688d12925",Radiostorm - At Work 104
+#EXTINF:-1 tvg-name="Radiostorm - At Work 104" tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="7145c05c-8b59-4553-85a0-6e9688d12925",Radiostorm - At Work 104
 http://streaming.live365.com/b30572_128mp3
-#EXTINF:-1 tvg-name="181.FM - Soul" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96191df4-0601-11e8-ae97-52543be04c81",181.FM - Soul
+#EXTINF:-1 tvg-name="181.FM - Soul" tvg-logo="http://www.181.fm/favicon.ico" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96191df4-0601-11e8-ae97-52543be04c81",181.FM - Soul
 http://listen.181fm.com/181-soul_128k.mp3
-#EXTINF:-1 tvg-name="Dance UK Radio danceradiouk" tvg-logo="https://www.danceradiouk.com/wp-content/uploads/2021/02/druk300-150x150.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="0dc3dc2d-04a1-4d53-9995-e1104fc637f6",Dance UK Radio danceradiouk
+#EXTINF:-1 tvg-name="Dance UK Radio danceradiouk" tvg-logo="https://www.danceradiouk.com/wp-content/uploads/2021/02/druk300-150x150.png" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="0dc3dc2d-04a1-4d53-9995-e1104fc637f6",Dance UK Radio danceradiouk
 http://51.89.148.171:8022/stream
-#EXTINF:-1 tvg-name="Deeper Shades Of House" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="e3e406b3-1500-4b77-93a6-80fa6eab70a6",Deeper Shades Of House
+#EXTINF:-1 tvg-name="Deeper Shades Of House" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="e3e406b3-1500-4b77-93a6-80fa6eab70a6",Deeper Shades Of House
 http://andromeda.housejunkie.ca:8000/radio.mp3
-#EXTINF:-1 tvg-name="SomaFM Groove Salad (128k AAC)" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962aa032-0601-11e8-ae97-52543be04c81",SomaFM Groove Salad (128k AAC)
+#EXTINF:-1 tvg-name="SomaFM Groove Salad (128k AAC)" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="Релакс і лаунж" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962aa032-0601-11e8-ae97-52543be04c81",SomaFM Groove Salad (128k AAC)
 https://ice5.somafm.com/groovesalad-128-aac
-#EXTINF:-1 tvg-name="Sfliny Alternative 80's" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0834f9c1-3d08-480c-b6bd-5b335341e9f6",Sfliny Alternative 80's
+#EXTINF:-1 tvg-name="Sfliny Alternative 80's" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0834f9c1-3d08-480c-b6bd-5b335341e9f6",Sfliny Alternative 80's
 http://ec4.yesstreaming.net:2180/
-#EXTINF:-1 tvg-name="Bloomberg 99.1/105.7 HD2" tvg-logo="https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="2992ab47-a3d5-4ab2-9881-bf7657fa1c03",Bloomberg 99.1/105.7 HD2
+#EXTINF:-1 tvg-name="Bloomberg 99.1/105.7 HD2" tvg-logo="https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="2992ab47-a3d5-4ab2-9881-bf7657fa1c03",Bloomberg 99.1/105.7 HD2
 https://playerservices.streamtheworld.com/api/livestream-redirect/WBBRDCAAC.aac
-#EXTINF:-1 tvg-name="All Underground Hip Hop Radio" tvg-logo="https://www.wix.com/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0f61c98f-b394-4d61-adcb-827021c29f93",All Underground Hip Hop Radio
+#EXTINF:-1 tvg-name="All Underground Hip Hop Radio" tvg-logo="https://www.wix.com/favicon.ico" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0f61c98f-b394-4d61-adcb-827021c29f93",All Underground Hip Hop Radio
 http://stream.radiojar.com/c1912tk5rtzuv
-#EXTINF:-1 tvg-name="BBC Radio 6 Music (128k)" tvg-logo="https://cdn-radiotime-logos.tunein.com/s44491q.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="eec6dc9b-79de-4609-8c6d-88f2bfeb8110",BBC Radio 6 Music (128k)
+#EXTINF:-1 tvg-name="BBC Radio 6 Music (128k)" tvg-logo="https://cdn-radiotime-logos.tunein.com/s44491q.png" group-title="Рок" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="eec6dc9b-79de-4609-8c6d-88f2bfeb8110",BBC Radio 6 Music (128k)
 http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d128000.norewind.m3u8
-#EXTINF:-1 tvg-name="Motown Radio" tvg-logo="https://networkjamz.com/wp-content/uploads/2020/11/cropped-networkjamz-site-7-180x180.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="93cdf24e-7ffe-44e7-95f1-16d88a6ceadf",Motown Radio
+#EXTINF:-1 tvg-name="Motown Radio" tvg-logo="https://networkjamz.com/wp-content/uploads/2020/11/cropped-networkjamz-site-7-180x180.png" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="93cdf24e-7ffe-44e7-95f1-16d88a6ceadf",Motown Radio
 http://94.23.159.187:9990/;
-#EXTINF:-1 tvg-name="Red State Talk Radio" tvg-logo="https://redstatetalkradio.com/wp-content/uploads/2021/03/cropped-rstr588x588-180x180.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ffa1a827-ba13-4837-89d3-a9c54f74b6ca",Red State Talk Radio
+#EXTINF:-1 tvg-name="Red State Talk Radio" tvg-logo="https://redstatetalkradio.com/wp-content/uploads/2021/03/cropped-rstr588x588-180x180.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ffa1a827-ba13-4837-89d3-a9c54f74b6ca",Red State Talk Radio
 https://s2.radio.co/s572ad25f7/listen
-#EXTINF:-1 tvg-name="181.FM - Reggae Roots" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962f8fe4-0601-11e8-ae97-52543be04c81",181.FM - Reggae Roots
+#EXTINF:-1 tvg-name="181.FM - Reggae Roots" tvg-logo="http://www.181.fm/favicon.ico" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962f8fe4-0601-11e8-ae97-52543be04c81",181.FM - Reggae Roots
 http://listen.181fm.com/181-reggae_128k.mp3
-#EXTINF:-1 tvg-name="Gritty Rock Radio" tvg-logo="https://www.grittyrockradio.com/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="69cdf0f5-ed69-4bf2-be17-719a17c5681f",Gritty Rock Radio
+#EXTINF:-1 tvg-name="Gritty Rock Radio" tvg-logo="https://www.grittyrockradio.com/apple-touch-icon.png" group-title="Джаз і блюз" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="69cdf0f5-ed69-4bf2-be17-719a17c5681f",Gritty Rock Radio
 https://listen.radioking.com/radio/10713/stream/224413
-#EXTINF:-1 tvg-name="TMM 2 (HQ)" tvg-logo="https://cdn-profiles.tunein.com/s155539/images/logod.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="2c788192-ca75-42c9-ace6-866087380796",TMM 2 (HQ)
+#EXTINF:-1 tvg-name="TMM 2 (HQ)" tvg-logo="https://cdn-profiles.tunein.com/s155539/images/logod.png" group-title="Рок" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="2c788192-ca75-42c9-ace6-866087380796",TMM 2 (HQ)
 https://listen-msmn.sharp-stream.com/nme2high.mp3
-#EXTINF:-1 tvg-name="NTS Radio 1" tvg-logo="http://www.nts.live/favicon.ico" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961e6cac-0601-11e8-ae97-52543be04c81",NTS Radio 1
+#EXTINF:-1 tvg-name="NTS Radio 1" tvg-logo="http://www.nts.live/favicon.ico" group-title="Інше" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961e6cac-0601-11e8-ae97-52543be04c81",NTS Radio 1
 http://stream-relay-geo.ntslive.net/stream
-#EXTINF:-1 tvg-name="Radio Paradise Main Mix (EU) 64k AAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ffdb5ce6-88e4-11e8-aa66-52543be04c81",Radio Paradise Main Mix (EU) 64k AAC
+#EXTINF:-1 tvg-name="Radio Paradise Main Mix (EU) 64k AAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="Інше" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ffdb5ce6-88e4-11e8-aa66-52543be04c81",Radio Paradise Main Mix (EU) 64k AAC
 http://stream-uk1.radioparadise.com/aac-64
-#EXTINF:-1 tvg-name="Big R Radio - Golden Oldies" tvg-logo="http://www.bigrradio.com/image/favicon/apple-touch-icon.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96289ad5-0601-11e8-ae97-52543be04c81",Big R Radio - Golden Oldies
+#EXTINF:-1 tvg-name="Big R Radio - Golden Oldies" tvg-logo="http://www.bigrradio.com/image/favicon/apple-touch-icon.png" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96289ad5-0601-11e8-ae97-52543be04c81",Big R Radio - Golden Oldies
 http://bigrradio.cdnstream1.com/5198_128
-#EXTINF:-1 tvg-name="181.FM - The Mix" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9620898c-0601-11e8-ae97-52543be04c81",181.FM - The Mix
+#EXTINF:-1 tvg-name="181.FM - The Mix" tvg-logo="http://www.181.fm/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9620898c-0601-11e8-ae97-52543be04c81",181.FM - The Mix
 https://listen.181fm.com/181-themix_128k.mp3
-#EXTINF:-1 tvg-name="Radiostorm - Oldies 104" tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="282a4b90-39ce-420b-989c-beea194b4042",Radiostorm - Oldies 104
+#EXTINF:-1 tvg-name="Radiostorm - Oldies 104" tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="282a4b90-39ce-420b-989c-beea194b4042",Radiostorm - Oldies 104
 http://ais-edge65-lon01.cdnstream.com/1radio_oldies_128
-#EXTINF:-1 tvg-name="181.FM - Lite 80's" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638a109-0601-11e8-ae97-52543be04c81",181.FM - Lite 80's
+#EXTINF:-1 tvg-name="181.FM - Lite 80's" tvg-logo="http://www.181.fm/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638a109-0601-11e8-ae97-52543be04c81",181.FM - Lite 80's
 https://listen.181fm.com/181-lite80s_128k.mp3
-#EXTINF:-1 tvg-name="Nu Metal Radio" tvg-logo="https://i.iheart.com/v3/re/new_assets/62bb1e3ff5da69e05bc6e121" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0de271e3-7a23-4641-9b91-c93dffeede41",Nu Metal Radio
+#EXTINF:-1 tvg-name="Nu Metal Radio" tvg-logo="https://i.iheart.com/v3/re/new_assets/62bb1e3ff5da69e05bc6e121" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0de271e3-7a23-4641-9b91-c93dffeede41",Nu Metal Radio
 http://stream.revma.ihrhls.com/zc9483/hls.m3u8
-#EXTINF:-1 tvg-name="CROONER radio Frank Sinatra" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="20f1210c-674e-46b5-aeed-1b0c2be7b853",CROONER radio Frank Sinatra
+#EXTINF:-1 tvg-name="CROONER radio Frank Sinatra" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="20f1210c-674e-46b5-aeed-1b0c2be7b853",CROONER radio Frank Sinatra
 http://croonerradio_franksinatra.ice.infomaniak.ch/croonerradio-franksinatra-midfi.mp3
-#EXTINF:-1 tvg-name="LBC News" tvg-logo="https://herald.musicradio.com/media/02a3caa1-dacf-47b1-ad54-c10728b66cd9.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="8e32c763-b926-4e57-9b8f-d60f1c5b48e3",LBC News
+#EXTINF:-1 tvg-name="LBC News" tvg-logo="https://herald.musicradio.com/media/02a3caa1-dacf-47b1-ad54-c10728b66cd9.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="8e32c763-b926-4e57-9b8f-d60f1c5b48e3",LBC News
 https://media-ssl.musicradio.com/LBCNewsUK
-#EXTINF:-1 tvg-name="# 70s 80s 90s RdMix Network" group-title="English" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="cf14b5ee-f03e-4468-8ce1-379f171fd8c4",# 70s 80s 90s RdMix Network
+#EXTINF:-1 tvg-name="# 70s 80s 90s RdMix Network" group-title="Ретро" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="cf14b5ee-f03e-4468-8ce1-379f171fd8c4",# 70s 80s 90s RdMix Network
 https://cast1.torontocast.com:1830/stream
-#EXTINF:-1 tvg-name="DnB&EDM" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="e2f8a671-835a-4223-ad0f-33ac7aa9ed05",DnB&EDM
+#EXTINF:-1 tvg-name="DnB&EDM" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="e2f8a671-835a-4223-ad0f-33ac7aa9ed05",DnB&EDM
 https://edmdnb.com:448/radio/8000/radio.mp3
-#EXTINF:-1 tvg-name="100hitz Hot Hitz" tvg-logo="https://100hitz.com/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="31830efa-2398-4289-b337-28d67cdc0b06",100hitz Hot Hitz
+#EXTINF:-1 tvg-name="100hitz Hot Hitz" tvg-logo="https://100hitz.com/favicon.ico" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="31830efa-2398-4289-b337-28d67cdc0b06",100hitz Hot Hitz
 http://pureplay.cdnstream1.com/6027_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NjY1OSwiaXNzIjoidGlzcnYifQ.qFjTFowI3sAHS4IFwRsz-zxLYbgTlfZFse1AtCH642s
-#EXTINF:-1 tvg-name="181.FM - Fusion Jazz" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638bd5f-0601-11e8-ae97-52543be04c81",181.FM - Fusion Jazz
+#EXTINF:-1 tvg-name="181.FM - Fusion Jazz" tvg-logo="http://www.181.fm/favicon.ico" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638bd5f-0601-11e8-ae97-52543be04c81",181.FM - Fusion Jazz
 http://listen.181fm.com/181-fusionjazz_128k.mp3
-#EXTINF:-1 tvg-name="SomaFM Seven Inch Soul (128k MP3)" tvg-logo="https://somafm.com/img3/7soul-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9612102b-0601-11e8-ae97-52543be04c81",SomaFM Seven Inch Soul (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Seven Inch Soul (128k MP3)" tvg-logo="https://somafm.com/img3/7soul-400.jpg" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9612102b-0601-11e8-ae97-52543be04c81",SomaFM Seven Inch Soul (128k MP3)
 https://ice5.somafm.com/7soul-128-mp3
-#EXTINF:-1 tvg-name="Chill" tvg-logo="https://thumbnailer.mixcloud.com/unsafe/128x128/profile/7/2/7/6/9c02-6f66-46db-b02b-4664055549dc.png" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9618f5ba-0601-11e8-ae97-52543be04c81",Chill
+#EXTINF:-1 tvg-name="Chill" tvg-logo="https://thumbnailer.mixcloud.com/unsafe/128x128/profile/7/2/7/6/9c02-6f66-46db-b02b-4664055549dc.png" group-title="Релакс і лаунж" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9618f5ba-0601-11e8-ae97-52543be04c81",Chill
 http://media-ice.musicradio.com/ChillMP3
-#EXTINF:-1 tvg-name="181.FM - Good Time Oldies Radio" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961837b1-0601-11e8-ae97-52543be04c81",181.FM - Good Time Oldies Radio
+#EXTINF:-1 tvg-name="181.FM - Good Time Oldies Radio" tvg-logo="http://www.181.fm/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961837b1-0601-11e8-ae97-52543be04c81",181.FM - Good Time Oldies Radio
 http://listen.181fm.com/181-goodtime_128k.mp3
-#EXTINF:-1 tvg-name="SomaFM Folk Forward (128k AAC)" tvg-logo="https://somafm.com/img3/folkfwd-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="d420bcf1-bb4c-11e9-acb2-52543be04c81",SomaFM Folk Forward (128k AAC)
+#EXTINF:-1 tvg-name="SomaFM Folk Forward (128k AAC)" tvg-logo="https://somafm.com/img3/folkfwd-400.jpg" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="d420bcf1-bb4c-11e9-acb2-52543be04c81",SomaFM Folk Forward (128k AAC)
 https://ice4.somafm.com/folkfwd-128-aac
-#EXTINF:-1 tvg-name="SomaFM Folk Forward (128k MP3)" tvg-logo="https://somafm.com/img3/folkfwd-400.jpg" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960e14a9-0601-11e8-ae97-52543be04c81",SomaFM Folk Forward (128k MP3)
+#EXTINF:-1 tvg-name="SomaFM Folk Forward (128k MP3)" tvg-logo="https://somafm.com/img3/folkfwd-400.jpg" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960e14a9-0601-11e8-ae97-52543be04c81",SomaFM Folk Forward (128k MP3)
 https://ice2.somafm.com/folkfwd-128-mp3
-#EXTINF:-1 tvg-name="Best Net Radio - Country Oldies" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9648c332-0601-11e8-ae97-52543be04c81",Best Net Radio - Country Oldies
+#EXTINF:-1 tvg-name="Best Net Radio - Country Oldies" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9648c332-0601-11e8-ae97-52543be04c81",Best Net Radio - Country Oldies
 http://bigrradio.cdnstream1.com/5158_128?listenerid=43889c39c8ecf4f87725056b0d737597&cb=179032.mp3
-#EXTINF:-1 tvg-name="HardRadio [MP3]" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9609c009-0601-11e8-ae97-52543be04c81",HardRadio [MP3]
+#EXTINF:-1 tvg-name="HardRadio [MP3]" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9609c009-0601-11e8-ae97-52543be04c81",HardRadio [MP3]
 http://144.217.29.205/
-#EXTINF:-1 tvg-name="1Mix EDM Radio" tvg-logo="http://www.1mix.co.uk/favicon.ico" group-title="English" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="d177cdd0-175c-11ea-a620-52543be04c81",1Mix EDM Radio
+#EXTINF:-1 tvg-name="1Mix EDM Radio" tvg-logo="http://www.1mix.co.uk/favicon.ico" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="d177cdd0-175c-11ea-a620-52543be04c81",1Mix EDM Radio
 http://fr1.1mix.co.uk:8060/
-#EXTINF:-1 tvg-name="SomaFM DEF CON Radio (128k AAC)" tvg-logo="https://somafm.com/img3/defcon400.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="5b59ea80-6ce9-11e8-b15b-52543be04c81",SomaFM DEF CON Radio (128k AAC)
+#EXTINF:-1 tvg-name="SomaFM DEF CON Radio (128k AAC)" tvg-logo="https://somafm.com/img3/defcon400.png" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="5b59ea80-6ce9-11e8-b15b-52543be04c81",SomaFM DEF CON Radio (128k AAC)
 https://ice5.somafm.com/defcon-128-aac
-#EXTINF:-1 tvg-name="The Jazz Groove (West)" tvg-logo="https://assets.jazzgroove.org/logo-circle-white1-no-org.png" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="dc5b2464-f1c5-402f-af4a-e39a6d063d00",The Jazz Groove (West)
+#EXTINF:-1 tvg-name="The Jazz Groove (West)" tvg-logo="https://assets.jazzgroove.org/logo-circle-white1-no-org.png" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="dc5b2464-f1c5-402f-af4a-e39a6d063d00",The Jazz Groove (West)
 http://west-aac-64.streamthejazzgroove.com/stream
-#EXTINF:-1 tvg-name="181.FM - Christmas Classics" tvg-logo="http://www.181.fm/favicon.ico" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96301ea7-0601-11e8-ae97-52543be04c81",181.FM - Christmas Classics
+#EXTINF:-1 tvg-name="181.FM - Christmas Classics" tvg-logo="http://www.181.fm/favicon.ico" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96301ea7-0601-11e8-ae97-52543be04c81",181.FM - Christmas Classics
 https://listen.181fm.com/181-xtraditional_128k.mp3
-#EXTINF:-1 tvg-name="The Very Best Of Art Bell - U7 Radio (U7Radio.org)" tvg-logo="https://images.app.goo.gl/JAGWG3CmzkG6P6bi9" group-title="English" tvg-language="English" tvg-country="US" radio="true" rb-uuid="49d72f89-16fc-48d1-9b34-08289511b16d",The Very Best Of Art Bell - U7 Radio (U7Radio.org)
+#EXTINF:-1 tvg-name="The Very Best Of Art Bell - U7 Radio (U7Radio.org)" tvg-logo="https://images.app.goo.gl/JAGWG3CmzkG6P6bi9" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="49d72f89-16fc-48d1-9b34-08289511b16d",The Very Best Of Art Bell - U7 Radio (U7Radio.org)
 http://stream1.u7radio.org:8000/
