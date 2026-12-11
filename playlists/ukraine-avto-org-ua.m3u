@@ -1,918 +1,918 @@
 #EXTM3U
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ПЕРШИЙ HD
+#EXTINF:-1 group-title="Загальні",ПЕРШИЙ HD
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
-#EXTINF:-1 tvg-logo="http://ottpink.network/picons/suspilne-pershy_165x165.png" group-title="iptv.org.ua 🇺🇦",Суспільне Перший (T2) (UA)
+#EXTINF:-1 tvg-logo="http://ottpink.network/picons/suspilne-pershy_165x165.png" group-title="Загальні",Суспільне Перший (T2) (UA)
 http://portal.ott.pink/C5UK_SyspilnePershiyT2/index.m3u8?token=B0B73593320445A22451378DF37B3E76
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",1+1 Марафон
+#EXTINF:-1 group-title="Загальні",1+1 Марафон
 https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",1+1 International
+#EXTINF:-1 group-title="Загальні",1+1 International
 https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",1+1 UA
+#EXTINF:-1 group-title="Загальні",1+1 UA
 http://m3u8.ott.blue/C5UK_1plus1SD/mpegts?token=94450098895765784220366841698509
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",1+1 Україна
+#EXTINF:-1 group-title="Загальні",1+1 Україна
 http://portal.ott.pink/C5UK_1plus1SD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",1+1 Україна (UA)
+#EXTINF:-1 group-title="Загальні",1+1 Україна (UA)
 http://portal.ott.pink/C5UK_1plus1SD/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",NTN
+#EXTINF:-1 group-title="Загальні",NTN
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
-#EXTINF:0 tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml" tvg-name="FILM TV HD" tvg-logo="http://filmtvgroup.site/uploads/channel/FILMTVHD.png" group-title="iptv.org.ua 🇺🇦",FILM TV HD
+#EXTINF:0 tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml" tvg-name="FILM TV HD" tvg-logo="http://filmtvgroup.site/uploads/channel/FILMTVHD.png" group-title="Фільми",FILM TV HD
 https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Бровари Кіно TV
+#EXTINF:-1 group-title="Фільми",Бровари Кіно TV
 https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Epic Drama HD
+#EXTINF:-1 group-title="Серіали",Epic Drama HD
 http://195.189.60.253/118/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",D1
+#EXTINF:-1 group-title="Регіональні",D1
 http://portal.ott.pink/C4UK_D1UA/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
-#EXTINF:-1 tvg-logo="http://ottpink.network/picons/my-ukraine_165x165.png" group-title="iptv.org.ua 🇺🇦",Ми-Україна HD
+#EXTINF:-1 tvg-logo="http://ottpink.network/picons/my-ukraine_165x165.png" group-title="Новини",Ми-Україна HD
 http://portal.ott.pink/C4UK_MuUkraineHD/index.m3u8?token=B0B73593320445A22451378DF37B3E76
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Сварожичи HD
+#EXTINF:-1 group-title="Пізнавальні",Сварожичи HD
 http://svarozhichi.cdn-04.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Рибалка
+#EXTINF:-1 group-title="Хобі та відпочинок",Рибалка
 http://iptv.prosto.tv:7000/ch344/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Mega
+#EXTINF:-1 group-title="Пізнавальні",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Ізмаіл ТВ
+#EXTINF:-1 group-title="Регіональні",Ізмаіл ТВ
 http://cdn10.live-tv.od.ua:8081/izod/izod-abr/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ЗАКОН ТВ+
+#EXTINF:-1 group-title="Інше",ЗАКОН ТВ+
 http://195.189.60.253/zakon_tv_hd/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",МАСОН ТВ
+#EXTINF:-1 group-title="Інше",МАСОН ТВ
 http://195.189.60.253/mason_tv_hd/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Суспільне Миколаїв HD (T2)
+#EXTINF:-1 group-title="Регіональні",Суспільне Миколаїв HD (T2)
 http://portal.ott.pink/C5UK_SyspilneMykolaiv/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Суспільне УЖГОРОД
+#EXTINF:-1 group-title="Регіональні",Суспільне УЖГОРОД
 http://line.tvdsz.cc:80/play/live.php?mac=00:1B:79:F8:22:9D&stream=384905&extension=ts
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Телеканал Репортер Одеса
+#EXTINF:-1 group-title="Регіональні",Телеканал Репортер Одеса
 http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",5 Канал HD fas-tv*com
+#EXTINF:-1 group-title="Новини",5 Канал HD fas-tv*com
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",5 Канал
+#EXTINF:-1 group-title="Новини",5 Канал
 http://line.tvdsz.cc:80/play/live.php?mac=00:1B:79:F8:22:9D&stream=384898&extension=ts
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ПРЯМИЙ
+#EXTINF:-1 group-title="Новини",ПРЯМИЙ
 http://line.tvdsz.cc:80/play/live.php?mac=00:1B:79:F8:22:9D&stream=384909&extension=ts
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Армія ТБ
+#EXTINF:-1 group-title="Новини",Армія ТБ
 https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Армія TB
+#EXTINF:-1 group-title="Новини",Армія TB
 http://portal.ott.pink/C5UK_ArmyTVHD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Перший Кабельний
+#EXTINF:-1 group-title="Новини",Перший Кабельний
 http://91.226.35.134:8081/PK
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Espreso TV
+#EXTINF:-1 group-title="Новини",Espreso TV
 https://dash3.antik.sk/live/test_espresso/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Еспресо HD
+#EXTINF:-1 group-title="Новини",Еспресо HD
 https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",24 Канал
+#EXTINF:-1 group-title="Новини",24 Канал
 http://streamvideol1.luxnet.ua/news24/news24.stream/chunklist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",СK 1
+#EXTINF:-1 group-title="Регіональні",СK 1
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",FREE ДОМ
+#EXTINF:-1 group-title="Новини",FREE ДОМ
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",FREEDOM UA HD
+#EXTINF:-1 group-title="Новини",FREEDOM UA HD
 http://portal.ott.pink/C3UK_UATVRU/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Надія/N.K.
+#EXTINF:-1 group-title="Релігійні",Надія/N.K.
 http://nadiya.home-net.com.ua/mob/mystream.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ТРК Надія - Новий Канал (Первомайский)
+#EXTINF:-1 group-title="Релігійні",ТРК Надія - Новий Канал (Первомайский)
 http://178.217.215.57/mob/mystream.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Рада
+#EXTINF:-1 group-title="Новини",Рада
 https://api-tv.ipnet.ua/api/v1/manifest/1312714970.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Рада HD (UA)
+#EXTINF:-1 group-title="Новини",Рада HD (UA)
 http://portal.ott.pink/C5UK_RadaHD/index.m3u8?token=B0B73593320445A22451378DF37B3E76
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PTV Полтавское TV
+#EXTINF:-1 group-title="Регіональні",PTV Полтавское TV
 https://cdn10.live-tv.cloud/hrpl/hrpl-abr/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",НТК Коломия
+#EXTINF:-1 group-title="Регіональні",НТК Коломия
 https://stream.ntktv.ua/s/ntk/ntk.m3u8?cur=tva.org.ua&key=3i277
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ТВА tva*org-ua
+#EXTINF:-1 group-title="Регіональні",ТВА tva*org-ua
 http://hls.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ТВА tva*in-ua
+#EXTINF:-1 group-title="Регіональні",ТВА tva*in-ua
 http://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ГІТ (Луцьк)
+#EXTINF:-1 group-title="Регіональні",ГІТ (Луцьк)
 https://stream.uagit.tv/gittv.m3u8?cur=tva.org.ua&key=3i277
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",33 канал
+#EXTINF:-1 group-title="Регіональні",33 канал
 https://33news.org/33chanel/live/chunklist_w1484176056.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",33 канал (Хмельницький)
+#EXTINF:-1 group-title="Регіональні",33 канал (Хмельницький)
 https://33news.org/33chanel/live/chunklist_w459617257.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",МТМ Запоріжжя
+#EXTINF:-1 group-title="Регіональні",МТМ Запоріжжя
 https://stream.ztv.zp.ua/hls/live.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",1 Перший міський Кривий Ріг
+#EXTINF:-1 group-title="Регіональні",1 Перший міський Кривий Ріг
 https://cdn1.live-tv.cloud/1tvkr/1tvkr-abr-lq/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",TV Rivne 1
+#EXTINF:-1 group-title="Регіональні",TV Rivne 1
 https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ITV (Рівне)
+#EXTINF:-1 group-title="Регіональні",ITV (Рівне)
 http://cdn10.live-tv.od.ua:8081/itvrv/abr-lq/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Аверс (Луцьк)
+#EXTINF:-1 group-title="Регіональні",Аверс (Луцьк)
 https://avers.pp.ua/hls/efir.m3u8?key=iptv*org*ua
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Аверс ТВ
+#EXTINF:-1 group-title="Регіональні",Аверс ТВ
 http://portal.ott.pink/C5UK_AversUA/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Глас
+#EXTINF:-1 group-title="Релігійні",Глас
 http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Чернівецький Промінь HD
+#EXTINF:-1 group-title="Регіональні",Чернівецький Промінь HD
 http://langate.tv/promin/live_720/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",СК1 (Житомир)
+#EXTINF:-1 group-title="Регіональні",СК1 (Житомир)
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr-lq/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",НТК
+#EXTINF:-1 group-title="Регіональні",НТК
 http://stream.ntktv.ua/s/ntk/ntk.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Сфера ТВ
+#EXTINF:-1 group-title="Регіональні",Сфера ТВ
 http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ТрансМІСІЯ
+#EXTINF:-1 group-title="Регіональні",ТрансМІСІЯ
 http://tinyurl.com/deoTVoleg/id293/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Happy Radio TV
+#EXTINF:-1 group-title="Музичні",Happy Radio TV
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Travel Guide TV
+#EXTINF:-1 group-title="Стиль життя",Travel Guide TV
 http://cdn10.live-tv.od.ua:8081/leonovtv/test-abr/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Relaxon
+#EXTINF:-1 group-title="Стиль життя",Relaxon
 http://176.122.99.7:7000/ch317/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00310.png",Камин
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00310.png",Камин
 http://iptv.prosto.tv:7000/ch318/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00522.jpg",Пейзаж
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00522.jpg",Пейзаж
 http://iptv.prosto.tv:7000/ch343/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00297.png",Space Stream
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00297.png",Space Stream
 http://iptv.prosto.tv:7000/ch314/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00301.png",Про Факт
+#EXTINF:-1 group-title="Новини" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00301.png",Про Факт
 http://iptv.prosto.tv:7000/ch315/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00314.png",Зоо
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00314.png",Зоо
 http://iptv.prosto.tv:7000/ch319/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00598.jpg",Свет вокруг
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00598.jpg",Свет вокруг
 http://iptv.prosto.tv:7000/ch351/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00509.jpg",Терраса
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00509.jpg",Терраса
 https://iptv.prosto.tv/ch336/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="http://img.prosto.tv/storage/channel/logo/ch00564.jpg",Горная долина
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="http://img.prosto.tv/storage/channel/logo/ch00564.jpg",Горная долина
 http://iptv.prosto.tv:7000/ch302/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00563.jpg",Просто Украина
+#EXTINF:-1 group-title="Загальні" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00563.jpg",Просто Украина
 http://iptv.prosto.tv:7000/ch303/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00562.jpg",Дожди
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00562.jpg",Дожди
 http://iptv.prosto.tv:7000/ch304/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00561.jpg",Подводный мир
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00561.jpg",Подводный мир
 http://iptv.prosto.tv:7000/ch305/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00549.jpg",Avia Stream
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00549.jpg",Avia Stream
 http://iptv.prosto.tv:7000/ch306/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00295.jpg",Катастрофы
+#EXTINF:-1 group-title="Пізнавальні" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00295.jpg",Катастрофы
 http://iptv.prosto.tv:7000/ch312/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00302.png",ЭКО система
+#EXTINF:-1 group-title="Пізнавальні" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00302.png",ЭКО система
 http://iptv.prosto.tv:7000/ch316/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00318.png",Stream City
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00318.png",Stream City
 http://iptv.prosto.tv:7000/ch321/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00348.png",Аквариум
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00348.png",Аквариум
 http://iptv.prosto.tv:7000/ch325/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00492.jpg",Комната релакс
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00492.jpg",Комната релакс
 http://iptv.prosto.tv:7000/ch328/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00491.jpg",Зима
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00491.jpg",Зима
 https://iptv.prosto.tv/ch327/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00555.jpg",Ночь
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00555.jpg",Ночь
 http://iptv.prosto.tv:7000/ch349/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00500.jpg",Водопад
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00500.jpg",Водопад
 http://iptv.prosto.tv:7000/ch329/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00503.jpg",Лес
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00503.jpg",Лес
 http://iptv.prosto.tv:7000/ch330/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00504.jpg",Огонь
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00504.jpg",Огонь
 http://iptv.prosto.tv:7000/ch331/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00505.jpg",Пляж
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00505.jpg",Пляж
 http://iptv.prosto.tv:7000/ch332/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00508.jpg",Тропики
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00508.jpg",Тропики
 http://iptv.prosto.tv:7000/ch335/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00512.jpg",Река
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00512.jpg",Река
 http://iptv.prosto.tv:7000/ch338/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00513.jpg",Джунгли
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00513.jpg",Джунгли
 http://iptv.prosto.tv:7000/ch339/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00514.jpg",Горы
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00514.jpg",Горы
 http://iptv.prosto.tv:7000/ch340/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00515.jpg",Озеро
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00515.jpg",Озеро
 http://iptv.prosto.tv:7000/ch341/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00533.jpg",Бассейн
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00533.jpg",Бассейн
 http://iptv.prosto.tv:7000/ch345/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00536.jpg",Флора
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00536.jpg",Флора
 http://iptv.prosto.tv:7000/ch346/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00537.jpg",Сад
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00537.jpg",Сад
 http://iptv.prosto.tv:7000/ch347/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00544.jpg",Железная дорога
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00544.jpg",Железная дорога
 http://iptv.prosto.tv:7000/ch348/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Парк
+#EXTINF:-1 group-title="Стиль життя",Парк
 http://iptv.prosto.tv:7000/ch350/video.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Суспільне Київ
+#EXTINF:-1 group-title="Регіональні",Суспільне Київ
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.41/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Divi Sport
+#EXTINF:-1 group-title="Спорт",Divi Sport
 https://vcdn.produck.company/out/ngrp:divisport_all/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Eurosport1 HD
+#EXTINF:-1 group-title="Спорт",Eurosport1 HD
 http://178.134.1.158:8081/eurosport/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",X-Stream
+#EXTINF:-1 group-title="Спорт",X-Stream
 http://iptv.prosto.tv:7000/ch313/video.m3u8?secret=cledwwov
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Real Madrid
+#EXTINF:-1 group-title="Спорт",Real Madrid
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Піксель TV
+#EXTINF:-1 group-title="Дитячі",Піксель TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Кролецип та хом'як темряви (2022)
+#EXTINF:-1 group-title="Фільми",Кролецип та хом'як темряви (2022)
 https://ashdi.vip/video16/1/serials/chickenhare_and_the_hamster_of_darkness_2022_bdremux_1080p_101442/hls/A6aXi3WOjuRakhH+D4w=/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Радіо Люкс FM (Львів)
+#EXTINF:-1 group-title="Музичні",Радіо Люкс FM (Львів)
 https://streamvideo.luxnet.ua/luxlviv/luxlviv.stream/playlist.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Flash Radio
+#EXTINF:-1 group-title="Музичні",Flash Radio
 https://online.radioplayer.ua/FlashRadio_HD
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Nashe Radio
+#EXTINF:-1 group-title="Музичні",Nashe Radio
 http://online.nasheradio.ua/NasheRadio_HD
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Наше Радіо
+#EXTINF:-1 group-title="Музичні",Наше Радіо
 http://online.nasheradio.ua/NasheRadio
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Nashe Radio UktTop100
+#EXTINF:-1 group-title="Музичні",Nashe Radio UktTop100
 http://online.nasheradio.ua/NasheRadio_Ukr_HD
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Наше Радіо Live
+#EXTINF:-1 group-title="Музичні",Наше Радіо Live
 http://online.nasheradio.ua/NasheRadio_Live
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Radio ROKS
+#EXTINF:-1 group-title="Музичні",Radio ROKS
 https://online.radioroks.ua/RadioROKS_HD
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Мелодія FM
+#EXTINF:-1 group-title="Музичні",Мелодія FM
 https://online.melodiafm.ua/MelodiaFM_HD
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Мелодія FM - Disco
+#EXTINF:-1 group-title="Музичні",Мелодія FM - Disco
 https://online.melodiafm.ua/MelodiaFM_Disco_HD
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Мелодія FM - Romantic HD
+#EXTINF:-1 group-title="Музичні",Мелодія FM - Romantic HD
 https://online.melodiafm.ua/MelodiaFM_Romantic_HD
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Радіо Novaline UA
+#EXTINF:-1 group-title="Музичні",Радіо Novaline UA
 https://stream.novaline.net.ua/Novaline_320
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Kiss FM Ukrainian
+#EXTINF:-1 group-title="Музичні",Kiss FM Ukrainian
 http://online.kissfm.ua/KissFM_Ukr_HD
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Радіо ArmyFM
+#EXTINF:-1 group-title="Музичні",Радіо ArmyFM
 http://212.26.132.129:8000/ArmyFM
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Львівська Хвиля?
+#EXTINF:-1 group-title="Музичні",Львівська Хвиля?
 http://onair.lviv.fm:8000/lviv.fm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Тіса iptv*org*ua
+#EXTINF:-1 group-title="Музичні",Тіса iptv*org*ua
 http://radio.nrcu.gov.ua:8000/tysafm-mp3
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Ух радіо
+#EXTINF:-1 group-title="Музичні",Ух радіо
 http://193.169.80.7:8001/efirhq
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Hope FM - Christian youth online radio
+#EXTINF:-1 group-title="Релігійні",Hope FM - Christian youth online radio
 http://185.168.128.79:7777/hope.fm/256
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",90s iptv*org*ua
+#EXTINF:-1 group-title="Музичні",90s iptv*org*ua
 http://prmstrm.1.fm:8000/90s
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",80-90s hits
+#EXTINF:-1 group-title="Музичні",80-90s hits
 http://prmstrm.1.fm:8000/80s_90s
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",60s_70s
+#EXTINF:-1 group-title="Музичні",60s_70s
 http://prmstrm.1.fm:8000/60s_70s
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",UA:Перший
+#EXTINF:-1 group-title="Загальні",UA:Перший
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.2.45/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Київ HD UA
+#EXTINF:-1 group-title="Регіональні",Київ HD UA
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.15/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Суспільне Крим
+#EXTINF:-1 group-title="Регіональні",Суспільне Крим
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.71/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Суспільне Культура
+#EXTINF:-1 group-title="Загальні",Суспільне Культура
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.141/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",8 Канал
+#EXTINF:-1 group-title="Новини",8 Канал
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Наталі
+#EXTINF:-1 group-title="Стиль життя",Наталі
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.140/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Эко-ТВ
+#EXTINF:-1 group-title="Пізнавальні",Эко-ТВ
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Чорноморська ТРК
+#EXTINF:-1 group-title="Регіональні",Чорноморська ТРК
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Надія
+#EXTINF:-1 group-title="Релігійні",Надія
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Перший західний HD
+#EXTINF:-1 group-title="Регіональні",Перший західний HD
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.162/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Сонце
+#EXTINF:-1 group-title="Загальні",Сонце
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Еспресо TV HD
+#EXTINF:-1 group-title="Новини",Еспресо TV HD
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.191/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ATR HD
+#EXTINF:-1 group-title="Регіональні",ATR HD
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.49/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Lale HD
+#EXTINF:-1 group-title="Стиль життя",Lale HD
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Obozrevatel TV HD
+#EXTINF:-1 group-title="Новини",Obozrevatel TV HD
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.148/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Megogo live HD
+#EXTINF:-1 group-title="Новини",Megogo live HD
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Апостроф TV HD
+#EXTINF:-1 group-title="Новини",Апостроф TV HD
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Капучино TV
+#EXTINF:-1 group-title="Стиль життя",Капучино TV
 #EXTVLCOPT:http-user-agent=UA
 http://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
-#EXTINF:-1 tvg-id="Перший HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/UA%20%D0%9F%D0%B5%D1%80%D1%88%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8273/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Перший HD UA
+#EXTINF:-1 tvg-id="Перший HD UA" group-title="Загальні" tvg-logo="https://icon.uspeh.my/icon/UA%20%D0%9F%D0%B5%D1%80%D1%88%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8273/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Перший HD UA
 https://live.uspeh.my/8273/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Прямий HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D1%8F%D0%BC%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8284/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Прямий HD UA
+#EXTINF:-1 tvg-id="Прямий HD UA" group-title="Новини" tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D1%8F%D0%BC%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8284/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Прямий HD UA
 https://live.uspeh.my/8284/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="1+1 Україна HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8482/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="3",1+1 Україна HD UA
+#EXTINF:-1 tvg-id="1+1 Україна HD UA" group-title="Загальні" tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8482/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="3",1+1 Україна HD UA
 https://live.uspeh.my/8482/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="1+1 МАРАФОН HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%9C%D0%B0%D1%80%D0%B0%D1%84%D0%BE%D0%BD%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8116/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",1+1 МАРАФОН HD UA
+#EXTINF:-1 tvg-id="1+1 МАРАФОН HD UA" group-title="Загальні" tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%9C%D0%B0%D1%80%D0%B0%D1%84%D0%BE%D0%BD%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8116/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",1+1 МАРАФОН HD UA
 https://live.uspeh.my/8116/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="2+2 HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/2+2%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8117/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",2+2 HD UA
+#EXTINF:-1 tvg-id="2+2 HD UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/2+2%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8117/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",2+2 HD UA
 https://live.uspeh.my/8117/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="ICTV 2 HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/ICTV%202%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8077/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",CTV  HD UA
+#EXTINF:-1 tvg-id="ICTV 2 HD UA" group-title="Загальні" tvg-logo="https://icon.uspeh.my/icon/ICTV%202%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8077/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",CTV  HD UA
 https://live.uspeh.my/8077/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="ДІМ HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D1%96%D0%BC%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8211/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="3",ДІМ HD UA
+#EXTINF:-1 tvg-id="ДІМ HD UA" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D1%96%D0%BC%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8211/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="3",ДІМ HD UA
 https://live.uspeh.my/8211/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="5 канал HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/5%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8093/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",5 канал HD UA
+#EXTINF:-1 tvg-id="5 канал HD UA" group-title="Новини" tvg-logo="https://icon.uspeh.my/icon/5%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8093/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",5 канал HD UA
 https://live.uspeh.my/8093/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="8 канал HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/8%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8334/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",8 канал HD UA
+#EXTINF:-1 tvg-id="8 канал HD UA" group-title="Новини" tvg-logo="https://icon.uspeh.my/icon/8%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8334/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",8 канал HD UA
 https://live.uspeh.my/8334/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Еспресо HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%AD%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%BE%20TV%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8243/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Еспресо HD UA
+#EXTINF:-1 tvg-id="Еспресо HD UA" group-title="Новини" tvg-logo="https://icon.uspeh.my/icon/%D0%AD%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%BE%20TV%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8243/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Еспресо HD UA
 https://live.uspeh.my/8243/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="24 канал HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%2024%20HD.png" catchup-days="0",24 канал HD UA
+#EXTINF:-1 tvg-id="24 канал HD UA" group-title="Новини" tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%2024%20HD.png" catchup-days="0",24 канал HD UA
 https://live.uspeh.my/8344/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="FREEДОМ HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/FREE%D0%94%D0%9E%D0%9C%20UATV.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8540/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",FREEДОМ HD UA
+#EXTINF:-1 tvg-id="FREEДОМ HD UA" group-title="Новини" tvg-logo="https://icon.uspeh.my/icon/FREE%D0%94%D0%9E%D0%9C%20UATV.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8540/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",FREEДОМ HD UA
 https://live.uspeh.my/8540/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="RAZ 3 UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/raz.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8345/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="14",RAZ 3 UA
+#EXTINF:-1 tvg-id="RAZ 3 UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/raz.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8345/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="14",RAZ 3 UA
 https://live.uspeh.my/8345/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="ОЦЕ UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D0%A6%D0%95%20HD.png" catchup-days="0",ОЦЕ UA
+#EXTINF:-1 tvg-id="ОЦЕ UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D0%A6%D0%95%20HD.png" catchup-days="0",ОЦЕ UA
 https://live.uspeh.my/9324/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="К1 HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%9A1.png" catchup-days="0",К1 HD UA
+#EXTINF:-1 tvg-id="К1 HD UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9A1.png" catchup-days="0",К1 HD UA
 https://live.uspeh.my/9325/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="К2 HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%9A2.png" catchup-days="0",К2 HD UA
+#EXTINF:-1 tvg-id="К2 HD UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9A2.png" catchup-days="0",К2 HD UA
 https://live.uspeh.my/9326/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Zoom HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/Zoom%20HD.png" catchup-days="0",Zoom HD UA
+#EXTINF:-1 tvg-id="Zoom HD UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/Zoom%20HD.png" catchup-days="0",Zoom HD UA
 https://live.uspeh.my/9332/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Enter-фільм HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/Enter-%D1%84%D1%96%D0%BB%D1%8C%D0%BC%20HD%20UA.png" catchup-days="0",Enter-фільм HD UA
+#EXTINF:-1 tvg-id="Enter-фільм HD UA" group-title="Фільми" tvg-logo="https://icon.uspeh.my/icon/Enter-%D1%84%D1%96%D0%BB%D1%8C%D0%BC%20HD%20UA.png" catchup-days="0",Enter-фільм HD UA
 https://live.uspeh.my/9327/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Бігуді UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%91%D1%96%D0%B3%D1%83%D0%B4%D1%96%20UA.png" catchup-days="0",Бігуді UA
+#EXTINF:-1 tvg-id="Бігуді UA" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/%D0%91%D1%96%D0%B3%D1%83%D0%B4%D1%96%20UA.png" catchup-days="0",Бігуді UA
 https://live.uspeh.my/9328/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Bolt HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/BOLT%20HD.png" catchup-days="0",Bolt HD UA
+#EXTINF:-1 tvg-id="Bolt HD UA" group-title="Фільми" tvg-logo="https://icon.uspeh.my/icon/BOLT%20HD.png" catchup-days="0",Bolt HD UA
 https://live.uspeh.my/9329/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Star Cinema HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/Star%20Cinema%20HD%20UA.png" catchup-days="0",Star Cinema HD UA
+#EXTINF:-1 tvg-id="Star Cinema HD UA" group-title="Фільми" tvg-logo="https://icon.uspeh.my/icon/Star%20Cinema%20HD%20UA.png" catchup-days="0",Star Cinema HD UA
 https://live.uspeh.my/9330/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Інтер HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D1%82%D0%B5%D1%80%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8089/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Інтер HD UA
+#EXTINF:-1 tvg-id="Інтер HD UA" group-title="Загальні" tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D1%82%D0%B5%D1%80%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8089/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Інтер HD UA
 https://live.uspeh.my/8089/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Рада HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%B0%D0%B4%D0%B0%20HD.png" catchup-days="0",Рада HD UA
+#EXTINF:-1 tvg-id="Рада HD UA" group-title="Новини" tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%B0%D0%B4%D0%B0%20HD.png" catchup-days="0",Рада HD UA
 https://live.uspeh.my/8347/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="СТБ HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%A2%D0%91%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8090/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",ТБ HD UA
+#EXTINF:-1 tvg-id="СТБ HD UA" group-title="Загальні" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%A2%D0%91%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8090/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",ТБ HD UA
 https://live.uspeh.my/8090/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="ТЕТ HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%A2%D0%95%D0%A2%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8138/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",ТЕТ HD UA
+#EXTINF:-1 tvg-id="ТЕТ HD UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/%D0%A2%D0%95%D0%A2%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8138/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",ТЕТ HD UA
 https://live.uspeh.my/8138/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="НТН HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%A2%D0%9D.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8280/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",НТН HD UA
+#EXTINF:-1 tvg-id="НТН HD UA" group-title="Загальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%A2%D0%9D.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8280/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",НТН HD UA
 https://live.uspeh.my/8280/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Новий канал HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%BE%D0%B2%D0%B8%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8130/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Канал HD UA
+#EXTINF:-1 tvg-id="Новий канал HD UA" group-title="Загальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%BE%D0%B2%D0%B8%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8130/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Канал HD UA
 https://live.uspeh.my/8130/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Мега HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%B5%D0%B3%D0%B0%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8100/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Мега HD UA
+#EXTINF:-1 tvg-id="Мега HD UA" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%B5%D0%B3%D0%B0%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8100/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Мега HD UA
 https://live.uspeh.my/8100/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="FILMUADRAMA HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/Film%20UA%20Drama.png" catchup-days="0",FILMUADRAMA HD UA
+#EXTINF:-1 tvg-id="FILMUADRAMA HD UA" group-title="Фільми" tvg-logo="https://icon.uspeh.my/icon/Film%20UA%20Drama.png" catchup-days="0",FILMUADRAMA HD UA
 https://live.uspeh.my/8314/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Суспільне Культура UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0%20HD.png" catchup-days="0",Суспільне Культура UA
+#EXTINF:-1 tvg-id="Суспільне Культура UA" group-title="Загальні" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0%20HD.png" catchup-days="0",Суспільне Культура UA
 https://live.uspeh.my/8816/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Суспільне Спорт HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20HD.png" catchup-days="0",Суспільне Спорт HD UA
+#EXTINF:-1 tvg-id="Суспільне Спорт HD UA" group-title="Спорт" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20HD.png" catchup-days="0",Суспільне Спорт HD UA
 https://live.uspeh.my/8828/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Setanta Sports HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports+%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8382/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Setanta Sports HD UA
+#EXTINF:-1 tvg-id="Setanta Sports HD UA" group-title="Спорт" tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports+%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8382/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Setanta Sports HD UA
 https://live.uspeh.my/8382/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Setanta Sports + HD UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports%20Ukraine%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8329/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Setanta Sports + HD UA
+#EXTINF:-1 tvg-id="Setanta Sports + HD UA" group-title="Спорт" tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports%20Ukraine%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8329/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7",Setanta Sports + HD UA
 https://live.uspeh.my/8329/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Sport 1 UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-1%20UA.png" catchup-days="0",Sport 1 UA
+#EXTINF:-1 tvg-id="Sport 1 UA" group-title="Спорт" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-1%20UA.png" catchup-days="0",Sport 1 UA
 https://live.uspeh.my/8234/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Sport 2 UA" group-title="iptv.org.ua 🇺🇦" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-2%20UA.png" catchup-days="0",Sport 2 UA
+#EXTINF:-1 tvg-id="Sport 2 UA" group-title="Спорт" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-2%20UA.png" catchup-days="0",Sport 2 UA
 https://live.uspeh.my/8235/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="1plus1" tvg-name="1+1 Марафон",1+1 Марафон
+#EXTINF:-1 group-title="Загальні" tvg-id="1plus1" tvg-name="1+1 Марафон",1+1 Марафон
 http://138.201.201.47//playlist.php?id=1plus1
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="1plus1-hd" tvg-name="1+1 Марафон HD",1+1 Марафон HD
+#EXTINF:-1 group-title="Загальні" tvg-id="1plus1-hd" tvg-name="1+1 Марафон HD",1+1 Марафон HD
 http://138.201.201.47//playlist.php?id=1plus1-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="1plus1-ukraina" tvg-name="1+1 Україна",1+1 Україна
+#EXTINF:-1 group-title="Загальні" tvg-id="1plus1-ukraina" tvg-name="1+1 Україна",1+1 Україна
 http://138.201.201.47//playlist.php?id=1plus1-ukraina
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="1plus1-ukraina-hd" tvg-name="1+1 Україна HD",1+1 Україна HD
+#EXTINF:-1 group-title="Загальні" tvg-id="1plus1-ukraina-hd" tvg-name="1+1 Україна HD",1+1 Україна HD
 http://138.201.201.47//playlist.php?id=1plus1-ukraina-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="1plus1_international" tvg-name="1+1 International",1+1 International
+#EXTINF:-1 group-title="Загальні" tvg-id="1plus1_international" tvg-name="1+1 International",1+1 International
 http://138.201.201.47//playlist.php?id=1plus1_international
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="1plus1_international_hd" tvg-name="1+1 International HD",1+1 International HD
+#EXTINF:-1 group-title="Загальні" tvg-id="1plus1_international_hd" tvg-name="1+1 International HD",1+1 International HD
 http://138.201.201.47//playlist.php?id=1plus1_international_hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="2plus2" tvg-name="2+2",2+2
+#EXTINF:-1 group-title="Розважальні" tvg-id="2plus2" tvg-name="2+2",2+2
 http://138.201.201.47//playlist.php?id=2plus2
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="2plus2-hd" tvg-name="2+2 HD",2+2 HD
+#EXTINF:-1 group-title="Розважальні" tvg-id="2plus2-hd" tvg-name="2+2 HD",2+2 HD
 http://138.201.201.47//playlist.php?id=2plus2-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="interplus" tvg-name="Iнтер+",Iнтер+
+#EXTINF:-1 group-title="Загальні" tvg-id="interplus" tvg-name="Iнтер+",Iнтер+
 http://138.201.201.47//playlist.php?id=interplus
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="interplus-hd" tvg-name="Інтер+ HD",Інтер+ HD
+#EXTINF:-1 group-title="Загальні" tvg-id="interplus-hd" tvg-name="Інтер+ HD",Інтер+ HD
 http://138.201.201.47//playlist.php?id=interplus-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="tet" tvg-name="ТЕТ",ТЕТ
+#EXTINF:-1 group-title="Розважальні" tvg-id="tet" tvg-name="ТЕТ",ТЕТ
 http://138.201.201.47//playlist.php?id=tet
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="tet-hd" tvg-name="ТЕТ HD",ТЕТ HD
+#EXTINF:-1 group-title="Розважальні" tvg-id="tet-hd" tvg-name="ТЕТ HD",ТЕТ HD
 http://138.201.201.47//playlist.php?id=tet-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="mi-ukraina" tvg-name="Ми - Україна",Ми - Україна
+#EXTINF:-1 group-title="Новини" tvg-id="mi-ukraina" tvg-name="Ми - Україна",Ми - Україна
 http://138.201.201.47//playlist.php?id=mi-ukraina
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="konkurent_ua" tvg-name="Конкурент Україна",Конкурент Україна
+#EXTINF:-1 group-title="Новини" tvg-id="konkurent_ua" tvg-name="Конкурент Україна",Конкурент Україна
 http://138.201.201.47//playlist.php?id=konkurent_ua
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-tb" tvg-name="Перший HD",Перший HD
+#EXTINF:-1 group-title="Загальні" tvg-id="suspilne-tb" tvg-name="Перший HD",Перший HD
 http://138.201.201.47//playlist.php?id=suspilne-tb
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="rada" tvg-name="Рада",Рада
+#EXTINF:-1 group-title="Новини" tvg-id="rada" tvg-name="Рада",Рада
 http://138.201.201.47//playlist.php?id=rada
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="inter" tvg-name="Iнтер",Iнтер
+#EXTINF:-1 group-title="Загальні" tvg-id="inter" tvg-name="Iнтер",Iнтер
 http://138.201.201.47//playlist.php?id=inter
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="inter-hd" tvg-name="Iнтер HD",Iнтер HD
+#EXTINF:-1 group-title="Загальні" tvg-id="inter-hd" tvg-name="Iнтер HD",Iнтер HD
 http://138.201.201.47//playlist.php?id=inter-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="ntn" tvg-name="НТН",НТН
+#EXTINF:-1 group-title="Загальні" tvg-id="ntn" tvg-name="НТН",НТН
 http://138.201.201.47//playlist.php?id=ntn
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="ntn-hd" tvg-name="НТН HD",НТН HD
+#EXTINF:-1 group-title="Загальні" tvg-id="ntn-hd" tvg-name="НТН HD",НТН HD
 http://138.201.201.47//playlist.php?id=ntn-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-kiiv" tvg-name="Суспільне Київ",Суспільне Київ
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-kiiv" tvg-name="Суспільне Київ",Суспільне Київ
 http://138.201.201.47//playlist.php?id=suspilne-kiiv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="ua-kultura" tvg-name="Суспільне Культура",Суспільне Культура
+#EXTINF:-1 group-title="Загальні" tvg-id="ua-kultura" tvg-name="Суспільне Культура",Суспільне Культура
 http://138.201.201.47//playlist.php?id=ua-kultura
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="viasat_kino" tvg-name="Viasat Kino",Viasat Kino
+#EXTINF:-1 group-title="Фільми" tvg-id="viasat_kino" tvg-name="Viasat Kino",Viasat Kino
 http://138.201.201.47//playlist.php?id=viasat_kino
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="viasat_action" tvg-name="Viasat Kino Action",Viasat Kino Action
+#EXTINF:-1 group-title="Фільми" tvg-id="viasat_action" tvg-name="Viasat Kino Action",Viasat Kino Action
 http://138.201.201.47//playlist.php?id=viasat_action
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy",Viasat Kino Comedy
+#EXTINF:-1 group-title="Фільми" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy",Viasat Kino Comedy
 http://138.201.201.47//playlist.php?id=viasat_comedy
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="viasat_world" tvg-name="Viasat Kino World",Viasat Kino World
+#EXTINF:-1 group-title="Фільми" tvg-id="viasat_world" tvg-name="Viasat Kino World",Viasat Kino World
 http://138.201.201.47//playlist.php?id=viasat_world
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="4ever-theater-hd" tvg-name="4ever Theater HD",4ever Theater HD
+#EXTINF:-1 group-title="Фільми" tvg-id="4ever-theater-hd" tvg-name="4ever Theater HD",4ever Theater HD
 http://138.201.201.47//playlist.php?id=4ever-theater-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="4ever-drama-hd" tvg-name="4ever Drama HD",4ever Drama HD
+#EXTINF:-1 group-title="Фільми" tvg-id="4ever-drama-hd" tvg-name="4ever Drama HD",4ever Drama HD
 http://138.201.201.47//playlist.php?id=4ever-drama-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="4ever-cinema-hd" tvg-name="4ever Cinema HD",4ever Cinema HD
+#EXTINF:-1 group-title="Фільми" tvg-id="4ever-cinema-hd" tvg-name="4ever Cinema HD",4ever Cinema HD
 http://138.201.201.47//playlist.php?id=4ever-cinema-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="kinosweet" tvg-name="Kinosweet",Kinosweet
+#EXTINF:-1 group-title="Фільми" tvg-id="kinosweet" tvg-name="Kinosweet",Kinosweet
 http://138.201.201.47//playlist.php?id=kinosweet
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA",Наше улюблене кіно UA
+#EXTINF:-1 group-title="Фільми" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA",Наше улюблене кіно UA
 http://138.201.201.47//playlist.php?id=nashe-ulyublene-kino-ua
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="enter-film" tvg-name="Enter-фільм",Enter-фільм
+#EXTINF:-1 group-title="Фільми" tvg-id="enter-film" tvg-name="Enter-фільм",Enter-фільм
 http://138.201.201.47//playlist.php?id=enter-film
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD",Enter-фільм HD
+#EXTINF:-1 group-title="Фільми" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD",Enter-фільм HD
 http://138.201.201.47//playlist.php?id=enter-film-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="unian" tvg-name="УНІАН.Серіал",УНІАН.Серіал
+#EXTINF:-1 group-title="Серіали" tvg-id="unian" tvg-name="УНІАН.Серіал",УНІАН.Серіал
 http://138.201.201.47//playlist.php?id=unian
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="unian-hd" tvg-name="УНІАН.Серіал HD",УНІАН.Серіал HD
+#EXTINF:-1 group-title="Серіали" tvg-id="unian-hd" tvg-name="УНІАН.Серіал HD",УНІАН.Серіал HD
 http://138.201.201.47//playlist.php?id=unian-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="mi-ukrainaplus" tvg-name="Ми - Україна+",Ми - Україна+
+#EXTINF:-1 group-title="Новини" tvg-id="mi-ukrainaplus" tvg-name="Ми - Україна+",Ми - Україна+
 http://138.201.201.47//playlist.php?id=mi-ukrainaplus
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="bigudi" tvg-name="Бігуді",Бігуді
+#EXTINF:-1 group-title="Стиль життя" tvg-id="bigudi" tvg-name="Бігуді",Бігуді
 http://138.201.201.47//playlist.php?id=bigudi
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="bigudi-hd" tvg-name="Бігуді HD",Бігуді HD
+#EXTINF:-1 group-title="Стиль життя" tvg-id="bigudi-hd" tvg-name="Бігуді HD",Бігуді HD
 http://138.201.201.47//playlist.php?id=bigudi-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="sonce" tvg-name="Сонце",Сонце
+#EXTINF:-1 group-title="Загальні" tvg-id="sonce" tvg-name="Сонце",Сонце
 http://138.201.201.47//playlist.php?id=sonce
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="super_plus" tvg-name="Super+",Super+
+#EXTINF:-1 group-title="Розважальні" tvg-id="super_plus" tvg-name="Super+",Super+
 http://138.201.201.47//playlist.php?id=super_plus
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="k1" tvg-name="К1",К1
+#EXTINF:-1 group-title="Розважальні" tvg-id="k1" tvg-name="К1",К1
 http://138.201.201.47//playlist.php?id=k1
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="k1-hd" tvg-name="К1 HD",К1 HD
+#EXTINF:-1 group-title="Розважальні" tvg-id="k1-hd" tvg-name="К1 HD",К1 HD
 http://138.201.201.47//playlist.php?id=k1-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="k2" tvg-name="К2",К2
+#EXTINF:-1 group-title="Розважальні" tvg-id="k2" tvg-name="К2",К2
 http://138.201.201.47//playlist.php?id=k2
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="k2-hd" tvg-name="К2 HD",К2 HD
+#EXTINF:-1 group-title="Розважальні" tvg-id="k2-hd" tvg-name="К2 HD",К2 HD
 http://138.201.201.47//playlist.php?id=k2-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="tlc-hd" tvg-name="TLC HD",TLC HD
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="tlc-hd" tvg-name="TLC HD",TLC HD
 http://138.201.201.47//playlist.php?id=tlc-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="oce-hd" tvg-name="Оце HD",Оце HD
+#EXTINF:-1 group-title="Розважальні" tvg-id="oce-hd" tvg-name="Оце HD",Оце HD
 http://138.201.201.47//playlist.php?id=oce-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="kvartal_int" tvg-name="Kvartal TV HD",Kvartal TV HD
+#EXTINF:-1 group-title="Розважальні" tvg-id="kvartal_int" tvg-name="Kvartal TV HD",Kvartal TV HD
 http://138.201.201.47//playlist.php?id=kvartal_int
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="zoom" tvg-name="Zoom",Zoom
+#EXTINF:-1 group-title="Розважальні" tvg-id="zoom" tvg-name="Zoom",Zoom
 http://138.201.201.47//playlist.php?id=zoom
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="zoom-hd" tvg-name="Zoom HD",Zoom HD
+#EXTINF:-1 group-title="Розважальні" tvg-id="zoom-hd" tvg-name="Zoom HD",Zoom HD
 http://138.201.201.47//playlist.php?id=zoom-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="svitlo-hd" tvg-name="Світло HD",Світло HD
+#EXTINF:-1 group-title="Релігійні" tvg-id="svitlo-hd" tvg-name="Світло HD",Світло HD
 http://138.201.201.47//playlist.php?id=svitlo-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="discovery-channel-hd" tvg-name="Discovery Channel HD",Discovery Channel HD
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="discovery-channel-hd" tvg-name="Discovery Channel HD",Discovery Channel HD
 http://138.201.201.47//playlist.php?id=discovery-channel-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="travelchannel" tvg-name="Travel Channel HD",Travel Channel HD
+#EXTINF:-1 group-title="Стиль життя" tvg-id="travelchannel" tvg-name="Travel Channel HD",Travel Channel HD
 http://138.201.201.47//playlist.php?id=travelchannel
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="mega-hd" tvg-name="Мега HD",Мега HD
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="mega-hd" tvg-name="Мега HD",Мега HD
 http://138.201.201.47//playlist.php?id=mega-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="ribalka-hd" tvg-name="Рибалка HD",Рибалка HD
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-id="ribalka-hd" tvg-name="Рибалка HD",Рибалка HD
 http://138.201.201.47//playlist.php?id=ribalka-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="svit_plus" tvg-name="Світ+",Світ+
+#EXTINF:-1 group-title="Загальні" tvg-id="svit_plus" tvg-name="Світ+",Світ+
 http://138.201.201.47//playlist.php?id=svit_plus
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="continent-e" tvg-name="Континент E",Континент E
+#EXTINF:-1 group-title="Загальні" tvg-id="continent-e" tvg-name="Континент E",Континент E
 http://138.201.201.47//playlist.php?id=continent-e
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="utravel" tvg-name="UTravel",UTravel
+#EXTINF:-1 group-title="Стиль життя" tvg-id="utravel" tvg-name="UTravel",UTravel
 http://138.201.201.47//playlist.php?id=utravel
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="eko-tb" tvg-name="ECO TV",ECO TV
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="eko-tb" tvg-name="ECO TV",ECO TV
 http://138.201.201.47//playlist.php?id=eko-tb
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="mashina_chasu" tvg-name="Машина Часу",Машина Часу
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="mashina_chasu" tvg-name="Машина Часу",Машина Часу
 http://138.201.201.47//playlist.php?id=mashina_chasu
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="6-sotok" tvg-name="6 соток",6 соток
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-id="6-sotok" tvg-name="6 соток",6 соток
 http://138.201.201.47//playlist.php?id=6-sotok
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="fauna" tvg-name="Фауна",Фауна
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="fauna" tvg-name="Фауна",Фауна
 http://138.201.201.47//playlist.php?id=fauna
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="terra" tvg-name="Терра",Терра
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="terra" tvg-name="Терра",Терра
 http://138.201.201.47//playlist.php?id=terra
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="nauka" tvg-name="Наука",Наука
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="nauka" tvg-name="Наука",Наука
 http://138.201.201.47//playlist.php?id=nauka
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="dacha-hd" tvg-name="Дача HD",Дача HD
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-id="dacha-hd" tvg-name="Дача HD",Дача HD
 http://138.201.201.47//playlist.php?id=dacha-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="trofey-hd" tvg-name="Трофей HD",Трофей HD
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-id="trofey-hd" tvg-name="Трофей HD",Трофей HD
 http://138.201.201.47//playlist.php?id=trofey-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="food-network" tvg-name="Food Network",Food Network
+#EXTINF:-1 group-title="Стиль життя" tvg-id="food-network" tvg-name="Food Network",Food Network
 http://138.201.201.47//playlist.php?id=food-network
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="horsetv" tvg-name="Horse TV",Horse TV
+#EXTINF:-1 group-title="Хобі та відпочинок" tvg-id="horsetv" tvg-name="Horse TV",Horse TV
 http://138.201.201.47//playlist.php?id=horsetv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="english-club-tv" tvg-name="English Club TV",English Club TV
+#EXTINF:-1 group-title="Освітні" tvg-id="english-club-tv" tvg-name="English Club TV",English Club TV
 http://138.201.201.47//playlist.php?id=english-club-tv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="lang-lab" tvg-name="LangLab",LangLab
+#EXTINF:-1 group-title="Освітні" tvg-id="lang-lab" tvg-name="LangLab",LangLab
 http://138.201.201.47//playlist.php?id=lang-lab
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="piksel" tvg-name="Пiксель",Пiксель
+#EXTINF:-1 group-title="Дитячі" tvg-id="piksel" tvg-name="Пiксель",Пiксель
 http://138.201.201.47//playlist.php?id=piksel
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="piksel-hd" tvg-name="Пiксель HD",Пiксель HD
+#EXTINF:-1 group-title="Дитячі" tvg-id="piksel-hd" tvg-name="Пiксель HD",Пiксель HD
 http://138.201.201.47//playlist.php?id=piksel-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="niki-junior" tvg-name="NIKI Junior",NIKI Junior
+#EXTINF:-1 group-title="Дитячі" tvg-id="niki-junior" tvg-name="NIKI Junior",NIKI Junior
 http://138.201.201.47//playlist.php?id=niki-junior
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="niki-kids" tvg-name="NIKI Kids",NIKI Kids
+#EXTINF:-1 group-title="Дитячі" tvg-id="niki-kids" tvg-name="NIKI Kids",NIKI Kids
 http://138.201.201.47//playlist.php?id=niki-kids
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="plyus-plyus" tvg-name="Плюс Плюс",Плюс Плюс
+#EXTINF:-1 group-title="Дитячі" tvg-id="plyus-plyus" tvg-name="Плюс Плюс",Плюс Плюс
 http://138.201.201.47//playlist.php?id=plyus-plyus
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="plyus-plyus-hd" tvg-name="Плюс Плюс HD",Плюс Плюс HD
+#EXTINF:-1 group-title="Дитячі" tvg-id="plyus-plyus-hd" tvg-name="Плюс Плюс HD",Плюс Плюс HD
 http://138.201.201.47//playlist.php?id=plyus-plyus-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="lale" tvg-name="Lale",Lale
+#EXTINF:-1 group-title="Стиль життя" tvg-id="lale" tvg-name="Lale",Lale
 http://138.201.201.47//playlist.php?id=lale
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="setanta-ukraine" tvg-name="Setanta Ukraine",Setanta Ukraine
+#EXTINF:-1 group-title="Спорт" tvg-id="setanta-ukraine" tvg-name="Setanta Ukraine",Setanta Ukraine
 http://138.201.201.47//playlist.php?id=setanta-ukraine
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="setanta-ukraine-hd" tvg-name="Setanta Ukraine HD",Setanta Ukraine HD
+#EXTINF:-1 group-title="Спорт" tvg-id="setanta-ukraine-hd" tvg-name="Setanta Ukraine HD",Setanta Ukraine HD
 http://138.201.201.47//playlist.php?id=setanta-ukraine-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="setantaplus-ukraine-hd" tvg-name="Setanta+ Ukraine HD",Setanta+ Ukraine HD
+#EXTINF:-1 group-title="Спорт" tvg-id="setantaplus-ukraine-hd" tvg-name="Setanta+ Ukraine HD",Setanta+ Ukraine HD
 http://138.201.201.47//playlist.php?id=setantaplus-ukraine-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-sport" tvg-name="Суспільне Спорт",Суспільне Спорт
+#EXTINF:-1 group-title="Спорт" tvg-id="suspilne-sport" tvg-name="Суспільне Спорт",Суспільне Спорт
 http://138.201.201.47//playlist.php?id=suspilne-sport
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="upl-tv-hd" tvg-name="UPL.TV HD",UPL.TV HD
+#EXTINF:-1 group-title="Спорт" tvg-id="upl-tv-hd" tvg-name="UPL.TV HD",UPL.TV HD
 http://138.201.201.47//playlist.php?id=upl-tv-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="muzvar-hd" tvg-name="Muzvar HD",Muzvar HD
+#EXTINF:-1 group-title="Музичні" tvg-id="muzvar-hd" tvg-name="Muzvar HD",Muzvar HD
 http://138.201.201.47//playlist.php?id=muzvar-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="4ever-music-hd" tvg-name="4ever Music HD",4ever Music HD
+#EXTINF:-1 group-title="Музичні" tvg-id="4ever-music-hd" tvg-name="4ever Music HD",4ever Music HD
 http://138.201.201.47//playlist.php?id=4ever-music-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="ua-music-hd" tvg-name="UA.Music HD",UA.Music HD
+#EXTINF:-1 group-title="Музичні" tvg-id="ua-music-hd" tvg-name="UA.Music HD",UA.Music HD
 http://138.201.201.47//playlist.php?id=ua-music-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="eu-music-hd" tvg-name="EU.Music HD",EU.Music HD
+#EXTINF:-1 group-title="Музичні" tvg-id="eu-music-hd" tvg-name="EU.Music HD",EU.Music HD
 http://138.201.201.47//playlist.php?id=eu-music-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="black" tvg-name="Black",Black
+#EXTINF:-1 group-title="Фільми" tvg-id="black" tvg-name="Black",Black
 http://138.201.201.47//playlist.php?id=black
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="nashe-retro" tvg-name="Наше Ретро",Наше Ретро
+#EXTINF:-1 group-title="Музичні" tvg-id="nashe-retro" tvg-name="Наше Ретро",Наше Ретро
 http://138.201.201.47//playlist.php?id=nashe-retro
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="nashe-music-hd" tvg-name="Наше music HD",Наше music HD
+#EXTINF:-1 group-title="Музичні" tvg-id="nashe-music-hd" tvg-name="Наше music HD",Наше music HD
 http://138.201.201.47//playlist.php?id=nashe-music-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="megogo-live-hd" tvg-name="Megogo Live HD",Megogo Live HD
+#EXTINF:-1 group-title="Новини" tvg-id="megogo-live-hd" tvg-name="Megogo Live HD",Megogo Live HD
 http://138.201.201.47//playlist.php?id=megogo-live-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="inrating-tv-hd" tvg-name="InRating TV HD",InRating TV HD
+#EXTINF:-1 group-title="Музичні" tvg-id="inrating-tv-hd" tvg-name="InRating TV HD",InRating TV HD
 http://138.201.201.47//playlist.php?id=inrating-tv-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="happy-radio" tvg-name="Happy Radio",Happy Radio
+#EXTINF:-1 group-title="Музичні" tvg-id="happy-radio" tvg-name="Happy Radio",Happy Radio
 http://138.201.201.47//playlist.php?id=happy-radio
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="24-ukraina-hd" tvg-name="24 канал",24 канал
+#EXTINF:-1 group-title="Новини" tvg-id="24-ukraina-hd" tvg-name="24 канал",24 канал
 http://138.201.201.47//playlist.php?id=24-ukraina-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="pryamiy-hd" tvg-name="Прямий HD",Прямий HD
+#EXTINF:-1 group-title="Новини" tvg-id="pryamiy-hd" tvg-name="Прямий HD",Прямий HD
 http://138.201.201.47//playlist.php?id=pryamiy-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="espreso-tv" tvg-name="Eспресо TV",Eспресо TV
+#EXTINF:-1 group-title="Новини" tvg-id="espreso-tv" tvg-name="Eспресо TV",Eспресо TV
 http://138.201.201.47//playlist.php?id=espreso-tv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="trk-kiiv" tvg-name="Київ 24",Київ 24
+#EXTINF:-1 group-title="Новини" tvg-id="trk-kiiv" tvg-name="Київ 24",Київ 24
 http://138.201.201.47//playlist.php?id=trk-kiiv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="5-kanal-ukraina" tvg-name="5 канал Україна",5 канал Україна
+#EXTINF:-1 group-title="Новини" tvg-id="5-kanal-ukraina" tvg-name="5 канал Україна",5 канал Україна
 http://138.201.201.47//playlist.php?id=5-kanal-ukraina
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="5-kanal-ukraina-hd" tvg-name="5 канал Україна HD",5 канал Україна HD
+#EXTINF:-1 group-title="Новини" tvg-id="5-kanal-ukraina-hd" tvg-name="5 канал Україна HD",5 канал Україна HD
 http://138.201.201.47//playlist.php?id=5-kanal-ukraina-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="nastoyaschee-vremya-hd" tvg-name="Настоящее время",Настоящее время
+#EXTINF:-1 group-title="Новини" tvg-id="nastoyaschee-vremya-hd" tvg-name="Настоящее время",Настоящее время
 http://138.201.201.47//playlist.php?id=nastoyaschee-vremya-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="armiya-tv" tvg-name="Армія TV",Армія TV
+#EXTINF:-1 group-title="Новини" tvg-id="armiya-tv" tvg-name="Армія TV",Армія TV
 http://138.201.201.47//playlist.php?id=armiya-tv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="freedom" tvg-name="FREEДОМ",FREEДОМ
+#EXTINF:-1 group-title="Новини" tvg-id="freedom" tvg-name="FREEДОМ",FREEДОМ
 http://138.201.201.47//playlist.php?id=freedom
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="tvp_world" tvg-name="TVP World",TVP World
+#EXTINF:-1 group-title="Новини" tvg-id="tvp_world" tvg-name="TVP World",TVP World
 http://138.201.201.47//playlist.php?id=tvp_world
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="deutsche-welle" tvg-name="DW",DW
+#EXTINF:-1 group-title="Новини" tvg-id="deutsche-welle" tvg-name="DW",DW
 http://138.201.201.47//playlist.php?id=deutsche-welle
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="belsattv" tvg-name="Belsat TV",Belsat TV
+#EXTINF:-1 group-title="Новини" tvg-id="belsattv" tvg-name="Belsat TV",Belsat TV
 http://138.201.201.47//playlist.php?id=belsattv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="france24" tvg-name="France 24",France 24
+#EXTINF:-1 group-title="Новини" tvg-id="france24" tvg-name="France 24",France 24
 http://138.201.201.47//playlist.php?id=france24
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="pershiy-zahidniy" tvg-name="Перший Західний",Перший Західний
+#EXTINF:-1 group-title="Регіональні" tvg-id="pershiy-zahidniy" tvg-name="Перший Західний",Перший Західний
 http://138.201.201.47//playlist.php?id=pershiy-zahidniy
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="tva" tvg-name="ТВА",ТВА
+#EXTINF:-1 group-title="Регіональні" tvg-id="tva" tvg-name="ТВА",ТВА
 http://138.201.201.47//playlist.php?id=tva
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="pravda_lviv" tvg-name="Правда ТУТ Львів",Правда ТУТ Львів
+#EXTINF:-1 group-title="Новини" tvg-id="pravda_lviv" tvg-name="Правда ТУТ Львів",Правда ТУТ Львів
 http://138.201.201.47//playlist.php?id=pravda_lviv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="mtm" tvg-name="МТМ",МТМ
+#EXTINF:-1 group-title="Регіональні" tvg-id="mtm" tvg-name="МТМ",МТМ
 http://138.201.201.47//playlist.php?id=mtm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="d1hd" tvg-name="D1 HD",D1 HD
+#EXTINF:-1 group-title="Регіональні" tvg-id="d1hd" tvg-name="D1 HD",D1 HD
 http://138.201.201.47//playlist.php?id=d1hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="atr" tvg-name="ATR",ATR
+#EXTINF:-1 group-title="Регіональні" tvg-id="atr" tvg-name="ATR",ATR
 http://138.201.201.47//playlist.php?id=atr
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="vita" tvg-name="Віта ТБ",Віта ТБ
+#EXTINF:-1 group-title="Регіональні" tvg-id="vita" tvg-name="Віта ТБ",Віта ТБ
 http://138.201.201.47//playlist.php?id=vita
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="dniprotv" tvg-name="Дніпро TV",Дніпро TV
+#EXTINF:-1 group-title="Регіональні" tvg-id="dniprotv" tvg-name="Дніпро TV",Дніпро TV
 http://138.201.201.47//playlist.php?id=dniprotv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="otb-galichina" tvg-name="ОТБ Галичина",ОТБ Галичина
+#EXTINF:-1 group-title="Регіональні" tvg-id="otb-galichina" tvg-name="ОТБ Галичина",ОТБ Галичина
 http://138.201.201.47//playlist.php?id=otb-galichina
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="rai" tvg-name="РАІ",РАІ
+#EXTINF:-1 group-title="Регіональні" tvg-id="rai" tvg-name="РАІ",РАІ
 http://138.201.201.47//playlist.php?id=rai
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-vinnicya" tvg-name="Суспільне Вінниця",Суспільне Вінниця
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-vinnicya" tvg-name="Суспільне Вінниця",Суспільне Вінниця
 http://138.201.201.47//playlist.php?id=suspilne-vinnicya
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-dnipro" tvg-name="Суспільне Дніпро",Суспільне Дніпро
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-dnipro" tvg-name="Суспільне Дніпро",Суспільне Дніпро
 http://138.201.201.47//playlist.php?id=suspilne-dnipro
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-donbas" tvg-name="Суспільне Донбас",Суспільне Донбас
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-donbas" tvg-name="Суспільне Донбас",Суспільне Донбас
 http://138.201.201.47//playlist.php?id=suspilne-donbas
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-zhitomir" tvg-name="Суспільне Житомир",Суспільне Житомир
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-zhitomir" tvg-name="Суспільне Житомир",Суспільне Житомир
 http://138.201.201.47//playlist.php?id=suspilne-zhitomir
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-zaporizhzhya" tvg-name="Суспільне Запоріжжя",Суспільне Запоріжжя
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-zaporizhzhya" tvg-name="Суспільне Запоріжжя",Суспільне Запоріжжя
 http://138.201.201.47//playlist.php?id=suspilne-zaporizhzhya
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-ivano-frankivsk" tvg-name="Суспільне Івано-Франківськ",Суспільне Івано-Франківськ
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-ivano-frankivsk" tvg-name="Суспільне Івано-Франківськ",Суспільне Івано-Франківськ
 http://138.201.201.47//playlist.php?id=suspilne-ivano-frankivsk
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-krim" tvg-name="Суспільне Крим",Суспільне Крим
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-krim" tvg-name="Суспільне Крим",Суспільне Крим
 http://138.201.201.47//playlist.php?id=suspilne-krim
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-kropivnickiy" tvg-name="Суспільне Кропивницький",Суспільне Кропивницький
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-kropivnickiy" tvg-name="Суспільне Кропивницький",Суспільне Кропивницький
 http://138.201.201.47//playlist.php?id=suspilne-kropivnickiy
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-luck" tvg-name="Суспільне Луцьк",Суспільне Луцьк
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-luck" tvg-name="Суспільне Луцьк",Суспільне Луцьк
 http://138.201.201.47//playlist.php?id=suspilne-luck
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-lviv" tvg-name="Суспільне Львів",Суспільне Львів
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-lviv" tvg-name="Суспільне Львів",Суспільне Львів
 http://138.201.201.47//playlist.php?id=suspilne-lviv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-mikolaiv" tvg-name="Суспільне Миколаїв",Суспільне Миколаїв
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-mikolaiv" tvg-name="Суспільне Миколаїв",Суспільне Миколаїв
 http://138.201.201.47//playlist.php?id=suspilne-mikolaiv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-odesa" tvg-name="Суспільне Одеса",Суспільне Одеса
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-odesa" tvg-name="Суспільне Одеса",Суспільне Одеса
 http://138.201.201.47//playlist.php?id=suspilne-odesa
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-poltava" tvg-name="Суспільне Полтава",Суспільне Полтава
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-poltava" tvg-name="Суспільне Полтава",Суспільне Полтава
 http://138.201.201.47//playlist.php?id=suspilne-poltava
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-rivne" tvg-name="Суспільне Рівне",Суспільне Рівне
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-rivne" tvg-name="Суспільне Рівне",Суспільне Рівне
 http://138.201.201.47//playlist.php?id=suspilne-rivne
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-sumi" tvg-name="Суспільне Суми",Суспільне Суми
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-sumi" tvg-name="Суспільне Суми",Суспільне Суми
 http://138.201.201.47//playlist.php?id=suspilne-sumi
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-ternopil" tvg-name="Суспільне Тернопіль",Суспільне Тернопіль
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-ternopil" tvg-name="Суспільне Тернопіль",Суспільне Тернопіль
 http://138.201.201.47//playlist.php?id=suspilne-ternopil
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-uzhgorod" tvg-name="Суспільне Ужгород",Суспільне Ужгород
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-uzhgorod" tvg-name="Суспільне Ужгород",Суспільне Ужгород
 http://138.201.201.47//playlist.php?id=suspilne-uzhgorod
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-harkiv" tvg-name="Суспільне Харків",Суспільне Харків
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-harkiv" tvg-name="Суспільне Харків",Суспільне Харків
 http://138.201.201.47//playlist.php?id=suspilne-harkiv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-herson" tvg-name="Суспільне Херсон",Суспільне Херсон
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-herson" tvg-name="Суспільне Херсон",Суспільне Херсон
 http://138.201.201.47//playlist.php?id=suspilne-herson
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-hmelnickiy" tvg-name="Суспільне Хмельницький",Суспільне Хмельницький
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-hmelnickiy" tvg-name="Суспільне Хмельницький",Суспільне Хмельницький
 http://138.201.201.47//playlist.php?id=suspilne-hmelnickiy
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-cherkasi" tvg-name="Суспільне Черкаси",Суспільне Черкаси
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-cherkasi" tvg-name="Суспільне Черкаси",Суспільне Черкаси
 http://138.201.201.47//playlist.php?id=suspilne-cherkasi
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-chernivtsi" tvg-name="Суспільне Чернівці",Суспільне Чернівці
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-chernivtsi" tvg-name="Суспільне Чернівці",Суспільне Чернівці
 http://138.201.201.47//playlist.php?id=suspilne-chernivtsi
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="suspilne-chernigiv" tvg-name="Суспільне Чернігів",Суспільне Чернігів
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-chernigiv" tvg-name="Суспільне Чернігів",Суспільне Чернігів
 http://138.201.201.47//playlist.php?id=suspilne-chernigiv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="33-kanal" tvg-name="33 канал",33 канал
+#EXTINF:-1 group-title="Регіональні" tvg-id="33-kanal" tvg-name="33 канал",33 канал
 http://138.201.201.47//playlist.php?id=33-kanal
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="tv7plus-proskuriv" tvg-name="TV7+ Проскурів",TV7+ Проскурів
+#EXTINF:-1 group-title="Регіональні" tvg-id="tv7plus-proskuriv" tvg-name="TV7+ Проскурів",TV7+ Проскурів
 http://138.201.201.47//playlist.php?id=tv7plus-proskuriv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="pershiy-podilskiy" tvg-name="Перший Подільський",Перший Подільський
+#EXTINF:-1 group-title="Регіональні" tvg-id="pershiy-podilskiy" tvg-name="Перший Подільський",Перший Подільський
 http://138.201.201.47//playlist.php?id=pershiy-podilskiy
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="konkurent" tvg-name="Конкурент TV",Конкурент TV
+#EXTINF:-1 group-title="Новини" tvg-id="konkurent" tvg-name="Конкурент TV",Конкурент TV
 http://138.201.201.47//playlist.php?id=konkurent
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="mart" tvg-name="Март",Март
+#EXTINF:-1 group-title="Регіональні" tvg-id="mart" tvg-name="Март",Март
 http://138.201.201.47//playlist.php?id=mart
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="myrhorod" tvg-name="Миргород",Миргород
+#EXTINF:-1 group-title="Регіональні" tvg-id="myrhorod" tvg-name="Миргород",Миргород
 http://138.201.201.47//playlist.php?id=myrhorod
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="vidikon" tvg-name="Відікон",Відікон
+#EXTINF:-1 group-title="Регіональні" tvg-id="vidikon" tvg-name="Відікон",Відікон
 http://138.201.201.47//playlist.php?id=vidikon
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="vizit" tvg-name="Візит",Візит
+#EXTINF:-1 group-title="Регіональні" tvg-id="vizit" tvg-name="Візит",Візит
 http://138.201.201.47//playlist.php?id=vizit
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="ntk" tvg-name="Коломия НТК",Коломия НТК
+#EXTINF:-1 group-title="Регіональні" tvg-id="ntk" tvg-name="Коломия НТК",Коломия НТК
 http://138.201.201.47//playlist.php?id=ntk
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="dim" tvg-name="Дім",Дім
+#EXTINF:-1 group-title="Стиль життя" tvg-id="dim" tvg-name="Дім",Дім
 http://138.201.201.47//playlist.php?id=dim
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="fashion-tv-hd" tvg-name="Fashion TV HD",Fashion TV HD
+#EXTINF:-1 group-title="Стиль життя" tvg-id="fashion-tv-hd" tvg-name="Fashion TV HD",Fashion TV HD
 http://138.201.201.47//playlist.php?id=fashion-tv-hd
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="nadiya" tvg-name="Надія",Надія
+#EXTINF:-1 group-title="Релігійні" tvg-id="nadiya" tvg-name="Надія",Надія
 http://138.201.201.47//playlist.php?id=nadiya
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="svarozhichi" tvg-name="Сварожичи",Сварожичи
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="svarozhichi" tvg-name="Сварожичи",Сварожичи
 http://138.201.201.47//playlist.php?id=svarozhichi
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="karavan-tv" tvg-name="Караван ТВ",Караван ТВ
+#EXTINF:-1 group-title="Стиль життя" tvg-id="karavan-tv" tvg-name="Караван ТВ",Караван ТВ
 http://138.201.201.47//playlist.php?id=karavan-tv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="milady-tv" tvg-name="Milady TV",Milady TV
+#EXTINF:-1 group-title="Стиль життя" tvg-id="milady-tv" tvg-name="Milady TV",Milady TV
 http://138.201.201.47//playlist.php?id=milady-tv
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="tvoya-para" tvg-name="Твоя Пара",Твоя Пара
+#EXTINF:-1 group-title="Стиль життя" tvg-id="tvoya-para" tvg-name="Твоя Пара",Твоя Пара
 http://138.201.201.47//playlist.php?id=tvoya-para
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="tvp_polonia" tvg-name="TVP Polonia",TVP Polonia
+#EXTINF:-1 group-title="Іноземні" tvg-id="tvp_polonia" tvg-name="TVP Polonia",TVP Polonia
 http://138.201.201.47//playlist.php?id=tvp_polonia
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="luxfm" tvg-name="LuxFM",LuxFM
+#EXTINF:-1 group-title="Музичні" tvg-id="luxfm" tvg-name="LuxFM",LuxFM
 http://138.201.201.47//playlist.php?id=luxfm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="maximum" tvg-name="Maximum",Maximum
+#EXTINF:-1 group-title="Музичні" tvg-id="maximum" tvg-name="Maximum",Maximum
 http://138.201.201.47//playlist.php?id=maximum
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="nostalgie" tvg-name="Nostalgie",Nostalgie
+#EXTINF:-1 group-title="Музичні" tvg-id="nostalgie" tvg-name="Nostalgie",Nostalgie
 http://138.201.201.47//playlist.php?id=nostalgie
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="hitfm" tvg-name="Хіт FM",Хіт FM
+#EXTINF:-1 group-title="Музичні" tvg-id="hitfm" tvg-name="Хіт FM",Хіт FM
 http://138.201.201.47//playlist.php?id=hitfm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="nashe_radio" tvg-name="Наше Радіо",Наше Радіо
+#EXTINF:-1 group-title="Музичні" tvg-id="nashe_radio" tvg-name="Наше Радіо",Наше Радіо
 http://138.201.201.47//playlist.php?id=nashe_radio
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="nrj" tvg-name="NRJ",NRJ
+#EXTINF:-1 group-title="Музичні" tvg-id="nrj" tvg-name="NRJ",NRJ
 http://138.201.201.47//playlist.php?id=nrj
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="kiss_fm" tvg-name="Kiss FM",Kiss FM
+#EXTINF:-1 group-title="Музичні" tvg-id="kiss_fm" tvg-name="Kiss FM",Kiss FM
 http://138.201.201.47//playlist.php?id=kiss_fm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="djfm" tvg-name="DJFM",DJFM
+#EXTINF:-1 group-title="Музичні" tvg-id="djfm" tvg-name="DJFM",DJFM
 http://138.201.201.47//playlist.php?id=djfm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="radio_relax" tvg-name="Radio Relax",Radio Relax
+#EXTINF:-1 group-title="Музичні" tvg-id="radio_relax" tvg-name="Radio Relax",Radio Relax
 http://138.201.201.47//playlist.php?id=radio_relax
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="melodia_fm" tvg-name="Мелодія FM",Мелодія FM
+#EXTINF:-1 group-title="Музичні" tvg-id="melodia_fm" tvg-name="Мелодія FM",Мелодія FM
 http://138.201.201.47//playlist.php?id=melodia_fm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="shlyagerfm" tvg-name="Шлягер FM",Шлягер FM
+#EXTINF:-1 group-title="Музичні" tvg-id="shlyagerfm" tvg-name="Шлягер FM",Шлягер FM
 http://138.201.201.47//playlist.php?id=shlyagerfm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="radio_roks" tvg-name="Radio Roks",Radio Roks
+#EXTINF:-1 group-title="Музичні" tvg-id="radio_roks" tvg-name="Radio Roks",Radio Roks
 http://138.201.201.47//playlist.php?id=radio_roks
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="powerfm" tvg-name="PowerFM",PowerFM
+#EXTINF:-1 group-title="Музичні" tvg-id="powerfm" tvg-name="PowerFM",PowerFM
 http://138.201.201.47//playlist.php?id=powerfm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="radio_bayraktar" tvg-name="Радіо Байрактар",Радіо Байрактар
+#EXTINF:-1 group-title="Музичні" tvg-id="radio_bayraktar" tvg-name="Радіо Байрактар",Радіо Байрактар
 http://138.201.201.47//playlist.php?id=radio_bayraktar
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="radio_jazz" tvg-name="Radio Jazz",Radio Jazz
+#EXTINF:-1 group-title="Музичні" tvg-id="radio_jazz" tvg-name="Radio Jazz",Radio Jazz
 http://138.201.201.47//playlist.php?id=radio_jazz
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="classic_radio" tvg-name="Classic Radio",Classic Radio
+#EXTINF:-1 group-title="Музичні" tvg-id="classic_radio" tvg-name="Classic Radio",Classic Radio
 http://138.201.201.47//playlist.php?id=classic_radio
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="radio_piatnica_disco" tvg-name="Радіо П'ятниця Disco",Радіо П'ятниця Disco
+#EXTINF:-1 group-title="Музичні" tvg-id="radio_piatnica_disco" tvg-name="Радіо П'ятниця Disco",Радіо П'ятниця Disco
 http://138.201.201.47//playlist.php?id=radio_piatnica_disco
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="avtoradio_fm" tvg-name="АвтоРадіо",АвтоРадіо
+#EXTINF:-1 group-title="Музичні" tvg-id="avtoradio_fm" tvg-name="АвтоРадіо",АвтоРадіо
 http://138.201.201.47//playlist.php?id=avtoradio_fm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="lounge_fm" tvg-name="Lounge FM",Lounge FM
+#EXTINF:-1 group-title="Музичні" tvg-id="lounge_fm" tvg-name="Lounge FM",Lounge FM
 http://138.201.201.47//playlist.php?id=lounge_fm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="lounge_fm_terrace" tvg-name="Lounge FM Terrace",Lounge FM Terrace
+#EXTINF:-1 group-title="Музичні" tvg-id="lounge_fm_terrace" tvg-name="Lounge FM Terrace",Lounge FM Terrace
 http://138.201.201.47//playlist.php?id=lounge_fm_terrace
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="lounge_fm_acoustic" tvg-name="Lounge FM Acoustic",Lounge FM Acoustic
+#EXTINF:-1 group-title="Музичні" tvg-id="lounge_fm_acoustic" tvg-name="Lounge FM Acoustic",Lounge FM Acoustic
 http://138.201.201.47//playlist.php?id=lounge_fm_acoustic
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="lounge_fm_chill_out" tvg-name="Lounge FM Chill Out",Lounge FM Chill Out
+#EXTINF:-1 group-title="Музичні" tvg-id="lounge_fm_chill_out" tvg-name="Lounge FM Chill Out",Lounge FM Chill Out
 http://138.201.201.47//playlist.php?id=lounge_fm_chill_out
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="radio_tisa_fm" tvg-name="Тиса FM",Тиса FM
+#EXTINF:-1 group-title="Музичні" tvg-id="radio_tisa_fm" tvg-name="Тиса FM",Тиса FM
 http://138.201.201.47//playlist.php?id=radio_tisa_fm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="kyiv_fm" tvg-name="Київ FM",Київ FM
+#EXTINF:-1 group-title="Музичні" tvg-id="kyiv_fm" tvg-name="Київ FM",Київ FM
 http://138.201.201.47//playlist.php?id=kyiv_fm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="sunfm" tvg-name="Sun FM",Sun FM
+#EXTINF:-1 group-title="Музичні" tvg-id="sunfm" tvg-name="Sun FM",Sun FM
 http://138.201.201.47//playlist.php?id=sunfm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="businessradio" tvg-name="Business Radio",Business Radio
+#EXTINF:-1 group-title="Музичні" tvg-id="businessradio" tvg-name="Business Radio",Business Radio
 http://138.201.201.47//playlist.php?id=businessradio
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="radio_promin" tvg-name="Радіо Промінь",Радіо Промінь
+#EXTINF:-1 group-title="Музичні" tvg-id="radio_promin" tvg-name="Радіо Промінь",Радіо Промінь
 http://138.201.201.47//playlist.php?id=radio_promin
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="armiya_fm" tvg-name="Армія FM",Армія FM
+#EXTINF:-1 group-title="Новини" tvg-id="armiya_fm" tvg-name="Армія FM",Армія FM
 http://138.201.201.47//playlist.php?id=armiya_fm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="radio_zakarpattya" tvg-name="Радіо Закарпаття",Радіо Закарпаття
+#EXTINF:-1 group-title="Музичні" tvg-id="radio_zakarpattya" tvg-name="Радіо Закарпаття",Радіо Закарпаття
 http://138.201.201.47//playlist.php?id=radio_zakarpattya
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="mariya_fm" tvg-name="Радіо Марія",Радіо Марія
+#EXTINF:-1 group-title="Релігійні" tvg-id="mariya_fm" tvg-name="Радіо Марія",Радіо Марія
 http://138.201.201.47//playlist.php?id=mariya_fm
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦" tvg-id="radio_golos_nadii" tvg-name="Голос Надії",Голос Надії
+#EXTINF:-1 group-title="Релігійні" tvg-id="radio_golos_nadii" tvg-name="Голос Надії",Голос Надії
 http://138.201.201.47//playlist.php?id=radio_golos_nadii
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",1+1 Ukraine HD
+#EXTINF:-1 group-title="Загальні",1+1 Ukraine HD
 http://194.213.121.1:4321/udp/228.0.0.212:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",2+2 HD
+#EXTINF:-1 group-title="Розважальні",2+2 HD
 http://194.213.121.1:4321/udp/228.0.3.216:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",STB HD
+#EXTINF:-1 group-title="Загальні",STB HD
 http://194.213.121.1:4321/udp/228.0.3.217:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",OCE HD
+#EXTINF:-1 group-title="Розважальні",OCE HD
 http://194.213.121.1:4321/udp/228.0.3.218:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",TET HD
+#EXTINF:-1 group-title="Розважальні",TET HD
 http://194.213.121.1:4321/udp/228.0.3.222:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",CTV 2 HD
+#EXTINF:-1 group-title="Загальні",CTV 2 HD
 http://194.213.121.1:4321/udp/228.0.3.225:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",N CHANNEL HD
+#EXTINF:-1 group-title="Загальні",N CHANNEL HD
 http://194.213.121.1:4321/udp/228.0.3.238:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",CTV HD
+#EXTINF:-1 group-title="Загальні",CTV HD
 http://194.213.121.1:4321/udp/228.0.3.239:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Kinowood HD
+#EXTINF:-1 group-title="Фільми",Kinowood HD
 http://194.213.121.1:4321/udp/228.0.4.21:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",КІНОВУД
+#EXTINF:-1 group-title="Фільми",КІНОВУД
 http://194.213.121.1:4321/udp/228.2.0.230:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Kinosweet HD
+#EXTINF:-1 group-title="Фільми",Kinosweet HD
 http://194.213.121.1:4321/udp/228.0.1.22:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",XIT TVOE KINO HD
+#EXTINF:-1 group-title="Фільми",XIT TVOE KINO HD
 http://194.213.121.1:4321/udp/228.0.3.173:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ACTION TVOE KINO HD
+#EXTINF:-1 group-title="Фільми",ACTION TVOE KINO HD
 http://194.213.121.1:4321/udp/228.0.3.174:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",RELAX TVOE KINO HD
+#EXTINF:-1 group-title="Фільми",RELAX TVOE KINO HD
 http://194.213.121.1:4321/udp/228.0.3.175:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",1+1 Marafon HD
+#EXTINF:-1 group-title="Загальні",1+1 Marafon HD
 http://194.213.121.1:4321/udp/228.0.0.9:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",1 HD
+#EXTINF:-1 group-title="Загальні",1 HD
 http://194.213.121.1:4321/udp/228.0.0.14:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",TRK-Kyiv HD
+#EXTINF:-1 group-title="Регіональні",TRK-Kyiv HD
 http://194.213.121.1:4321/udp/228.0.0.15:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ДОРАМА
+#EXTINF:-1 group-title="Серіали",ДОРАМА
 http://194.213.121.1:4321/udp/228.0.0.27:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",24_NEWS HD
+#EXTINF:-1 group-title="Новини",24_NEWS HD
 http://194.213.121.1:4321/udp/228.0.0.33:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",TRACE SPORTS INTER HD
+#EXTINF:-1 group-title="Спорт",TRACE SPORTS INTER HD
 http://194.213.121.1:4321/udp/228.0.0.38:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Utravel HD
+#EXTINF:-1 group-title="Стиль життя",Utravel HD
 http://194.213.121.1:4321/udp/228.0.0.42:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",2 HD
+#EXTINF:-1 group-title="Загальні",2 HD
 http://194.213.121.1:4321/udp/228.0.0.59:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",DIVISPORT HD
+#EXTINF:-1 group-title="Спорт",DIVISPORT HD
 http://194.213.121.1:4321/udp/228.0.0.63:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Terra SD
+#EXTINF:-1 group-title="Пізнавальні",Terra SD
 http://194.213.121.1:4321/udp/228.0.0.65:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Svarozhichi HD
+#EXTINF:-1 group-title="Пізнавальні",Svarozhichi HD
 http://194.213.121.1:4321/udp/228.0.0.73:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",my-ukraina HD
+#EXTINF:-1 group-title="Новини",my-ukraina HD
 http://194.213.121.1:4321/udp/228.0.0.82:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",TVIY SERIAL HD
+#EXTINF:-1 group-title="Серіали",TVIY SERIAL HD
 http://194.213.121.1:4321/udp/228.0.0.86:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",6 SOTOK HD
+#EXTINF:-1 group-title="Хобі та відпочинок",6 SOTOK HD
 http://194.213.121.1:4321/udp/228.0.0.114:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Pryamiy HD
+#EXTINF:-1 group-title="Новини",Pryamiy HD
 http://194.213.121.1:4321/udp/228.0.0.122:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",8-channel HD
+#EXTINF:-1 group-title="Новини",8-channel HD
 http://194.213.121.1:4321/udp/228.0.0.138:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Suspilne:Kultura HD
+#EXTINF:-1 group-title="Загальні",Suspilne:Kultura HD
 http://194.213.121.1:4321/udp/228.0.0.141:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Volia CINE+ Legend
+#EXTINF:-1 group-title="Фільми",Volia CINE+ Legend
 http://194.213.121.1:4321/udp/228.0.0.149:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Travelxp HD
+#EXTINF:-1 group-title="Стиль життя",Travelxp HD
 http://194.213.121.1:4321/udp/228.0.0.150:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Cine+HitHD
+#EXTINF:-1 group-title="Фільми",Cine+HitHD
 http://194.213.121.1:4321/udp/228.0.0.154:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Volia CINE+ KIDS HD
+#EXTINF:-1 group-title="Дитячі",Volia CINE+ KIDS HD
 http://194.213.121.1:4321/udp/228.0.0.155:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Nauka SD
+#EXTINF:-1 group-title="Пізнавальні",Nauka SD
 http://194.213.121.1:4321/udp/228.0.0.174:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Воля Cine+ HD
+#EXTINF:-1 group-title="Фільми",Воля Cine+ HD
 http://194.213.121.1:4321/udp/228.0.0.180:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Trofey SD
+#EXTINF:-1 group-title="Хобі та відпочинок",Trofey SD
 http://194.213.121.1:4321/udp/228.0.0.201:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",1-auto HD
+#EXTINF:-1 group-title="Хобі та відпочинок",1-auto HD
 http://194.213.121.1:4321/udp/228.0.0.217:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",DocuBox INT HD
+#EXTINF:-1 group-title="Пізнавальні",DocuBox INT HD
 http://194.213.121.1:4321/udp/228.0.0.226:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",FIGHTBOX HD
+#EXTINF:-1 group-title="Спорт",FIGHTBOX HD
 http://194.213.121.1:4321/udp/228.0.0.229:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",super+ HD
+#EXTINF:-1 group-title="Розважальні",super+ HD
 http://194.213.121.1:4321/udp/228.0.0.241:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",NLK HD
+#EXTINF:-1 group-title="Регіональні",NLK HD
 http://194.213.121.1:4321/udp/228.0.1.2:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",NEP-22-Army-TV-01 HD
+#EXTINF:-1 group-title="Новини",NEP-22-Army-TV-01 HD
 http://194.213.121.1:4321/udp/228.0.1.23:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Gagsnetwork HD
+#EXTINF:-1 group-title="Розважальні",Gagsnetwork HD
 http://194.213.121.1:4321/udp/228.0.1.24:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Eco-TV HD
+#EXTINF:-1 group-title="Пізнавальні",Eco-TV HD
 http://194.213.121.1:4321/udp/228.0.1.60:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Front HD
+#EXTINF:-1 group-title="Новини",Front HD
 http://194.213.121.1:4321/udp/228.0.1.210:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",ДАЧА HD
+#EXTINF:-1 group-title="Хобі та відпочинок",ДАЧА HD
 http://194.213.121.1:4321/udp/228.0.2.20:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Fauna SD
+#EXTINF:-1 group-title="Пізнавальні",Fauna SD
 http://194.213.121.1:4321/udp/228.0.2.24:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Pershyy HD
+#EXTINF:-1 group-title="Загальні",Pershyy HD
 http://194.213.121.1:4321/udp/228.0.2.45:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",36.6 HD
+#EXTINF:-1 group-title="Стиль життя",36.6 HD
 http://194.213.121.1:4321/udp/228.0.2.78:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",МУЗІК БОКС HD
+#EXTINF:-1 group-title="Музичні",МУЗІК БОКС HD
 http://194.213.121.1:4321/udp/228.0.2.96:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Filmuadrama HD
+#EXTINF:-1 group-title="Фільми",Filmuadrama HD
 http://194.213.121.1:4321/udp/228.0.2.130:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Vidzone-Channel-1 HD
+#EXTINF:-1 group-title="Музичні",Vidzone-Channel-1 HD
 http://194.213.121.1:4321/udp/228.0.2.146:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Vidzone-Channel-2 HD
+#EXTINF:-1 group-title="Музичні",Vidzone-Channel-2 HD
 http://194.213.121.1:4321/udp/228.0.2.147:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Vidzone-Channel-3 HD
+#EXTINF:-1 group-title="Музичні",Vidzone-Channel-3 HD
 http://194.213.121.1:4321/udp/228.0.2.148:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Vidzone-Channel-4 HD
+#EXTINF:-1 group-title="Музичні",Vidzone-Channel-4 HD
 http://194.213.121.1:4321/udp/228.0.2.149:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Nevigadani-Istoriyi HD
+#EXTINF:-1 group-title="Пізнавальні",Nevigadani-Istoriyi HD
 http://194.213.121.1:4321/udp/228.0.2.150:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Apostrof HD
+#EXTINF:-1 group-title="Новини",Apostrof HD
 http://194.213.121.1:4321/udp/228.0.2.165:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",КУС КУС HD
+#EXTINF:-1 group-title="Дитячі",КУС КУС HD
 http://194.213.121.1:4321/udp/228.0.2.169:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Bolt HD
+#EXTINF:-1 group-title="Фільми",Bolt HD
 http://194.213.121.1:4321/udp/228.0.2.170:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",OnePlanet HD
+#EXTINF:-1 group-title="Пізнавальні",OnePlanet HD
 http://194.213.121.1:4321/udp/228.0.2.205:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Kinoliving HD
+#EXTINF:-1 group-title="Фільми",Kinoliving HD
 http://194.213.121.1:4321/udp/228.0.2.206:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Continente HD
+#EXTINF:-1 group-title="Загальні",Continente HD
 http://194.213.121.1:4321/udp/228.0.2.207:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",KinoKazka HD
+#EXTINF:-1 group-title="Дитячі",KinoKazka HD
 http://194.213.121.1:4321/udp/228.0.2.208:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",m music HD
+#EXTINF:-1 group-title="Музичні",m music HD
 http://194.213.121.1:4321/udp/228.0.2.214:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PRIMARYHD_KIEV_INTER
+#EXTINF:-1 group-title="Загальні",PRIMARYHD_KIEV_INTER
 http://194.213.121.1:4321/udp/228.0.2.243:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PRIMARYHD_KIEV_NTN
+#EXTINF:-1 group-title="Загальні",PRIMARYHD_KIEV_NTN
 http://194.213.121.1:4321/udp/228.0.2.244:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PRIMARYHD_KIEV_PIXEL
+#EXTINF:-1 group-title="Дитячі",PRIMARYHD_KIEV_PIXEL
 http://194.213.121.1:4321/udp/228.0.2.245:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PRIMARYHD_KIEV_K1
+#EXTINF:-1 group-title="Розважальні",PRIMARYHD_KIEV_K1
 http://194.213.121.1:4321/udp/228.0.2.246:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PRIMARYHD_KIEV_K2
+#EXTINF:-1 group-title="Розважальні",PRIMARYHD_KIEV_K2
 http://194.213.121.1:4321/udp/228.0.2.247:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PRIMARYHD_KIEV_MEGA
+#EXTINF:-1 group-title="Пізнавальні",PRIMARYHD_KIEV_MEGA
 http://194.213.121.1:4321/udp/228.0.2.248:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PRIMARYHD_KIEV_ZOOM
+#EXTINF:-1 group-title="Розважальні",PRIMARYHD_KIEV_ZOOM
 http://194.213.121.1:4321/udp/228.0.2.249:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PRIMARYHD_KIEV_ENTER
+#EXTINF:-1 group-title="Фільми",PRIMARYHD_KIEV_ENTER
 http://194.213.121.1:4321/udp/228.0.2.250:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PlusPlus HD
+#EXTINF:-1 group-title="Дитячі",PlusPlus HD
 http://194.213.121.1:4321/udp/228.0.3.61:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",DuckTVplusHD_1080i_AAC.stream
+#EXTINF:-1 group-title="Дитячі",DuckTVplusHD_1080i_AAC.stream
 http://194.213.121.1:4321/udp/228.0.3.172:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Unian Series HD
+#EXTINF:-1 group-title="Серіали",Unian Series HD
 http://194.213.121.1:4321/udp/228.0.3.200:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Svitlo FHD
+#EXTINF:-1 group-title="Релігійні",Svitlo FHD
 http://194.213.121.1:4321/udp/228.0.3.214:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Bigudi HD
+#EXTINF:-1 group-title="Стиль життя",Bigudi HD
 http://194.213.121.1:4321/udp/228.0.3.232:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",5 chan1 HD
+#EXTINF:-1 group-title="Новини",5 chan1 HD
 http://194.213.121.1:4321/udp/228.0.4.26:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",СУСПІЛЬНЕ СУМИ HD
+#EXTINF:-1 group-title="Регіональні",СУСПІЛЬНЕ СУМИ HD
 http://194.213.121.1:4321/udp/228.0.4.116:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Suspilne:Sport HD
+#EXTINF:-1 group-title="Спорт",Suspilne:Sport HD
 http://194.213.121.1:4321/udp/228.0.4.126:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",We-Ukraine HD
+#EXTINF:-1 group-title="Новини",We-Ukraine HD
 http://194.213.121.1:4321/udp/228.0.4.158:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Horse TV HD
+#EXTINF:-1 group-title="Хобі та відпочинок",Horse TV HD
 http://194.213.121.1:4321/udp/228.0.5.77:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Kyiv-SD-mpeg2
+#EXTINF:-1 group-title="Регіональні",Kyiv-SD-mpeg2
 http://194.213.121.1:4321/udp/228.2.0.15:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Armiya-SD-mpeg2
+#EXTINF:-1 group-title="Новини",Armiya-SD-mpeg2
 http://194.213.121.1:4321/udp/228.2.1.23:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",МУЗІК БОКС
+#EXTINF:-1 group-title="Музичні",МУЗІК БОКС
 http://194.213.121.1:4321/udp/228.2.2.96:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",apostrof-mpeg2
+#EXTINF:-1 group-title="Новини",apostrof-mpeg2
 http://194.213.121.1:4321/udp/228.2.2.165:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",Novyny-Live HD
+#EXTINF:-1 group-title="Новини",Novyny-Live HD
 http://194.213.121.1:4321/udp/228.3.0.116:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",М СПОРТ HD
+#EXTINF:-1 group-title="Спорт",М СПОРТ HD
 http://194.213.121.1:4321/udp/228.0.0.19:1234
-#EXTINF:-1 group-title="iptv.org.ua 🇺🇦",PL.TV HD
+#EXTINF:-1 group-title="Спорт",PL.TV HD
 http://194.213.121.1:4321/udp/228.0.2.219:1234

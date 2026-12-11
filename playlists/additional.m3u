@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-logo="https://i.imgur.com/hKo8ApU.png" group-title="Великобританія 🇬🇧" tvg-language="Russian",Current Time TV
+#EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-logo="https://i.imgur.com/hKo8ApU.png" group-title="Новини" tvg-language="Russian",Current Time TV
 https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
 #EXTINF:-1 group-title="Радіо" tvg-language="Ukrainian" radio="true",Львівська хвиля
 http://onair.lviv.fm:8000/lviv.fm

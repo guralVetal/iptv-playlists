@@ -66,129 +66,99 @@
     "type": "RADIO"
   },
   {
-    "id": "806c67da-bb89-4c7a-b41c-3dbfce766ba0",
-    "name": "Україна 🇺🇦",
+    "id": "2b87a158-21aa-47be-8ccc-aad7d54f0f72",
+    "name": "Загальні",
     "order": 0,
+    "type": "TV"
+  },
+  {
+    "id": "d368f978-6879-4fd7-a340-5a441007bcc9",
+    "name": "Новини",
+    "order": 1,
     "type": "TV"
   },
   {
     "id": "a9fcf0ca-42fa-4fb7-a6b7-44b1bfd56f55",
     "name": "Регіональні",
-    "order": 1,
-    "type": "TV"
-  },
-  {
-    "id": "33d658a0-f9ea-4484-a4fd-d80caa690df7",
-    "name": "🔎 Пізнавальні",
     "order": 2,
     "type": "TV"
   },
   {
-    "id": "6953e7ef-ed2f-4656-9da3-763879a3e3cb",
-    "name": "Tест",
+    "id": "2ff89a2a-c245-47f8-9f2e-fe9c93087084",
+    "name": "Фільми",
     "order": 3,
     "type": "TV"
   },
   {
-    "id": "7110378f-222f-4cee-993e-78e235f08656",
-    "name": "KINO ZAL",
+    "id": "ae64f0c8-4fb2-4c56-86e5-7cbc0d431eea",
+    "name": "Серіали",
     "order": 4,
     "type": "TV"
   },
   {
-    "id": "c5de7762-494d-48c6-a692-b8b3bf4d8052",
-    "name": "KINO+📺",
+    "id": "19c37edc-7728-4dd5-bdfc-dc1afa082113",
+    "name": "Спорт",
     "order": 5,
     "type": "TV"
   },
   {
-    "id": "d6dbaaa3-2e73-4062-ac13-4d93817545a6",
-    "name": "Великобританія 🇬🇧",
+    "id": "35fb7529-c70b-4db0-b67f-f7ffb8caef21",
+    "name": "Дитячі",
     "order": 6,
     "type": "TV"
   },
   {
-    "id": "1ec525d5-5d01-4b46-8f01-bc98dc4feba2",
-    "name": "USA 🇺🇸",
+    "id": "509dd543-0dee-497c-a1ca-c18d3704eea8",
+    "name": "Пізнавальні",
     "order": 7,
     "type": "TV"
   },
   {
-    "id": "22de75ac-c4a5-462e-8b1a-f7f83adc57e5",
-    "name": "SPORT 🏆",
+    "id": "7d0dca5f-fa98-4b6c-b849-2f42b93da6b6",
+    "name": "Розважальні",
     "order": 8,
     "type": "TV"
   },
   {
-    "id": "72ca2d2e-c566-4084-8904-45cec5775e1a",
-    "name": "CHILDREN'S 🧙",
+    "id": "7671e88c-f5a6-48cc-bc8a-82f2caf5eec3",
+    "name": "Музичні",
     "order": 9,
     "type": "TV"
   },
   {
-    "id": "b88b02e4-da33-4e2c-a846-06d82e8aeacb",
-    "name": "МУЗИКА 🎶",
+    "id": "f52b4189-b28e-419f-b8d4-a5d73519d94a",
+    "name": "Стиль життя",
     "order": 10,
     "type": "TV"
   },
   {
-    "id": "22721010-c511-4b6a-8d4e-7960d25a08e8",
-    "name": "Кухня",
+    "id": "346b9ba1-99e1-40fe-b2b3-616076e92c76",
+    "name": "Хобі та відпочинок",
     "order": 11,
     "type": "TV"
   },
   {
-    "id": "e566f0e5-2de3-4d88-b026-d074c5ce4732",
-    "name": "RELAX 💐",
+    "id": "73e90c97-a961-4c2e-80e0-61224b9f8f05",
+    "name": "Релігійні",
     "order": 12,
     "type": "TV"
   },
   {
-    "id": "2b87a158-21aa-47be-8ccc-aad7d54f0f72",
-    "name": "Загальні",
+    "id": "9da0f3a6-2a16-4581-882f-60b0e6001a67",
+    "name": "Освітні",
     "order": 13,
     "type": "TV"
   },
   {
-    "id": "dbb30749-5538-4058-ad67-f984a3718f8f",
-    "name": "Інет",
+    "id": "2009a224-360e-442c-a503-8a7d40206e71",
+    "name": "Іноземні",
     "order": 14,
-    "type": "TV"
-  },
-  {
-    "id": "8e02fffb-5a64-4444-8414-9377a029f418",
-    "name": "Наш Нет 🇺🇦",
-    "order": 15,
-    "type": "TV"
-  },
-  {
-    "id": "1e0fc45c-a775-4982-a453-c16b203b8617",
-    "name": "Фільми-тест",
-    "order": 16,
     "type": "TV"
   },
   {
     "id": "e6a09841-6989-44b1-818a-387404e188fe",
     "name": "Інше",
-    "order": 17,
-    "type": "TV"
-  },
-  {
-    "id": "1bf4a460-82f2-4ddd-bd31-0538a762035b",
-    "name": "Киноканали-test",
-    "order": 18,
-    "type": "TV"
-  },
-  {
-    "id": "c47d63e9-4abd-4532-b4dd-28c7c73ce103",
-    "name": "Україна-test",
-    "order": 19,
-    "type": "TV"
-  },
-  {
-    "id": "075da29d-fe38-4b6c-aa75-17c865daf8e0",
-    "name": "iptv.org.ua 🇺🇦",
-    "order": 20,
+    "order": 15,
     "type": "TV"
   }
 ]
