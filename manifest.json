@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 21,
-  "updatedAt": "2026-12-13T11:48:48Z",
+  "version": 22,
+  "updatedAt": "2026-12-13T15:44:05Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -41,9 +41,9 @@
       "name": "пізнавальні iptv 2026",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/55.m3u",
-      "version": 7,
+      "version": 8,
       "enabled": true,
-      "sha256": "33ee887382be3f5dd02486164b35b764e9a1aaea83becf3e6826dec2a396d841",
+      "sha256": "08548cda0185622709a11567ac9d97a0c104e4c5fd75e27aec2bee21e2a1e12a",
       "epgUrl": "https://iptvx.one/EPG",
       "shortUrl": "https://is.gd/gtv_55"
     },
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 13,
+      "version": 14,
       "enabled": true,
-      "sha256": "39685bde01661c5ab4fbee0ffe1fabbbba5f5112c3458cf5397c987e1ba98d34",
+      "sha256": "cf548b8b96994b5f6337ba7c03b75ef9c8f4459a55f1fee4ea7249bcccc26245",
       "shortUrl": "https://is.gd/gtv_full_avto",
       "epgUrl": "https://iptvx.one/EPG"
     },
@@ -83,9 +83,9 @@
       "name": "Avto із iptv.org.ua",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/ukraine-avto-org-ua.m3u",
-      "version": 4,
+      "version": 5,
       "enabled": true,
-      "sha256": "6474a6bd66725307906cb98c09cbc51e2d2d435d5557811c0879a958189bf3c6",
+      "sha256": "d47a8fc5301e758bc6c33f2d66a54912e7416a84f1cb846c7068baebe0401005",
       "shortUrl": "https://is.gd/gtv_ukraine_avto_org_ua",
       "epgUrl": "https://iptvx.one/EPG"
     }

@@ -190,5 +190,11 @@
     "name": "Інше",
     "order": 15,
     "type": "TV"
+  },
+  {
+    "id": "4e489e59-b8e2-40a8-9ba7-800172e0b99c",
+    "name": "Kino TV",
+    "order": 16,
+    "type": "TV"
   }
 ]
