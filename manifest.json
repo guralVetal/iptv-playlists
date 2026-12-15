@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 25,
-  "updatedAt": "2026-12-15T11:24:20Z",
+  "version": 26,
+  "updatedAt": "2026-12-15T14:21:13Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -63,9 +63,9 @@
       "name": "Радіо UA",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-ua.m3u",
-      "version": 3,
+      "version": 4,
       "enabled": true,
-      "sha256": "38ae6ca27918897bcb232c5eeb355eb5ccf6429f4682ed64e183ee0d87cf5c5a",
+      "sha256": "6b01f13f623dd23a53874495c081f2e6f2dd24912998a9376c08d1191dee8bf5",
       "shortUrl": "https://is.gd/gtv_radio_ua"
     },
     {
@@ -73,9 +73,9 @@
       "name": "Radio EN",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-en.m3u",
-      "version": 3,
+      "version": 4,
       "enabled": true,
-      "sha256": "d0269b65a72b99893dd8be334483dea61dc05b3d5e466f144dce9a46501bf311",
+      "sha256": "97edf13167125abbfff39e9f28c3e0e5c5e93e35ba0fcf03624d9c6245942688",
       "shortUrl": "https://is.gd/gtv_radio_en"
     },
     {
