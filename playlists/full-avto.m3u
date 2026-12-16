@@ -439,22 +439,12 @@ http://kinowalk.hopto.org/technodancemusic_live
 http://kinowalk.hopto.org/meteor_live
 #EXTINF:-1 group-title="Kino TV",Киномикс HD
 http://93.170.254.17/Kinomiks/index.m3u8
-#EXTINF:-1 group-title="Kino TV",viju+ Comedy HD
-http://185.46.16.239:8000/VIP_Comedy
-#EXTINF:-1 group-title="Kino TV",viju+ Megahit HD
-http://185.46.16.239:8000/VIP_Megahit
-#EXTINF:-1 group-title="Kino TV",viju+ Premiere HD
-http://185.46.16.239:8000/VIP_Premiere
 #EXTINF:-1 group-title="Kino TV",viju TV1000 action
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
 #EXTINF:0 tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml" tvg-name="FILM TV HD" group-title="Kino TV" tvg-logo="http://filmtvgroup.site/uploads/channel/FILMTVHD.png",FILM TV HD
 https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:-1 group-title="Kino TV",Hollywood
 http://212.42.102.51:802/play/hollywood
-#EXTINF:-1 group-title="Kino TV",Иллюзион+
-http://185.46.16.239:8000/Illyuzion+
-#EXTINF:-1 group-title="Kino TV",Кино ТВ
-http://185.46.16.239:8000/Kino_TV
 #EXTINF:-1 group-title="Розважальні",ТВ|21
 http://178.134.1.158:8081/TVXXI/index.m3u8?token=test
 #EXTINF:-1 group-title="Kino TV",КИНОСАТ
@@ -845,12 +835,6 @@ http://185.46.16.239:8000/Pes_i_Ko
 http://185.46.16.239:8000/YU_TV
 #EXTINF:-1 group-title="Хобі та відпочинок",Драйв
 http://185.46.16.239:8000/Drayv
-#EXTINF:-1 group-title="Kino TV",НАШЕ НОВОЕ КИНО
-http://185.46.16.239:8000/Nickelodeon
-#EXTINF:-1 group-title="Kino TV",Кинокомедия
-http://185.46.16.239:8000/Fox_HD
-#EXTINF:-1 group-title="Kino TV",Киномикс
-http://185.46.16.239:8000/Fox_Life_HD
 #EXTINF:-1 group-title="Музичні",МузТВ
 http://185.46.16.239:8000/Muz_TV
 #EXTINF:-1 group-title="Музичні",Шансон ТВ
@@ -1110,32 +1094,12 @@ http://85.117.61.84/fashion/index.m3u8
 http://85.117.61.84/arirang/index.m3u8
 #EXTINF:-1 group-title="Новини",bbc
 http://85.117.61.84/bbc/index.m3u8
-#EXTINF:-1 group-title="Kino TV",Блокбастер HD
-http://185.76.10.53:8080/srv5/blokbaster_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Kino TV",Дом кино премиум
-http://185.76.10.53:8080/srv5/dom_kino_premium/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Kino TV",Мужское кино
-http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Kino TV",Kinojam 2
-http://185.76.10.53:8080/srv5/kinojam2/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Дитячі",magic disney
 http://185.76.10.53:8080/srv5/magic_disney/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Kino TV",magic vhs
-http://185.76.10.53:8080/srv5/magic_vhs/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Kino TV",Мосфильм. Золотая коллекция
-http://185.76.10.53:8080/srv5/mosfilm/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Kino TV",Кинопоказ HD
-http://185.76.10.53:8080/srv5/nash_kinopokaz_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Kino TV",Star cinema
-http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Розважальні",СТС HD
 http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Kino TV",Советская Киноклассика
-http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Розважальні",ТВ-3 HD
 http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Серіали",VIP Serial HD
-http://185.76.10.53:8080/srv5/vip_serial_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 tvg-name="Viju TV1000 Action HD" group-title="Kino TV",Viju TV1000 Action HD
 http://s2.00x00.es/10104/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Viju TV1000 Русское Кино" group-title="Kino TV",Viju TV1000 Русское Кино
