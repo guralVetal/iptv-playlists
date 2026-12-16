@@ -604,12 +604,6 @@ http://iptv.prosto.tv:7000/ch344/video.m3u8
 http://185.57.68.33/40/index.m3u8
 #EXTINF:-1 group-title="Хобі та відпочинок",Motorvision TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
-#EXTINF:-1 group-title="Пізнавальні",Моя планета HD
-http://185.46.16.239:8000/Planeta_HD
-#EXTINF:-1 group-title="Стиль життя",Доктор
-http://185.46.16.239:8000/Doktor
-#EXTINF:-1 group-title="Пізнавальні",Живая планета
-http://185.46.16.239:8000/Zhivaya_Planeta
 #EXTINF:-1 group-title="Пізнавальні",Наука
 http://178.134.1.158:8081/nauka/index.m3u8
 #EXTINF:-1 group-title="Пізнавальні",RTG TV
