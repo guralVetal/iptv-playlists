@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 26,
-  "updatedAt": "2026-12-15T14:21:13Z",
+  "version": 27,
+  "updatedAt": "2026-12-16T05:00:04Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -83,9 +83,9 @@
       "name": "Avto із iptv.org.ua",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/ukraine-avto-org-ua.m3u",
-      "version": 6,
+      "version": 7,
       "enabled": true,
-      "sha256": "842bad39eb4de917fba66176895a2819f9a70c37cfe31faf76f52cda53f85fa9",
+      "sha256": "e120a2b281aa2769c39b728ad1af9bfd1b948a321573beb0bde79742ff4ae506",
       "shortUrl": "https://is.gd/gtv_ukraine_avto_org_ua",
       "epgUrl": "https://iptvx.one/EPG"
     }
