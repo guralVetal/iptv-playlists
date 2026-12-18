@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-name="Kiss FM 106.5" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="bd9c1301-562d-451f-94bf-6a76e3bb898e",Kiss FM 106.5
 http://online.kissfm.ua/KissFM
 #EXTINF:-1 tvg-name="Люкс FМ 103.1" tvg-logo="https://lux.fm/favicons/apple-touch-icon.png" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="1f900b9a-ea3b-4eac-9505-1df5bef175be",Люкс FМ 103.1
-http://lux.radio.tvstitch.com/kyiv/lux_adv_sd
+http://icecastdc.luxnet.ua/lux_mp3_128
 #EXTINF:-1 tvg-name="Anon.FM" tvg-logo="https://icecast.anon.fm/favicon.png" group-title="Джаз і блюз" tvg-language="Ukrainian" tvg-country="RU" radio="true" rb-uuid="b6fa9d93-97bf-48b0-8624-e8f84b817823",Anon.FM
 https://icecast.anon.fm/radio
 #EXTINF:-1 tvg-name="Радио НВ" tvg-logo="https://d3e54v103j8qbb.cloudfront.net/static/designer_favicon.5ea478d03e.png" group-title="Новини та розмовні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="94f5bf2e-641d-11e8-b15b-52543be04c81",Радио НВ
@@ -50,7 +50,7 @@ https://online.melodiafm.ua/MelodiaFM
 #EXTINF:-1 tvg-name="Kiss FM Ukraine HD" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="1ac5a368-79bb-4382-a855-269989009598",Kiss FM Ukraine HD
 https://online.kissfm.ua/KissFM_Ukr_HD
 #EXTINF:-1 tvg-name="Радіо Nostalgie 99.0" group-title="Ретро" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="66f01c3f-3f7f-4826-acc4-7c8e6ff5c1f0",Радіо Nostalgie 99.0
-http://lux.radio.tvstitch.com/kyiv/nst_adv_sd
+http://icecastlv.luxnet.ua/nostalgi
 #EXTINF:-1 tvg-name="Radio ROKS New Rock" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="ec8a60a7-7257-401b-88c5-84af0cd57e04",Radio ROKS New Rock
 http://online.radioroks.ua/RadioROKS_NewRock_HD
 #EXTINF:-1 tvg-name="Hit FM (Modern hits)" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="41306884-9f08-4bd4-8ec2-27cb77239b28",Hit FM (Modern hits)
@@ -134,7 +134,7 @@ https://online.radiorelax.ua/RadioRelax_Int
 #EXTINF:-1 tvg-name="Radio Vaticana Ukraine" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/android-icon-192x192.png" group-title="Релігійні" tvg-language="Ukrainian" tvg-country="VA" radio="true" rb-uuid="6111e085-5c19-461c-9873-7bc52855d84c",Radio Vaticana Ukraine
 https://radio.vaticannews.va/stream-uk
 #EXTINF:-1 tvg-name="Радіо Люкс" tvg-logo="https://lux.fm/favicons/apple-touch-icon.png" group-title="Поп" tvg-language="Ukrainian" radio="true" rb-uuid="19bdb6bf-7d72-11ea-8a3b-52543be04c81",Радіо Люкс
-http://lux.radio.tvstitch.com/kyiv/lux_adv_hd
+http://icecastlv.luxnet.ua/lux_mp3
 #EXTINF:-1 tvg-name="Мелодія Int" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="7584bca4-b4bb-45c5-9372-1a23d00757fc",Мелодія Int
 http://online.melodiafm.ua/MelodiaFM_Int_Live
 #EXTINF:-1 tvg-name="Гуляй Радіо" tvg-logo="https://www.guliayradio.ua/favicon.ico" group-title="Танцювальна та електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="8a6e95dc-2fc0-40f3-8df4-d31d64096c92",Гуляй Радіо
@@ -488,7 +488,7 @@ https://stream.laut.fm/hotswinki
 #EXTINF:-1 tvg-name="Lounge Fm Chill Out" tvg-logo="https://cdn.radoxo.com/images/ukraine/lounge-fm-chill-out.webp" group-title="Релакс і лаунж" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="866138d6-d407-4763-ac75-ecfa6d0352fc",Lounge Fm Chill Out
 https://cast.mediaonline.net.ua/chillout
 #EXTINF:-1 tvg-name="EQVE Radio" group-title="Релакс і лаунж" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="23d618bf-3843-4587-8844-e1a46ebdf7ed",EQVE Radio
-https://listen1.myradio24.com/nazarik
+https://myradio24.org/nazarik
 #EXTINF:-1 tvg-name="Mad FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmad-fm.com&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="c51bff04-fd30-426d-b2c1-243e219f20c0",Mad FM
 https://stream.mad-fm.com:1055/stream
 #EXTINF:-1 tvg-name="ТЮ FM" tvg-logo="https://tyufm.com/icon-192.png" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="04de73fa-2e12-4e79-a181-ef81935f1c3d",ТЮ FM
@@ -594,7 +594,7 @@ http://185.65.245.34:8000/kiev
 #EXTINF:-1 tvg-name="Опішня ФМ" tvg-logo="https://ui-avatars.com/api/?name=%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F+%D0%A4%D0%9C&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="023f2f3b-189d-452e-ab6c-e6b2e654d968",Опішня ФМ
 https://cast108372.customer.uar.net/opishnia320
 #EXTINF:-1 tvg-name="Радіо MAXIMUM" tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D0%B0%D0%B4%D1%96%D0%BE+MAXIMUM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="1bbf82aa-627a-44b9-b43d-9d13ca23c317",Радіо MAXIMUM
-https://lux.radio.tvstitch.com/kyiv/max_adv_hd
+https://icecast.luxnet.ua/radio24_mp3
 #EXTINF:-1 tvg-name="Радіо Шансон Рівне" tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D0%B0%D0%B4%D1%96%D0%BE+%D0%A8%D0%B0%D0%BD%D1%81%D0%BE%D0%BD+%D0%A0%D1%96%D0%B2%D0%BD%D0%B5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Шансон та естрада" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="eaaabe1d-74f2-42b8-b5ff-7cd7fe20aeca",Радіо Шансон Рівне
 https://stream.zeno.fm/wffk2n3s3ehvv
 #EXTINF:-1 tvg-name="Радіодім Рівне" tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D0%B0%D0%B4%D1%96%D0%BE%D0%B4%D1%96%D0%BC+%D0%A0%D1%96%D0%B2%D0%BD%D0%B5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="9f827d3c-3d2c-40f8-95b8-45b52e56b3f6",Радіодім Рівне
