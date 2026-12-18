@@ -139,8 +139,8 @@ https://listen.181fm.com/181-70s_128k.mp3
 http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM
 #EXTINF:-1 tvg-name="MSNBC" tvg-logo="https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/favicon-96x96.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="0b2c57db-885d-46d8-bbee-0651449759f1",MSNBC
 https://tunein.cdnstream1.com/3511_96.mp3
-#EXTINF:-1 tvg-name="BBC Afrique Radio" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/afrique/images/icons/icon-128x128.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="33d17f6d-df26-4524-8e55-79acfc796ac7",BBC Afrique Radio
-http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_afrique_radio.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="BBC Afrique Radio" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/afrique/images/icons/icon-128x128.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="33d17f6d-df26-4524-8e55-79acfc796ac7" guraltv-auto-off="2026-12-18",BBC Afrique Radio
+#GURALTV-DISABLED http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_afrique_radio.m3u8
 #EXTINF:-1 tvg-name="SomaFM Fluid (128k MP3)" tvg-logo="https://somafm.com/img3/fluid-400.jpg" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9614e0a1-0601-11e8-ae97-52543be04c81",SomaFM Fluid (128k MP3)
 https://ice6.somafm.com/fluid-128-mp3
 #EXTINF:-1 tvg-name="Techno.FM" tvg-logo="https://techno.fm/favicon.ico" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="b342f658-2726-11e8-91bf-52543be04c81",Techno.FM
@@ -181,8 +181,8 @@ http://usa14.fastcast4u.com:5132/stream
 http://media-the.musicradio.com/RadioXManchester
 #EXTINF:-1 tvg-name="PulseEDM Dance Music Radio" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="963f9bfc-0601-11e8-ae97-52543be04c81",PulseEDM Dance Music Radio
 http://pulseedm.cdnstream1.com:8124/1373_128
-#EXTINF:-1 tvg-name="BBC Arabic Radio" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/arabic/images/icons/icon-128x128.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="fc4319aa-3c6a-4111-9529-dee11d079981",BBC Arabic Radio
-http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="BBC Arabic Radio" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/arabic/images/icons/icon-128x128.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="fc4319aa-3c6a-4111-9529-dee11d079981" guraltv-auto-off="2026-12-18",BBC Arabic Radio
+#GURALTV-DISABLED http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8
 #EXTINF:-1 tvg-name="WBBR 1130 Bloomberg Radio New York, NY" tvg-logo="https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96224885-0601-11e8-ae97-52543be04c81",WBBR 1130 Bloomberg Radio New York, NY
 http://14123.live.streamtheworld.com/WBBRAMAAC_SC
 #EXTINF:-1 tvg-name="181.FM - 80's HairBand" tvg-logo="http://www.181.fm/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9637d635-0601-11e8-ae97-52543be04c81",181.FM - 80's HairBand
@@ -225,8 +225,8 @@ https://trapradio.streamingmedia.it/play
 https://streams.kpfa.org:8443/kpfa
 #EXTINF:-1 tvg-name="181.FM - Real Country" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960cb16e-0601-11e8-ae97-52543be04c81",181.FM - Real Country
 https://listen.181fm.com/181-realcountry_128k.mp3
-#EXTINF:-1 tvg-name="Truckers Radio USA" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ef54fc76-d141-11e9-a861-52543be04c81",Truckers Radio USA
-http://streamer.radio.co/s81d30349a/low
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Truckers Radio USA" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="ef54fc76-d141-11e9-a861-52543be04c81" guraltv-auto-off="2026-12-18",Truckers Radio USA
+#GURALTV-DISABLED http://streamer.radio.co/s81d30349a/low
 #EXTINF:-1 tvg-name="Comedy 104 - Radiostorm" tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="US" radio="true" rb-uuid="c2958dcc-75ad-4ece-8781-6a465f4fb09f",Comedy 104 - Radiostorm
 https://ais-sa5.cdnstream1.com/b42761_64mp3
 #EXTINF:-1 tvg-name="Linn Jazz" tvg-logo="https://www.linn.co.uk/" group-title="Джаз і блюз" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="73490696-3343-4fa2-8045-b8d11e3bb0fb",Linn Jazz

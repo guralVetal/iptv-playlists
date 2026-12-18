@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 32,
-  "updatedAt": "2026-12-18T09:39:04Z",
+  "version": 33,
+  "updatedAt": "2026-12-18T11:29:37Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -20,9 +20,9 @@
       "description": "Popular Ukrainian radio stations (official streams)",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio.m3u",
-      "version": 5,
+      "version": 6,
       "enabled": true,
-      "sha256": "ddfed7245eff95603f2b01d7cfd9812c9ffe99f7b691a3637e5a1b3668d8a0fb",
+      "sha256": "22821b43d3f01a09d9ec71e5eeed78eadc2800359d5eb1d3e6275f873e23abb8",
       "shortUrl": "https://is.gd/gtv_default_radio"
     },
     {
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 20,
+      "version": 21,
       "enabled": true,
-      "sha256": "253071f408b62475bdf490a3d1b9140275cab6039edcc30b0ad776b7abd60be2",
+      "sha256": "044661b10128bbf5f50e9da5a314d1f562dc29476bbd9d380aa780fb226e2a4c",
       "shortUrl": "https://is.gd/gtv_full_avto",
       "epgUrl": "https://iptvx.one/EPG"
     },
@@ -63,9 +63,9 @@
       "name": "Радіо UA",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-ua.m3u",
-      "version": 6,
+      "version": 7,
       "enabled": true,
-      "sha256": "5372be1388337545a3a84a655fceede5b669d23de74642675a5118989be5eca6",
+      "sha256": "dddb8b5e005ed51643b31cf1afa65d0bece94164448de577d6b9b7cf7fe6199d",
       "shortUrl": "https://is.gd/gtv_radio_ua"
     },
     {
@@ -73,9 +73,9 @@
       "name": "Radio EN",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-en.m3u",
-      "version": 4,
+      "version": 5,
       "enabled": true,
-      "sha256": "97edf13167125abbfff39e9f28c3e0e5c5e93e35ba0fcf03624d9c6245942688",
+      "sha256": "7cb80cb0b1b2d40748083f93b63a19c81e5611c599236627464988ebacef517b",
       "shortUrl": "https://is.gd/gtv_radio_en"
     },
     {
@@ -83,9 +83,9 @@
       "name": "Avto із iptv.org.ua",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/ukraine-avto-org-ua.m3u",
-      "version": 8,
+      "version": 9,
       "enabled": true,
-      "sha256": "5fb81cb41e0b224ff90afedca4f1d98377f6af43e35f138663d95537019ed7fe",
+      "sha256": "2ed77e1ca21b9d82d3edce1489765718b352d054cc9882ef7dfeec534467c2a8",
       "shortUrl": "https://is.gd/gtv_ukraine_avto_org_ua",
       "epgUrl": "https://iptvx.one/EPG"
     }

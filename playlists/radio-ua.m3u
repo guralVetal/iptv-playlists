@@ -209,8 +209,8 @@ https://complex.in.ua/yantarne
 https://cast.brg.ua/newshanson_main_public_mp3_hq
 #EXTINF:-1 tvg-name="Світле Радіо Еммануїл" tvg-logo="https://svitle.org/images/favicon/mstile-70x70.png" group-title="Релігійні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="35816aca-368d-4993-9b4f-d02dce9248ef",Світле Радіо Еммануїл
 http://online.svitle.org:6728/fm
-#EXTINF:-1 tvg-name="Trans World Radio Ukraine" tvg-logo="https://radio.eclipse-streaming.co.za/static/uploads/transworldradioukraine/album_art.1708590525.jpg" group-title="Релігійні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="ff2ab1e0-e007-4f48-aeb0-396c3d177717",Trans World Radio Ukraine
-https://radio.eclipse-streaming.co.za/listen/transworldradioukraine/radio.mp3
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Trans World Radio Ukraine" tvg-logo="https://radio.eclipse-streaming.co.za/static/uploads/transworldradioukraine/album_art.1708590525.jpg" group-title="Релігійні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="ff2ab1e0-e007-4f48-aeb0-396c3d177717" guraltv-auto-off="2026-12-18",Trans World Radio Ukraine
+#GURALTV-DISABLED https://radio.eclipse-streaming.co.za/listen/transworldradioukraine/radio.mp3
 #EXTINF:-1 tvg-name="Явір ФМ" tvg-logo="https://yavir.fm/assets/images/logon.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="4a1c7503-b670-4e20-ae86-2e0db9ab8b0b",Явір ФМ
 https://complex.in.ua/Yavir
 #EXTINF:-1 tvg-name="Фреш FM (Стрий, 104.8 FM)" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e36b7879-26f1-418c-8c48-76f50476e9e5",Фреш FM (Стрий, 104.8 FM)
@@ -337,8 +337,8 @@ https://radio.rai.ua:9000/rai
 https://radio.kyivstar.ua/stream/rap/master.m3u8
 #EXTINF:-1 tvg-name="Стрий FM" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250105_105330095.jpg?alt=media&token=9ed5ae88-4d07-4081-9e5c-e91c4a6fc1cf" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="2aa1620a-f26c-44fa-8046-d27632341b8e",Стрий FM
 http://online.fm.stryi.com:8000/stryi-fm_mp3
-#EXTINF:-1 tvg-name="Радіо Українська Пісня" group-title="Українська музика" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="84b975fd-b2d9-408e-9136-5a80ad043fb3",Радіо Українська Пісня
-https://myradio24.org/50904
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Радіо Українська Пісня" group-title="Українська музика" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="84b975fd-b2d9-408e-9136-5a80ad043fb3" guraltv-auto-off="2026-12-18",Радіо Українська Пісня
+#GURALTV-DISABLED https://myradio24.org/50904
 #EXTINF:-1 tvg-name="Radio SunFM" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="8b05d5b8-e48e-4ad2-b23a-c71e6b05747c",Radio SunFM
 http://ec5.yesstreaming.net:3650/stream
 #EXTINF:-1 tvg-name="FM 1 Перше Радіо" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250104_211330438.jpg?alt=media&token=424792d2-1d55-410b-bd92-31c6c02ae929" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="ad018c07-ab2f-4d77-8bbc-878d623d2478",FM 1 Перше Радіо
@@ -499,8 +499,8 @@ http://193.107.104.79:8007/taktonair.mp3
 https://stream320.galychyna.fm/WebSite
 #EXTINF:-1 tvg-name="Best fm 95,6" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="c95e5456-41fe-4a1e-b42f-f8f1ff96df51",Best fm 95,6
 http://radio.bestfm.ua/bestfm
-#EXTINF:-1 tvg-name="На своїй хвилі Новодністровськ" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="3b17c846-ef07-4f2a-8a9a-b50c3e7927e4",На своїй хвилі Новодністровськ
-https://online-novodnistrovsk.pp.ua:8443/playHD
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="На своїй хвилі Новодністровськ" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="3b17c846-ef07-4f2a-8a9a-b50c3e7927e4" guraltv-auto-off="2026-12-18",На своїй хвилі Новодністровськ
+#GURALTV-DISABLED https://online-novodnistrovsk.pp.ua:8443/playHD
 #EXTINF:-1 tvg-name="Fiorda.fm" group-title="Танцювальна та електронна" tvg-language="Ukrainian" tvg-country="PL" radio="true" rb-uuid="9bf76f26-2227-4ba8-9981-1644fdaf5e84",Fiorda.fm
 http://cast1.torontocast.com:2280/;?type=http&nocache=42
 #EXTINF:-1 tvg-name="93 Radio — Новини (Українська)" tvg-logo="https://93problems.com/radio/logos/news-uk-300.png" group-title="Новини та розмовні" tvg-language="Ukrainian" tvg-country="CA" radio="true" rb-uuid="59d2ccc4-6d02-4d60-adf1-1770c1aeb7d4",93 Radio — Новини (Українська)
