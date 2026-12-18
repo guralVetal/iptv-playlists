@@ -95,3 +95,5 @@ https://live.uspeh.my/8086/video.m3u8?token=L63kuWtcoB6mpHg2
 https://live.uspeh.my/8127/video.m3u8?token=L63kuWtcoB6mpHg2
 #EXTINF:-1 tvg-id="Доктор" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8214/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",Доктор
 https://live.uspeh.my/8214/video.m3u8?token=L63kuWtcoB6mpHg2
+#EXTINF:-1 group-title="Фільми" guraltv-src="292f9d5dea3e",Navo
+http://185.121.1.163:8083/Navo/index.m3u8
