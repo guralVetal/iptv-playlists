@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 33,
-  "updatedAt": "2026-12-18T11:29:37Z",
+  "version": 34,
+  "updatedAt": "2026-12-18T12:00:06Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -41,9 +41,9 @@
       "name": "пізнавальні iptv 2026",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/55.m3u",
-      "version": 11,
+      "version": 12,
       "enabled": true,
-      "sha256": "e3e5ab04d61f70586a2d34c909f04da5572bf19590dbba20424091e5b660ac4a",
+      "sha256": "5bb18c65fcfc56a73479ee35d71121a2535033717ce674d54b2289f793d9da56",
       "epgUrl": "https://iptvx.one/EPG",
       "shortUrl": "https://is.gd/gtv_55"
     },
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 21,
+      "version": 22,
       "enabled": true,
-      "sha256": "044661b10128bbf5f50e9da5a314d1f562dc29476bbd9d380aa780fb226e2a4c",
+      "sha256": "2f46eaf0684503912534e94cb895e45398c145c17fe522c622024ad8dfdb09c0",
       "shortUrl": "https://is.gd/gtv_full_avto",
       "epgUrl": "https://iptvx.one/EPG"
     },
