@@ -21,8 +21,8 @@ https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV
 http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 group-title="Регіональні",D1
 http://portal.ott.pink/C4UK_D1UA/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://ottpink.network/picons/my-ukraine_165x165.png" group-title="Новини" guraltv-auto-off="2026-12-18",Ми-Україна HD
-#GURALTV-DISABLED http://portal.ott.pink/C4UK_MuUkraineHD/index.m3u8?token=B0B73593320445A22451378DF37B3E76
+#EXTINF:-1 tvg-logo="http://ottpink.network/picons/my-ukraine_165x165.png" group-title="Новини",Ми-Україна HD
+http://portal.ott.pink/C4UK_MuUkraineHD/index.m3u8?token=B0B73593320445A22451378DF37B3E76
 #EXTINF:-1 group-title="Пізнавальні",Сварожичи HD
 http://svarozhichi.cdn-04.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
 #EXTINF:-1 group-title="Хобі та відпочинок",Рибалка
@@ -35,8 +35,8 @@ http://cdn10.live-tv.od.ua:8081/izod/izod-abr/playlist.m3u8
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 group-title="Інше",МАСОН ТВ
 http://195.189.60.253/mason_tv_hd/video.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-auto-off="2026-12-18",Суспільне Миколаїв HD (T2)
-#GURALTV-DISABLED http://portal.ott.pink/C5UK_SyspilneMykolaiv/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
+#EXTINF:-1 group-title="Регіональні",Суспільне Миколаїв HD (T2)
+http://portal.ott.pink/C5UK_SyspilneMykolaiv/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
 #EXTINF:-1 group-title="Новини",5 Канал HD fas-tv*com
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
 #EXTINF:-1 group-title="Новини",Армія ТБ
@@ -53,8 +53,8 @@ https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
 http://streamvideol1.luxnet.ua/news24/news24.stream/chunklist.m3u8
 #EXTINF:-1 group-title="Новини",FREE ДОМ
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" guraltv-auto-off="2026-12-18",FREEDOM UA HD
-#GURALTV-DISABLED http://portal.ott.pink/C3UK_UATVRU/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
+#EXTINF:-1 group-title="Новини",FREEDOM UA HD
+http://portal.ott.pink/C3UK_UATVRU/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
 #EXTINF:-1 group-title="Новини",Рада
 https://api-tv.ipnet.ua/api/v1/manifest/1312714970.m3u8
 #EXTINF:-1 group-title="Новини",Рада HD (UA)

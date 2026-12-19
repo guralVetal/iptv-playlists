@@ -337,8 +337,8 @@ https://radio.rai.ua:9000/rai
 https://radio.kyivstar.ua/stream/rap/master.m3u8
 #EXTINF:-1 tvg-name="Стрий FM" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250105_105330095.jpg?alt=media&token=9ed5ae88-4d07-4081-9e5c-e91c4a6fc1cf" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="2aa1620a-f26c-44fa-8046-d27632341b8e",Стрий FM
 http://online.fm.stryi.com:8000/stryi-fm_mp3
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Радіо Українська Пісня" group-title="Українська музика" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="84b975fd-b2d9-408e-9136-5a80ad043fb3" guraltv-auto-off="2026-12-18",Радіо Українська Пісня
-#GURALTV-DISABLED https://myradio24.org/50904
+#EXTINF:-1 tvg-name="Радіо Українська Пісня" group-title="Українська музика" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="84b975fd-b2d9-408e-9136-5a80ad043fb3",Радіо Українська Пісня
+https://myradio24.org/50904
 #EXTINF:-1 tvg-name="Radio SunFM" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="8b05d5b8-e48e-4ad2-b23a-c71e6b05747c",Radio SunFM
 http://ec5.yesstreaming.net:3650/stream
 #EXTINF:-1 tvg-name="FM 1 Перше Радіо" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250104_211330438.jpg?alt=media&token=424792d2-1d55-410b-bd92-31c6c02ae929" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="ad018c07-ab2f-4d77-8bbc-878d623d2478",FM 1 Перше Радіо
@@ -555,8 +555,8 @@ http://radio.ukr.radio:8000/ur2-mp3-m
 https://a1.asurahosting.com/listen/rukh/radio.mp3
 #EXTINF:-1 tvg-name="Стильне радіо Перець ФМ" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.urg.ua&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="d86a01e2-a175-4669-b0d0-7ee4ec3bbb66",Стильне радіо Перець ФМ
 https://radio.urg.ua/radio-stilnoe
-#EXTINF:-1 tvg-name="Умпако Радио" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fumpako.com&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e628d00f-1772-4bd3-9e06-9559b73ef00f",Умпако Радио
-https://umpako.com/stream
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Умпако Радио" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fumpako.com&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e628d00f-1772-4bd3-9e06-9559b73ef00f" guraltv-auto-off="2026-12-19",Умпако Радио
+#GURALTV-DISABLED https://umpako.com/stream
 #EXTINF:-1 tvg-name="SahajRadio" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="7e3f88b5-b1fb-4ef3-834b-9de705bbb677",SahajRadio
 https://sahaj.radio.fm/bhajans.mp3
 #EXTINF:-1 tvg-name="1000 HITS Spain" tvg-logo="https://ui-avatars.com/api/?name=1000+HITS+Spain&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="409f86f9-0034-4aa6-a9cd-88ce5f132473",1000 HITS Spain

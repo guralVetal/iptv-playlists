@@ -5,8 +5,8 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 http://iptv.prosto.tv:7000/ch344/video.m3u8
 #EXTINF:-1 group-title="Стиль життя",ЗЖ
 http://185.57.68.33/40/index.m3u8
-#EXTINF:-1 group-title="Хобі та відпочинок",Motorvision TV
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
+#GURALTV-DISABLED #EXTINF:-1 group-title="Хобі та відпочинок" guraltv-auto-off="2026-12-19",Motorvision TV
+#GURALTV-DISABLED https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
 #EXTINF:-1 group-title="Пізнавальні",Наука
 http://178.134.1.158:8081/nauka/index.m3u8
 #EXTINF:-1 group-title="Пізнавальні",RTG TV
@@ -91,9 +91,9 @@ https://live.uspeh.my/8095/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED https://live.uspeh.my/9226/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="viju History HD" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/Viju%20History%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8086/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",viju History HD
 #GURALTV-DISABLED https://live.uspeh.my/8086/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Здоровое ТВ" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%A2%D0%92%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8127/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7",Здоровое ТВ
-https://live.uspeh.my/8127/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Доктор" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8214/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",Доктор
-https://live.uspeh.my/8214/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Здоровое ТВ" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%A2%D0%92%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8127/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" guraltv-auto-off="2026-12-19",Здоровое ТВ
+#GURALTV-DISABLED https://live.uspeh.my/8127/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Доктор" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8214/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14" guraltv-auto-off="2026-12-19",Доктор
+#GURALTV-DISABLED https://live.uspeh.my/8214/video.m3u8?token=L63kuWtcoB6mpHg2
 #EXTINF:-1 group-title="Фільми" guraltv-src="292f9d5dea3e",Navo
 http://185.121.1.163:8083/Navo/index.m3u8

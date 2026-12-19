@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 35,
-  "updatedAt": "2026-12-19T05:00:04Z",
+  "version": 36,
+  "updatedAt": "2026-12-19T06:15:51Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -41,9 +41,9 @@
       "name": "пізнавальні iptv 2026",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/55.m3u",
-      "version": 12,
+      "version": 13,
       "enabled": true,
-      "sha256": "5bb18c65fcfc56a73479ee35d71121a2535033717ce674d54b2289f793d9da56",
+      "sha256": "da00660121af54f243744b25ced74be975c57e85ed2592b3c96587da5c986b85",
       "epgUrl": "https://iptvx.one/EPG",
       "shortUrl": "https://is.gd/gtv_55"
     },
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 23,
+      "version": 24,
       "enabled": true,
-      "sha256": "b4dd9e5c13ae9def2d4f6ad8bd0f911ef10128903287e62fe3f8fd2b92bbd120",
+      "sha256": "39492c0586f3470142858c5d5863b763ff9278c0e3f499d36c101fe8d12323b9",
       "shortUrl": "https://is.gd/gtv_full_avto",
       "epgUrl": "https://iptvx.one/EPG"
     },
@@ -63,9 +63,9 @@
       "name": "Радіо UA",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-ua.m3u",
-      "version": 7,
+      "version": 8,
       "enabled": true,
-      "sha256": "dddb8b5e005ed51643b31cf1afa65d0bece94164448de577d6b9b7cf7fe6199d",
+      "sha256": "69db75e8fa0aa754fdefa6d1dbaaa1edc5115b09cd5e41a5e59fb916ee81a3da",
       "shortUrl": "https://is.gd/gtv_radio_ua"
     },
     {
@@ -83,9 +83,9 @@
       "name": "Avto із iptv.org.ua",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/ukraine-avto-org-ua.m3u",
-      "version": 9,
+      "version": 10,
       "enabled": true,
-      "sha256": "2ed77e1ca21b9d82d3edce1489765718b352d054cc9882ef7dfeec534467c2a8",
+      "sha256": "6d05a112317e09a736e9d5479123bb057c0f5ae5504bfedabd93aef66f2be7fb",
       "shortUrl": "https://is.gd/gtv_ukraine_avto_org_ua",
       "epgUrl": "https://iptvx.one/EPG"
     }
