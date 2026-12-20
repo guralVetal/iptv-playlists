@@ -1119,13 +1119,13 @@ http://s2.00x00.es/21000/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Viju TV1000 Новелла" group-title="Kino TV",Viju TV1000 Новелла
 http://s2.00x00.es/10114/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju+ Premiere" group-title="Kino TV",viju+ Premiere
-http://s2.00x00.es/10115/index.m3u8?token=0C0BB8C458E3
+http://185.249.173.133:3333/play/a071/index.m3u8
 #EXTINF:-1 tvg-name="viju+ Megahit" group-title="Kino TV",viju+ Megahit
-http://s2.00x00.es/10117/index.m3u8?token=0C0BB8C458E3
+http://185.249.173.133:3333/play/a0ao/index.m3u8
 #EXTINF:-1 tvg-name="viju+ Comedy" group-title="Kino TV",viju+ Comedy
-http://s2.00x00.es/10119/index.m3u8?token=0C0BB8C458E3
+http://185.249.173.133:3333/play/a073/index.m3u8
 #EXTINF:-1 tvg-name="viju+ Serial" group-title="Серіали",viju+ Serial
-http://s2.00x00.es/10121/index.m3u8?token=0C0BB8C458E3
+http://185.249.173.133:3333/play/a07c/index.m3u8
 #EXTINF:-1 tvg-name="Hollywood HD" group-title="Kino TV",Hollywood HD
 http://s2.00x00.es/10122/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Fox HD" group-title="Kino TV",Fox HD
@@ -1163,7 +1163,7 @@ http://s2.00x00.es/10146/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="SONY Sci-Fi" group-title="Kino TV",SONY Sci-Fi
 http://s2.00x00.es/10147/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="TV XXI" group-title="Kino TV",TV XXI
-http://s2.00x00.es/10148/index.m3u8?token=0C0BB8C458E3
+http://185.249.173.133:3333/play/a09n/index.m3u8
 #EXTINF:-1 tvg-name="Любимое Кино" group-title="Kino TV",Любимое Кино
 http://176.113.48.221:8986/129
 #EXTINF:-1 tvg-name="Любимое Кино HD" group-title="Kino TV",Любимое Кино HD
@@ -1189,7 +1189,8 @@ http://s2.00x00.es/10162/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="НСТ" group-title="Kino TV",НСТ
 http://s2.00x00.es/10163/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Fox Life" group-title="Серіали",Fox Life
-http://s2.00x00.es/10164/index.m3u8?token=0C0BB8C458E3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=WJsIxS252jbUAOt6OHoeJA&e=2097366148&scheme=https
 #EXTINF:-1 tvg-name="Дом Кино" group-title="Kino TV",Дом Кино
 http://176.113.48.221:8986/36
 #EXTINF:-1 tvg-name="Родное кино" group-title="Kino TV",Родное кино
@@ -1207,7 +1208,7 @@ http://s2.00x00.es/10176/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Amedia hit HD" group-title="Kino TV",Amedia hit HD
 http://s2.00x00.es/10178/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="КиноТВ HD" group-title="Kino TV",КиноТВ HD
-http://s2.00x00.es/10179/index.m3u8?token=0C0BB8C458E3
+http://185.249.173.133:3333/play/a07a/index.m3u8
 #EXTINF:-1 tvg-name="Cinema HD" group-title="Kino TV",Cinema HD
 http://s2.00x00.es/10183/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Русский детектив" group-title="Kino TV",Русский детектив
@@ -1217,7 +1218,7 @@ http://s2.00x00.es/10186/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Страшное HD" group-title="Kino TV",Страшное HD
 http://s2.00x00.es/10188/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Star Family" group-title="Серіали",Star Family
-http://s2.00x00.es/10191/index.m3u8?token=0C0BB8C458E3
+http://185.249.173.133:3333/play/a0a8/index.m3u8
 #EXTINF:-1 tvg-name="Star Family HD" group-title="Серіали",Star Family HD
 http://s2.00x00.es/10192/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Ретро" group-title="Kino TV",Ретро
@@ -1365,7 +1366,8 @@ http://s2.00x00.es/10319/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="TDM TV - FMC" group-title="Kino TV",TDM TV - FMC
 http://s2.00x00.es/10320/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="FOX" group-title="Kino TV",FOX
-http://s2.00x00.es/10321/index.m3u8?token=0C0BB8C458E3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=R70cIToaPbmo8iUc-O2E3Q&e=2097366148&scheme=https
 #EXTINF:-1 tvg-name="VeleS 60FPS" group-title="Kino TV",VeleS 60FPS
 http://s2.00x00.es/10322/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="VeleS Киноплёнка" group-title="Kino TV",VeleS Киноплёнка
@@ -2181,7 +2183,7 @@ http://176.113.48.221:8986/136
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",Кинопоказ HD
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/nash_kinopokaz_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",Star cinema
-#GURALTV-DISABLED http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#GURALTV-DISABLED http://185.249.173.133:3333/play/a0a9/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",Советская Киноклассика
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Серіали" guraltv-src="4ac5bcaf9c4f",VIP Serial HD
