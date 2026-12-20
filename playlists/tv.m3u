@@ -1,6 +1,6 @@
 #EXTM3U
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="Avers.ua" tvg-name="Avers" tvg-logo="https://i.imgur.com/rHHz94D.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA" guraltv-auto-off="2026-12-20",Avers
-#GURALTV-DISABLED https://avers.pp.ua/hls/efir.m3u8
+#EXTINF:-1 tvg-id="Avers.ua" tvg-name="Avers" tvg-logo="https://i.imgur.com/rHHz94D.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA",Avers
+https://avers.pp.ua/hls/efir.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="IRT.ua" tvg-name="IRT" tvg-logo="https://i.imgur.com/tDTUIRm.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA" guraltv-auto-off="2026-12-20",IRT
 #GURALTV-DISABLED https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
 #EXTINF:-1 tvg-id="NTKTV.ua" tvg-name="NTK" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA",NTK

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 39,
-  "updatedAt": "2026-12-20T06:21:24Z",
+  "version": 40,
+  "updatedAt": "2026-12-20T08:06:20Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -9,9 +9,9 @@
       "description": "Ukrainian TV channels streamed by the broadcasters themselves",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/tv.m3u",
-      "version": 2,
+      "version": 3,
       "enabled": true,
-      "sha256": "cddba2818ebeb7ddaa3a51d3f5fdd37e3b26105e27223c076b27880b8a9c0698",
+      "sha256": "a48a9cd9d25e598d37615263a3533ced27c2efec62585e1da69e371246b41f74",
       "shortUrl": "https://is.gd/gtv_default_tv"
     },
     {
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 27,
+      "version": 28,
       "enabled": true,
-      "sha256": "437f5016467fffe066130129b071942e1713be169b6f79d82cd7435077ecc5b6",
+      "sha256": "d6dd2ed9e24feb2c63db12914c09d7d214c212533b2b93408c9783f2bd0aa3f1",
       "shortUrl": "https://is.gd/gtv_full_avto",
       "epgUrl": "https://iptvx.one/EPG"
     },
