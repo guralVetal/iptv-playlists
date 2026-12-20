@@ -63,8 +63,8 @@ http://online.radioroks.ua/RadioROKS_Ukr_HD
 http://live.radioec.com.ua:8000/kiev
 #EXTINF:-1 tvg-name="Хіт FM" tvg-logo="https://www.hitfm.ua/static/img/fav-icon/apple-icon-120x120.png" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e75c8795-d8e6-456e-a0b2-6f5992966969",Хіт FM
 https://online.hitfm.ua/HitFM_HD
-#EXTINF:-1 tvg-name="True Black Metal Radio" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="47278da2-b2c1-4f1b-90ac-e8ffb4918cfb",True Black Metal Radio
-http://trueblackmetalradio.com:666/radio
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="True Black Metal Radio" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="47278da2-b2c1-4f1b-90ac-e8ffb4918cfb" guraltv-auto-off="2026-12-20",True Black Metal Radio
+#GURALTV-DISABLED http://trueblackmetalradio.com:666/radio
 #EXTINF:-1 tvg-name="Люкс 104.7" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="77460a68-9ae5-40c5-a807-1698bb588942",Люкс 104.7
 http://icecast.luxnet.ua/luxlviv
 #EXTINF:-1 tvg-name="Radio ROKS Classic Rock" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="1380f2d6-2312-49c0-a618-f44ff83c3f75",Radio ROKS Classic Rock
@@ -275,8 +275,8 @@ https://online.svitle.org/hls/svitle/default.m3u8
 https://7rays.stream.laut.fm/7rays
 #EXTINF:-1 tvg-name="TVA FM (Чернівці)" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="f0efb237-fd0a-460e-9297-2ad88a7539d4",TVA FM (Чернівці)
 http://51.83.132.157/128
-#EXTINF:-1 tvg-name="Перше міське радіо (Одеса)" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250308_113743726.jpg?alt=media&token=5671e6da-4cef-42fe-a037-9a986fec70ad" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="702fec9f-c451-48d0-95bc-e555c9b1ace2",Перше міське радіо (Одеса)
-https://live.1tv.od.ua/radio/stream/icecast.audio
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Перше міське радіо (Одеса)" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250308_113743726.jpg?alt=media&token=5671e6da-4cef-42fe-a037-9a986fec70ad" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="702fec9f-c451-48d0-95bc-e555c9b1ace2" guraltv-auto-off="2026-12-20",Перше міське радіо (Одеса)
+#GURALTV-DISABLED https://live.1tv.od.ua/radio/stream/icecast.audio
 #EXTINF:-1 tvg-name="Радіо NovaLine" tvg-logo="https://novaline.fm/wp-content/uploads/2022/11/cropped-1-180x180.png" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="62ab8fff-2ba2-45a8-9bb7-b45b9493eda4",Радіо NovaLine
 https://stream.novaline.net.ua/Novaline_320
 #EXTINF:-1 tvg-name="Radio Tourist" group-title="Хіп-хоп і R&B" tvg-language="Ukrainian" tvg-country="RU" radio="true" rb-uuid="5df04cd5-27e8-4418-800a-0c6cfe7a30ef",Radio Tourist
@@ -321,8 +321,8 @@ http://176.102.194.71:44808/radio
 https://replaynewsuk.ice.infomaniak.ch/replaynewsuk-128.mp3
 #EXTINF:-1 tvg-name="Радіо Калуш FM" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240914_221204991.jpg?alt=media&token=e5cd7160-8500-4f71-9202-53fcbe2a1419" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="3a2ca2ac-e636-4aef-9274-a28e359513e9",Радіо Калуш FM
 http://195.182.22.130:8000/Streamogg
-#EXTINF:-1 tvg-name="Родинне Радіо" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="9ce9cf11-7c0e-44d2-b7ea-d32b76e32204",Родинне Радіо
-http://radio.ukraudio.com:8000/channel1
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Родинне Радіо" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="9ce9cf11-7c0e-44d2-b7ea-d32b76e32204" guraltv-auto-off="2026-12-20",Родинне Радіо
+#GURALTV-DISABLED http://radio.ukraudio.com:8000/channel1
 #EXTINF:-1 tvg-name="Радіо Голос Надії" group-title="Релігійні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="2b3fc7cf-18a4-482a-bc14-4e7bb4c22544",Радіо Голос Надії
 https://s4.radio.co/s052c88338/low
 #EXTINF:-1 tvg-name="Радіо Київстар Happy Hits" tvg-logo="https://radio.kyivstar.ua/favicon.ico" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="fecd4518-974e-4c47-81f1-953e94bcecb0",Радіо Київстар Happy Hits
@@ -415,8 +415,8 @@ https://tim-fm.tim.ua/mp3
 http://radio.ukr.radio:8000/urkazka-mp3
 #EXTINF:-1 tvg-name="coma.fm" tvg-logo="https://coma.fm/favicon.svg" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="bf845f6a-cb74-420e-a61d-2345ab435830",coma.fm
 https://stream.radio.co/s4360dbc20/listen
-#EXTINF:-1 tvg-name="Dr.DIO Radio" tvg-logo="https://drdio.studio/static/channel_avatar.png" group-title="Танцювальна та електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="759f46ed-7a0f-4ae1-9e1e-949fad8eaffe",Dr.DIO Radio
-https://drdio.studio/stream/live.mp3
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Dr.DIO Radio" tvg-logo="https://drdio.studio/static/channel_avatar.png" group-title="Танцювальна та електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="759f46ed-7a0f-4ae1-9e1e-949fad8eaffe" guraltv-auto-off="2026-12-20",Dr.DIO Radio
+#GURALTV-DISABLED https://drdio.studio/stream/live.mp3
 #EXTINF:-1 tvg-name="Mj Play FM" tvg-logo="https://mjplay.empirecraft.lv/favicon.png" group-title="Кантрі та фолк" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="0f0c1ca4-1ac2-4a46-abd4-755bcfaa1769",Mj Play FM
 https://mjplay.empirecraft.lv/stream
 #EXTINF:-1 tvg-name="Radio Ppeople FM – House Music" tvg-logo="https://www.ppeople.fm/favicon.ico" group-title="Танцювальна та електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e979d691-d79d-4be7-812d-43f0eab6d883",Radio Ppeople FM – House Music

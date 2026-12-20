@@ -29,8 +29,8 @@ http://svarozhichi.cdn-04.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3
 http://iptv.prosto.tv:7000/ch344/video.m3u8
 #EXTINF:-1 group-title="Пізнавальні",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
-#EXTINF:-1 group-title="Регіональні",Ізмаіл ТВ
-http://cdn10.live-tv.od.ua:8081/izod/izod-abr/playlist.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-auto-off="2026-12-20",Ізмаіл ТВ
+#GURALTV-DISABLED http://cdn10.live-tv.od.ua:8081/izod/izod-abr/playlist.m3u8
 #EXTINF:-1 group-title="Інше",ЗАКОН ТВ+
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 group-title="Інше",МАСОН ТВ
@@ -73,10 +73,10 @@ https://33news.org/33chanel/live/chunklist_w459617257.m3u8
 https://cdn1.live-tv.cloud/1tvkr/1tvkr-abr-lq/playlist.m3u8
 #EXTINF:-1 group-title="Регіональні",TV Rivne 1
 https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
-#EXTINF:-1 group-title="Регіональні",ITV (Рівне)
-http://cdn10.live-tv.od.ua:8081/itvrv/abr-lq/playlist.m3u8
-#EXTINF:-1 group-title="Регіональні",Аверс (Луцьк)
-https://avers.pp.ua/hls/efir.m3u8?key=iptv*org*ua
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-auto-off="2026-12-20",ITV (Рівне)
+#GURALTV-DISABLED http://cdn10.live-tv.od.ua:8081/itvrv/abr-lq/playlist.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-auto-off="2026-12-20",Аверс (Луцьк)
+#GURALTV-DISABLED https://avers.pp.ua/hls/efir.m3u8?key=iptv*org*ua
 #EXTINF:-1 group-title="Регіональні",Аверс ТВ
 http://portal.ott.pink/C5UK_AversUA/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
 #EXTINF:-1 group-title="Релігійні",Глас
@@ -85,8 +85,8 @@ http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 http://langate.tv/promin/live_720/index.m3u8
 #EXTINF:-1 group-title="Регіональні",НТК
 http://stream.ntktv.ua/s/ntk/ntk.m3u8
-#EXTINF:-1 group-title="Регіональні",Сфера ТВ
-http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-auto-off="2026-12-20",Сфера ТВ
+#GURALTV-DISABLED http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8
 #EXTINF:-1 group-title="Регіональні",ТрансМІСІЯ
 http://tinyurl.com/deoTVoleg/id293/video.m3u8
 #EXTINF:-1 group-title="Музичні",Happy Radio TV

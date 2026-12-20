@@ -21,8 +21,8 @@ http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #GURALTV-DISABLED https://live.uspeh.my/8078/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="Нано HD" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D0%BD%D0%BE%20%D0%A2%D0%92.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8181/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3",Нано HD
 #GURALTV-DISABLED https://live.uspeh.my/8181/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Т24" group-title="Новини" tvg-logo="https://icon.uspeh.my/icon/%D0%A224%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8196/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",Т24
-https://live.uspeh.my/8196/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Т24" group-title="Новини" tvg-logo="https://icon.uspeh.my/icon/%D0%A224%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8196/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14" guraltv-auto-off="2026-12-20",Т24
+#GURALTV-DISABLED https://live.uspeh.my/8196/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="TLC" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/TLC%20DE.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8060/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",TLC
 #GURALTV-DISABLED https://live.uspeh.my/8060/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="viju Explore HD" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/Viasat%20Explore.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8085/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",viju Explore HD
@@ -33,22 +33,22 @@ https://live.uspeh.my/8196/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED https://live.uspeh.my/8154/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="Da Vinci" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/Da%20Vinci%20Kids%20PL.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8088/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7",Da Vinci
 #GURALTV-DISABLED https://live.uspeh.my/8088/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="English Class HD" group-title="Освітні" tvg-logo="https://icon.uspeh.my/icon/English%20Club%20TV%20HD%20Orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8208/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7",English Class HD
-https://live.uspeh.my/8208/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="GoldLine Civilizations HD" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/9500.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/9500/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1",GoldLine Civilizations HD
-https://live.uspeh.my/9500/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Усадьба" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8017/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",Усадьба
-https://live.uspeh.my/8017/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="ЕДА" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/%D0%95%D0%B4%D0%B0.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8140/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",ЕДА
-https://live.uspeh.my/8140/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Travel+Adventure HD" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/Travel+Adventure%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8170/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7",Travel+Adventure HD
-https://live.uspeh.my/8170/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Travel Channel" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/Travel%20Channel%20EN.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8083/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7",Travel Channel
-https://live.uspeh.my/8083/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Travel Channel HD" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/Travel%20Channel%20HD%20RO.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8315/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",Travel Channel HD
-https://live.uspeh.my/8315/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Домашние животные" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B5%20%D0%96%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D0%B5%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8081/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",Домашние животные
-https://live.uspeh.my/8081/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="English Class HD" group-title="Освітні" tvg-logo="https://icon.uspeh.my/icon/English%20Club%20TV%20HD%20Orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8208/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" guraltv-auto-off="2026-12-20",English Class HD
+#GURALTV-DISABLED https://live.uspeh.my/8208/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="GoldLine Civilizations HD" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/9500.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/9500/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" guraltv-auto-off="2026-12-20",GoldLine Civilizations HD
+#GURALTV-DISABLED https://live.uspeh.my/9500/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Усадьба" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8017/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14" guraltv-auto-off="2026-12-20",Усадьба
+#GURALTV-DISABLED https://live.uspeh.my/8017/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="ЕДА" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/%D0%95%D0%B4%D0%B0.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8140/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14" guraltv-auto-off="2026-12-20",ЕДА
+#GURALTV-DISABLED https://live.uspeh.my/8140/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Travel+Adventure HD" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/Travel+Adventure%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8170/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" guraltv-auto-off="2026-12-20",Travel+Adventure HD
+#GURALTV-DISABLED https://live.uspeh.my/8170/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Travel Channel" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/Travel%20Channel%20EN.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8083/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" guraltv-auto-off="2026-12-20",Travel Channel
+#GURALTV-DISABLED https://live.uspeh.my/8083/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Travel Channel HD" group-title="Стиль життя" tvg-logo="https://icon.uspeh.my/icon/Travel%20Channel%20HD%20RO.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8315/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14" guraltv-auto-off="2026-12-20",Travel Channel HD
+#GURALTV-DISABLED https://live.uspeh.my/8315/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Домашние животные" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B5%20%D0%96%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D0%B5%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8081/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14" guraltv-auto-off="2026-12-20",Домашние животные
+#GURALTV-DISABLED https://live.uspeh.my/8081/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="БОБЁР" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/%D0%91%D0%BE%D0%B1%D1%91%D1%80.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8172/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",БОБЁР
 #GURALTV-DISABLED https://live.uspeh.my/8172/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="Animal Planet" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/Animal%20Planet%20HD.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8075/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",Animal Planet
@@ -59,12 +59,12 @@ https://live.uspeh.my/8081/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED https://live.uspeh.my/9205/video.m3u8?token=L63kuWtcoB6mpHg2
 #EXTINF:-1 tvg-id="Дикая охота HD" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%B8%D0%BA%D0%B0%D1%8F%20%D0%BE%D1%85%D0%BE%D1%82%D0%B0%20HD%20orig.png" catchup-days="0",Дикая охота HD
 https://live.uspeh.my/9206/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Охота и Рыбалка" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D1%85%D0%BE%D1%82%D0%B0%20%D0%B8%20%D1%80%D1%8B%D0%B1%D0%B0%D0%BB%D0%BA%D0%B0%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8065/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",Охота и Рыбалка
-https://live.uspeh.my/8065/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Охотник и рыболов HD" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%20%D0%B8%20%D0%A0%D1%8B%D0%B1%D0%BE%D0%BB%D0%BE%D0%B2%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8183/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7",Охотник и рыболов HD
-https://live.uspeh.my/8183/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 tvg-id="Авто Плюс" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%90%D0%B2%D1%82%D0%BE%20%D0%9F%D0%BB%D1%8E%D1%81%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8095/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7",Авто Плюс
-https://live.uspeh.my/8095/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Охота и Рыбалка" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D1%85%D0%BE%D1%82%D0%B0%20%D0%B8%20%D1%80%D1%8B%D0%B1%D0%B0%D0%BB%D0%BA%D0%B0%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8065/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14" guraltv-auto-off="2026-12-20",Охота и Рыбалка
+#GURALTV-DISABLED https://live.uspeh.my/8065/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Охотник и рыболов HD" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%20%D0%B8%20%D0%A0%D1%8B%D0%B1%D0%BE%D0%BB%D0%BE%D0%B2%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8183/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" guraltv-auto-off="2026-12-20",Охотник и рыболов HD
+#GURALTV-DISABLED https://live.uspeh.my/8183/video.m3u8?token=L63kuWtcoB6mpHg2
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Авто Плюс" group-title="Хобі та відпочинок" tvg-logo="https://icon.uspeh.my/icon/%D0%90%D0%B2%D1%82%D0%BE%20%D0%9F%D0%BB%D1%8E%D1%81%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8095/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" guraltv-auto-off="2026-12-20",Авто Плюс
+#GURALTV-DISABLED https://live.uspeh.my/8095/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="Наука" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%83%D0%BA%D0%B0%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8104/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",Наука
 #GURALTV-DISABLED https://live.uspeh.my/8104/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="Океан HD" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/OCEAN-TV.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8069/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14",Океан HD
