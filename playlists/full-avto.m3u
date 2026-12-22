@@ -409,8 +409,8 @@ http://kinowalk.hopto.org/video_serial_live
 #GURALTV-DISABLED http://kinowalk.hopto.org/aisman_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/195?unique=2026-02-20+01%3A57%3A49.533570&access_token=543f16a6-9ce8-47da-af23-a874c900debe" group-title="Інше",AkudjiTV
 http://kinowalk.hopto.org/akudjitv_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/386?unique=2026-08-26+10%3A31%3A11.854244&access_token=2c0b425d-f923-4780-92b2-8bce032e3aee" group-title="Kino TV",LEGION TV
-http://kinowalk.hopto.org/legion-tv_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/386?unique=2026-08-26+10%3A31%3A11.854244&access_token=2c0b425d-f923-4780-92b2-8bce032e3aee" group-title="Kino TV",LEGION TV
+#GURALTV-DISABLED http://kinowalk.hopto.org/legion-tv_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/376?unique=2026-08-22+20%3A52%3A38.421591&access_token=daa8cbb4-cf59-4084-acf6-7d68facfee86" group-title="Інше",Mr DRAGON live
 http://kinowalk.hopto.org/mrdragonlive_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/379?unique=2026-08-23+10%3A13%3A52.193697&access_token=a623ad3d-f8fe-4f32-8900-55e7566b086c" group-title="Інше",Kira_freak1993
@@ -1094,30 +1094,8 @@ http://85.117.61.84/bbc/index.m3u8
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-auto-off="2026-12-20",ТВ-3 HD
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 tvg-name="Viju TV1000 Action HD" group-title="Kino TV",Viju TV1000 Action HD
-http://s2.00x00.es/10104/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000 Русское Кино" group-title="Kino TV",Viju TV1000 Русское Кино
-http://s2.00x00.es/10105/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000 Русское HD" group-title="Kino TV",Viju TV1000 Русское HD
-http://s2.00x00.es/10106/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino World" group-title="Kino TV",Viasat Kino World
-http://s2.00x00.es/10107/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino World HD" group-title="Kino TV",Viasat Kino World HD
-http://s2.00x00.es/10108/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino HD" group-title="Kino TV",Viasat Kino HD
-http://s2.00x00.es/10109/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кинопоказ" group-title="Kino TV",Кинопоказ
-http://s2.00x00.es/10110/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Феникс+ Кино" group-title="Kino TV",Феникс+ Кино
-http://s2.00x00.es/10111/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Kinoliving HD" group-title="Kino TV",Kinoliving HD
-http://s2.00x00.es/10112/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VHS-ка" group-title="Kino TV",VHS-ка
-http://s2.00x00.es/10113/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Viasat Epic Drama HD" group-title="Серіали",Viasat Epic Drama HD
 http://s2.00x00.es/21000/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000 Новелла" group-title="Kino TV",Viju TV1000 Новелла
-http://s2.00x00.es/10114/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju+ Premiere" group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",viju+ Premiere
 http://185.249.173.133:3333/play/a071/index.m3u8
 #EXTINF:-1 tvg-name="viju+ Megahit" group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",viju+ Megahit
@@ -1126,68 +1104,24 @@ http://185.249.173.133:3333/play/a0ao/index.m3u8
 http://185.249.173.133:3333/play/a073/index.m3u8
 #EXTINF:-1 tvg-name="viju+ Serial" group-title="Серіали" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",viju+ Serial
 http://185.249.173.133:3333/play/a07c/index.m3u8
-#EXTINF:-1 tvg-name="Hollywood HD" group-title="Kino TV",Hollywood HD
-http://s2.00x00.es/10122/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Fox HD" group-title="Kino TV",Fox HD
-http://s2.00x00.es/10123/index.m3u8?token=0C0BB8C458E3
 #GURALTV-DISABLED #EXTINF:-1 tvg-name="Премиальное HD" group-title="Kino TV" guraltv-auto-off="2026-12-21" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Antenna TV",Премиальное HD
 #GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/_TE3bAx9C49A4J32.m3u8
-#EXTINF:-1 tvg-name="Остросюжетное HD" group-title="Kino TV",Остросюжетное HD
-http://s2.00x00.es/10125/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Дом кино Премиум HD" group-title="Kino TV",Дом кино Премиум HD
-http://s2.00x00.es/10126/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Amedia Premium HD" group-title="Kino TV",Amedia Premium HD
-http://s2.00x00.es/10128/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="FlixSnip" group-title="Kino TV",FlixSnip
-http://s2.00x00.es/10129/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Bollywood HD" group-title="Kino TV",Bollywood HD
 http://176.113.48.221:8986/71
-#EXTINF:-1 tvg-name="Русский иллюзион" group-title="Kino TV",Русский иллюзион
-http://s2.00x00.es/10132/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кинокомедия HD" group-title="Kino TV",Кинокомедия HD
-http://s2.00x00.es/10135/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносемья" group-title="Kino TV",Киносемья
-http://s2.00x00.es/10139/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносемья HD" group-title="Kino TV",Киносемья HD
-http://s2.00x00.es/10140/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Киносерия" group-title="Серіали",Киносерия
 http://s2.00x00.es/10141/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Киносерия HD" group-title="Серіали",Киносерия HD
 http://s2.00x00.es/10142/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кинохит HD" group-title="Kino TV",Кинохит HD
-http://s2.00x00.es/10144/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Мир сериала" group-title="Серіали",Мир сериала
 http://s2.00x00.es/10145/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Мир сериала HD" group-title="Серіали",Мир сериала HD
 http://s2.00x00.es/10146/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="SONY Sci-Fi" group-title="Kino TV",SONY Sci-Fi
-http://s2.00x00.es/10147/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="TV XXI" group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",TV XXI
 http://185.249.173.133:3333/play/a09n/index.m3u8
 #EXTINF:-1 tvg-name="Любимое Кино" group-title="Kino TV",Любимое Кино
 http://176.113.48.221:8986/129
-#EXTINF:-1 tvg-name="Любимое Кино HD" group-title="Kino TV",Любимое Кино HD
-http://s2.00x00.es/10150/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русская Комедия" group-title="Kino TV",Русская Комедия
-http://s2.00x00.es/10152/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Kino 1" group-title="Kino TV",Kino 1
-http://s2.00x00.es/10153/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="НТВ Сериал" group-title="Серіали",НТВ Сериал
 http://s2.00x00.es/10154/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="НТВ Хит" group-title="Kino TV",НТВ Хит
-http://s2.00x00.es/10155/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русский Бестселлер" group-title="Kino TV",Русский Бестселлер
-http://s2.00x00.es/10156/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русский Роман" group-title="Kino TV",Русский Роман
-http://s2.00x00.es/10157/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русский роман HD" group-title="Kino TV",Русский роман HD
-http://s2.00x00.es/10158/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=".red HD" group-title="Kino TV",.red HD
-http://s2.00x00.es/10159/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Amedia Premium" group-title="Kino TV",Amedia Premium
-http://s2.00x00.es/10162/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="НСТ" group-title="Kino TV",НСТ
-http://s2.00x00.es/10163/index.m3u8?token=0C0BB8C458E3
 #GURALTV-DISABLED #EXTINF:-1 tvg-name="Fox Life" group-title="Серіали" guraltv-auto-off="2026-12-20",Fox Life
 #GURALTV-DISABLED #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #GURALTV-DISABLED https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=WJsIxS252jbUAOt6OHoeJA&e=2097366148&scheme=https
@@ -1195,72 +1129,12 @@ http://s2.00x00.es/10163/index.m3u8?token=0C0BB8C458E3
 http://176.113.48.221:8986/36
 #EXTINF:-1 tvg-name="Родное кино" group-title="Kino TV",Родное кино
 http://176.113.48.221:8986/33
-#EXTINF:-1 tvg-name="A1" group-title="Kino TV",A1
-http://s2.00x00.es/10171/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="A2" group-title="Kino TV",A2
-http://s2.00x00.es/10172/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="A1 HD" group-title="Kino TV",A1 HD
-http://s2.00x00.es/10173/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Победа" group-title="Kino TV",Победа
-http://s2.00x00.es/10175/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Победа HD" group-title="Kino TV",Победа HD
-http://s2.00x00.es/10176/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Amedia hit HD" group-title="Kino TV",Amedia hit HD
-http://s2.00x00.es/10178/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="КиноТВ HD" group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",КиноТВ HD
 http://185.249.173.133:3333/play/a07a/index.m3u8
-#EXTINF:-1 tvg-name="Cinema HD" group-title="Kino TV",Cinema HD
-http://s2.00x00.es/10183/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русский детектив" group-title="Kino TV",Русский детектив
-http://s2.00x00.es/10185/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киноужас" group-title="Kino TV",Киноужас
-http://s2.00x00.es/10186/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Страшное HD" group-title="Kino TV",Страшное HD
-http://s2.00x00.es/10188/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Star Family" group-title="Серіали" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",Star Family
 http://185.249.173.133:3333/play/a0a8/index.m3u8
 #EXTINF:-1 tvg-name="Star Family HD" group-title="Серіали",Star Family HD
 http://s2.00x00.es/10192/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Ретро" group-title="Kino TV",Ретро
-http://s2.00x00.es/10193/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Шокирующее" group-title="Kino TV",Шокирующее
-http://s2.00x00.es/10194/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Наше крутое HD" group-title="Kino TV",Наше крутое HD
-http://s2.00x00.es/10195/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Наш кинороман HD" group-title="Kino TV",Наш кинороман HD
-http://s2.00x00.es/10196/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Хит HD" group-title="Kino TV",Хит HD
-http://s2.00x00.es/10198/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Наш Кинопоказ HD" group-title="Kino TV",Наш Кинопоказ HD
-http://s2.00x00.es/10199/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Про Любовь HD" group-title="Kino TV",Про Любовь HD
-http://s2.00x00.es/10201/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Наше Мужское HD" group-title="Kino TV",Наше Мужское HD
-http://s2.00x00.es/10202/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Камеди HD" group-title="Kino TV",Камеди HD
-http://s2.00x00.es/10203/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Романтичное HD" group-title="Kino TV",Романтичное HD
-http://s2.00x00.es/10204/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Комедийное HD" group-title="Kino TV",Комедийное HD
-http://s2.00x00.es/10205/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Trash HD" group-title="Kino TV",Trash HD
-http://s2.00x00.es/10206/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Мосфильм. Золотая коллекция HD" group-title="Kino TV",Мосфильм. Золотая коллекция HD
-http://s2.00x00.es/10208/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Kino 24" group-title="Kino TV",Kino 24
-http://s2.00x00.es/10209/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносезон" group-title="Kino TV",Киносезон
-http://s2.00x00.es/10210/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BOLT" group-title="Kino TV",BOLT
-http://s2.00x00.es/10211/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Bolt HD" group-title="Kino TV",Bolt HD
-http://s2.00x00.es/10212/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Filmbox Arthouse" group-title="Kino TV",Filmbox Arthouse
-http://s2.00x00.es/10214/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Zee-TV" group-title="Kino TV",Zee-TV
-http://s2.00x00.es/10215/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Plan B" group-title="Kino TV",Plan B
-http://s2.00x00.es/10216/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="SHOT TV" group-title="Розважальні",SHOT TV
 http://s2.00x00.es/10217/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Дорама" group-title="Серіали",Дорама
@@ -1269,20 +1143,12 @@ http://s2.00x00.es/10218/index.m3u8?token=0C0BB8C458E3
 http://s2.00x00.es/10219/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="КИНЕКО" group-title="Kino TV",КИНЕКО
 http://176.113.48.221:8986/115
-#EXTINF:-1 tvg-name="КИНЕКО HD" group-title="Kino TV",КИНЕКО HD
-http://s2.00x00.es/10221/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="САПФИР" group-title="Kino TV",САПФИР
-http://s2.00x00.es/10222/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="САПФИР HD" group-title="Kino TV",САПФИР HD
-http://s2.00x00.es/10223/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="OTV (Латвия)" group-title="Іноземні",OTV (Латвия)
 http://s2.00x00.es/10224/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="KINOWOOD HD" group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",KINOWOOD HD
 http://194.213.121.1:4321/udp/228.0.4.21:1234
 #EXTINF:-1 tvg-name="NOW Series HD" group-title="Серіали",NOW Series HD
 http://s2.00x00.es/10226/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Криминальное HD" group-title="Kino TV",Криминальное HD
-http://s2.00x00.es/10227/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="КиноБоевик HD KZ" group-title="Іноземні",КиноБоевик HD KZ
 http://s2.00x00.es/10229/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Семейное Кино HD KZ" group-title="Іноземні",Семейное Кино HD KZ
@@ -1291,237 +1157,29 @@ http://s2.00x00.es/10230/index.m3u8?token=0C0BB8C458E3
 http://s2.00x00.es/10231/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Мировое Кино HD KZ" group-title="Іноземні",Мировое Кино HD KZ
 http://s2.00x00.es/10232/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кино 1" group-title="Kino TV",Кино 1
-http://s2.00x00.es/10233/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кино 2" group-title="Kino TV",Кино 2
-http://s2.00x00.es/10234/index.m3u8?token=0C0BB8C458E3
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Военное кино" group-title="Kino TV" guraltv-auto-off="2026-12-21",Военное кино
-#GURALTV-DISABLED http://s2.00x00.es/10235/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киноджем 1 HD" group-title="Kino TV",Киноджем 1 HD
-http://s2.00x00.es/10236/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киноджем 2 HD" group-title="Kino TV",Киноджем 2 HD
-http://s2.00x00.es/10237/index.m3u8?token=0C0BB8C458E3
 #GURALTV-DISABLED #EXTINF:-1 tvg-name="DetectiveJam" group-title="Kino TV" guraltv-auto-off="2026-12-21" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Antenna TV",DetectiveJam
 #GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/p-cqWk86rLVF17B2.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-name="FamilyJam" group-title="Kino TV" guraltv-auto-off="2026-12-21" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Antenna TV",FamilyJam
 #GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/NXV3lf360dKhkUN1.m3u8
-#EXTINF:-1 tvg-name="KION ХИТ" group-title="Kino TV",KION ХИТ
-http://s2.00x00.es/10240/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кино без границ HD" group-title="Kino TV",Кино без границ HD
-http://s2.00x00.es/10241/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Смотрим HD" group-title="Kino TV",Смотрим HD
-http://s2.00x00.es/10242/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Патриот" group-title="Kino TV",Патриот
-http://s2.00x00.es/10244/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="4ever Cinema HD" group-title="Kino TV",4ever Cinema HD
-http://s2.00x00.es/10270/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="4ever Drama HD" group-title="Kino TV",4ever Drama HD
-http://s2.00x00.es/10271/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="4ever Theater HD" group-title="Kino TV",4ever Theater HD
-http://s2.00x00.es/10272/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="START AIR" group-title="Kino TV",START AIR
-http://s2.00x00.es/10274/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="START WORLD" group-title="Kino TV",START WORLD
-http://s2.00x00.es/10275/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="KLI Киносерия HD" group-title="Серіали",KLI Киносерия HD
 http://s2.00x00.es/10276/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Horror FHD" group-title="Kino TV",KLI Horror FHD
-http://s2.00x00.es/10277/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Action HD" group-title="Kino TV",KLI Action HD
-http://s2.00x00.es/10278/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI KINOZAKAZ HD" group-title="Kino TV",KLI KINOZAKAZ HD
-http://s2.00x00.es/10279/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI DRAMA HD" group-title="Kino TV",KLI DRAMA HD
-http://s2.00x00.es/10280/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Fantasy HD" group-title="Kino TV",KLI Fantasy HD
-http://s2.00x00.es/10281/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI ДЕТЕКТИВЫ HD" group-title="Kino TV",KLI ДЕТЕКТИВЫ HD
-http://s2.00x00.es/10282/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI VHS HD" group-title="Kino TV",KLI VHS HD
-http://s2.00x00.es/10283/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Thriller HD" group-title="Kino TV",KLI Thriller HD
-http://s2.00x00.es/10284/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI CCCP HD" group-title="Kino TV",KLI CCCP HD
-http://s2.00x00.es/10285/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Family HD" group-title="Kino TV",KLI Family HD
-http://s2.00x00.es/10286/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Новинки 4k" group-title="Kino TV",KLI Новинки 4k
-http://s2.00x00.es/10287/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Comedy HD" group-title="Kino TV",KLI Comedy HD
-http://s2.00x00.es/10288/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Premium HD" group-title="Kino TV",KLI Premium HD
-http://s2.00x00.es/10290/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Fantastic HD" group-title="Kino TV",KLI Fantastic HD
-http://s2.00x00.es/10292/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Marvel HD" group-title="Kino TV",KLI Marvel HD
-http://s2.00x00.es/10294/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Новинки HD" group-title="Kino TV",KLI Новинки HD
-http://s2.00x00.es/10295/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="1FILMAX" group-title="Kino TV",1FILMAX
-http://s2.00x00.es/10317/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="2FILMAX" group-title="Kino TV",2FILMAX
-http://s2.00x00.es/10318/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="SeriesTV" group-title="Серіали",SeriesTV
 http://s2.00x00.es/10319/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="TDM TV - FMC" group-title="Kino TV",TDM TV - FMC
-http://s2.00x00.es/10320/index.m3u8?token=0C0BB8C458E3
 #GURALTV-DISABLED #EXTINF:-1 tvg-name="FOX" group-title="Kino TV" guraltv-auto-off="2026-12-20",FOX
 #GURALTV-DISABLED #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #GURALTV-DISABLED https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=R70cIToaPbmo8iUc-O2E3Q&e=2097366148&scheme=https
-#EXTINF:-1 tvg-name="VeleS 60FPS" group-title="Kino TV",VeleS 60FPS
-http://s2.00x00.es/10322/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Киноплёнка" group-title="Kino TV",VeleS Киноплёнка
-http://s2.00x00.es/10323/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="VeleS Киносерия" group-title="Серіали",VeleS Киносерия
 http://s2.00x00.es/10324/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Premiere" group-title="Kino TV",VeleS Premiere
-http://s2.00x00.es/10325/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Страшное" group-title="Kino TV",VeleS Страшное
-http://s2.00x00.es/10326/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS СССР" group-title="Kino TV",VeleS СССР
-http://s2.00x00.es/10327/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Movie Hits" group-title="Kino TV",VeleS Movie Hits
-http://s2.00x00.es/10328/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Криминальный" group-title="Kino TV",VeleS Криминальный
-http://s2.00x00.es/10329/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Premiere Ultra 4K" group-title="Kino TV",BCU Premiere Ultra 4K
-http://s2.00x00.es/10330/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Ultra 4K" group-title="Kino TV",BCU Ultra 4K
-http://s2.00x00.es/10331/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Kinozakaz Premiere 4K" group-title="Kino TV",BCU Kinozakaz Premiere 4K
-http://s2.00x00.es/10332/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Кинозал Premiere 1 HD" group-title="Kino TV",BCU Кинозал Premiere 1 HD
-http://s2.00x00.es/10333/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Кинозал Premiere 2 HD" group-title="Kino TV",BCU Кинозал Premiere 2 HD
-http://s2.00x00.es/10334/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Кинозал Premiere 3 HD" group-title="Kino TV",BCU Кинозал Premiere 3 HD
-http://s2.00x00.es/10335/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Fantastic HD" group-title="Kino TV",BCU Fantastic HD
-http://s2.00x00.es/10336/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Marvel" group-title="Kino TV",BCU Marvel
-http://s2.00x00.es/10337/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Premiere HD" group-title="Kino TV",BCU Premiere HD
-http://s2.00x00.es/10338/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Comedy HD" group-title="Kino TV",BCU Comedy HD
-http://s2.00x00.es/10340/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Cinema HD" group-title="Kino TV",BCU Cinema HD
-http://s2.00x00.es/10341/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Catastrophe HD" group-title="Kino TV",BCU Catastrophe HD
-http://s2.00x00.es/10343/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Action HD" group-title="Kino TV",BCU Action HD
-http://s2.00x00.es/10344/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU STARS HD" group-title="Kino TV",BCU STARS HD
-http://s2.00x00.es/10345/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU FilMystic HD" group-title="Kino TV",BCU FilMystic HD
-http://s2.00x00.es/10346/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU History HD" group-title="Kino TV",BCU History HD
-http://s2.00x00.es/10347/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Kinorating HD" group-title="Kino TV",BCU Kinorating HD
-http://s2.00x00.es/10348/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Romantic HD" group-title="Kino TV",BCU Romantic HD
-http://s2.00x00.es/10349/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU СССР HD" group-title="Kino TV",BCU СССР HD
-http://s2.00x00.es/10351/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Леонид Гайдай" group-title="Kino TV",MiTV Леонид Гайдай
-http://s2.00x00.es/10391/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Беларусьфильм" group-title="Kino TV",MiTV Беларусьфильм
-http://s2.00x00.es/10392/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Сергей Бодров" group-title="Kino TV",MiTV Сергей Бодров
-http://s2.00x00.es/10393/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="MiTV Улицы разбитых фонарей" group-title="Серіали",MiTV Улицы разбитых фонарей
 http://s2.00x00.es/10394/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="MiTV Бригада" group-title="Серіали",MiTV Бригада
 http://s2.00x00.es/10395/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Эльдар Рязанов" group-title="Kino TV",MiTV Эльдар Рязанов
-http://s2.00x00.es/10396/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Луи де Фюнес" group-title="Kino TV",MiTV Луи де Фюнес
-http://s2.00x00.es/10397/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Джеки Чан" group-title="Kino TV",MiTV Джеки Чан
-http://s2.00x00.es/10398/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="MiTV Ментовские войны" group-title="Серіали",MiTV Ментовские войны
 http://s2.00x00.es/10399/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino Action HD" group-title="Kino TV",Viasat Kino Action HD
-http://s2.00x00.es/10009/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino Megahit HD" group-title="Kino TV",Viasat Kino Megahit HD
-http://s2.00x00.es/10008/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino Comedy HD" group-title="Kino TV",Viasat Kino Comedy HD
-http://s2.00x00.es/10007/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Viasat Serial HD" group-title="Серіали",Viasat Serial HD
 http://s2.00x00.es/10006/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan" group-title="Kino TV",CineMan
-http://s2.00x00.es/20972/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Action" group-title="Kino TV",CineMan Action
-http://s2.00x00.es/20973/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Top" group-title="Kino TV",CineMan Top
-http://s2.00x00.es/20976/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Катастрофы" group-title="Kino TV",CineMan Катастрофы
-http://s2.00x00.es/20977/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Ужасы" group-title="Kino TV",CineMan Ужасы
-http://s2.00x00.es/20978/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Мелодрама" group-title="Kino TV",CineMan Мелодрама
-http://s2.00x00.es/20979/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="CineMan MiniSeries" group-title="Серіали",CineMan MiniSeries
 http://s2.00x00.es/20982/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Premium" group-title="Kino TV",CineMan Premium
-http://s2.00x00.es/20983/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Blaze" group-title="Kino TV",NEXT Blaze
-http://s2.00x00.es/21106/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Volt" group-title="Kino TV",NEXT Volt
-http://s2.00x00.es/21107/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Spark" group-title="Kino TV",NEXT Spark
-http://s2.00x00.es/21108/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Mythic" group-title="Kino TV",NEXT Mythic
-http://s2.00x00.es/21109/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Shadow" group-title="Kino TV",NEXT Shadow
-http://s2.00x00.es/21110/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Nova" group-title="Kino TV",NEXT Nova
-http://s2.00x00.es/21111/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Vibe" group-title="Kino TV",NEXT Vibe
-http://s2.00x00.es/21112/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Aura" group-title="Kino TV",NEXT Aura
-http://s2.00x00.es/21113/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Venture" group-title="Kino TV",NEXT Venture
-http://s2.00x00.es/21114/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Epic" group-title="Kino TV",NEXT Epic
-http://s2.00x00.es/21115/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Horizon" group-title="Kino TV",NEXT Horizon
-http://s2.00x00.es/21116/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Joy" group-title="Kino TV",NEXT Joy
-http://s2.00x00.es/21117/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Echo" group-title="Kino TV",NEXT Echo
-http://s2.00x00.es/21118/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Fusion" group-title="Kino TV",NEXT Fusion
-http://s2.00x00.es/21119/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Vision" group-title="Kino TV",NEXT Vision
-http://s2.00x00.es/21120/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Bolt" group-title="Kino TV",NEXT Bolt
-http://s2.00x00.es/21121/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Pulse" group-title="Kino TV",NEXT Pulse
-http://s2.00x00.es/21122/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Strike" group-title="Kino TV",NEXT Strike
-http://s2.00x00.es/21123/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Quest" group-title="Kino TV",NEXT Quest
-http://s2.00x00.es/21124/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Peak" group-title="Kino TV",NEXT Peak
-http://s2.00x00.es/21125/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Media" group-title="Kino TV",Eye Media
-http://s2.00x00.es/21126/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Oscar" group-title="Kino TV",Eye Oscar
-http://s2.00x00.es/21127/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Frozen" group-title="Kino TV",Eye Frozen
-http://s2.00x00.es/21128/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Modern" group-title="Kino TV",Eye Modern
-http://s2.00x00.es/21130/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Family" group-title="Kino TV",Eye Family
-http://s2.00x00.es/21131/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye History" group-title="Kino TV",Eye History
-http://s2.00x00.es/21132/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Western" group-title="Kino TV",Eye Western
-http://s2.00x00.es/21133/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Drive" group-title="Kino TV",Eye Drive
-http://s2.00x00.es/21134/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Cyber" group-title="Kino TV",Eye Cyber
-http://s2.00x00.es/21135/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="viju TV1000 HD" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8048/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",viju TV1000 HD
 https://live.uspeh.my/8048/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="viju TV1000 action HD" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20Action%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8049/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",viju TV1000 action HD
