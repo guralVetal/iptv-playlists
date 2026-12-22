@@ -429,8 +429,8 @@ http://kinowalk.hopto.org/lucyvedminaaaa_live
 http://kinowalk.hopto.org/severtv_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/232?unique=2026-03-03+11%3A23%3A02.745062&access_token=d51627b4-7222-48a3-a991-1111fed44292" group-title="Хобі та відпочинок",Play 4 Fun
 http://kinowalk.hopto.org/play4fun_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/271?unique=2026-04-19+06%3A49%3A49.005553&access_token=bfdd2f15-29dc-4a9f-9fd9-8c88201c1357" group-title="Інше",MAKARSTRIM
-http://kinowalk.hopto.org/makarstrim_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/271?unique=2026-04-19+06%3A49%3A49.005553&access_token=bfdd2f15-29dc-4a9f-9fd9-8c88201c1357" group-title="Інше" guraltv-auto-off="2026-12-22",MAKARSTRIM
+#GURALTV-DISABLED http://kinowalk.hopto.org/makarstrim_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/349?unique=2026-07-28+15%3A30%3A15.709752&access_token=2a4b04bf-4c80-42f3-963d-adad4d6baf08" group-title="Інше",mp4_collection
 http://kinowalk.hopto.org/mp4_collection_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/351?unique=2026-07-31+08%3A05%3A20.215597&access_token=46199c98-2416-4c56-b58a-888b0929008f" group-title="Музичні",TechnoDanceMusic
@@ -713,8 +713,8 @@ https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
 https://streamtv.mediasector.es/hls/activatv/index.m3u8
 #EXTINF:-1 group-title="Музичні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="МУЗИКА 🎶",Sol Música (720p)
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Іноземні" guraltv-auto-off="2026-12-22" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="МУЗИКА 🎶",XPTV1 (720p)
-#GURALTV-DISABLED https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
+#EXTINF:-1 group-title="Іноземні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="МУЗИКА 🎶",XPTV1 (720p)
+https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
 #EXTINF:-1 group-title="Іноземні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="МУЗИКА 🎶",Onda Valencia (720p)
 https://cloudvideo.servers10.com:8081/8116/index.m3u8
 #EXTINF:-1 group-title="Музичні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="МУЗИКА 🎶",Retro_Music_Television
@@ -1046,8 +1046,8 @@ http://85.117.61.84/planeta/index.m3u8
 http://85.117.61.84/rusroman/index.m3u8
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-04-11",tv21
 http://85.117.61.84/tv21/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Спорт" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-04-11" guraltv-auto-off="2026-12-22",setanta2 🇬🇪
-#GURALTV-DISABLED http://85.117.61.84/setanta2/index.m3u8
+#EXTINF:-1 group-title="Спорт" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-04-11",setanta2 🇬🇪
+http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 group-title="Спорт" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-04-11",setanta3
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 group-title="Дитячі" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-04-11",mult
@@ -2188,8 +2188,8 @@ http://185.249.173.133:3333/play/a0a9/index.m3u8
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Серіали" guraltv-src="4ac5bcaf9c4f",VIP Serial HD
 http://176.113.48.221:8986/68
-#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1" tvg-name="1+1 Марафон" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",1+1 Марафон
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1
+#EXTINF:-1 group-title="Загальні" tvg-id="1plus1" tvg-name="1+1 Марафон" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",1+1 Марафон
+http://138.201.201.47//playlist.php?id=1plus1
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1-hd" tvg-name="1+1 Марафон HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",1+1 Марафон HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1-ukraina" tvg-name="1+1 Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",1+1 Україна
@@ -2202,8 +2202,8 @@ http://176.113.48.221:8986/68
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1_international_hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="2plus2" tvg-name="2+2" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",2+2
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=2plus2
-#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="2plus2-hd" tvg-name="2+2 HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",2+2 HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=2plus2-hd
+#EXTINF:-1 group-title="Розважальні" tvg-id="2plus2-hd" tvg-name="2+2 HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",2+2 HD
+http://138.201.201.47//playlist.php?id=2plus2-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="interplus" tvg-name="Iнтер+" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Iнтер+
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=interplus
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="interplus-hd" tvg-name="Інтер+ HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Інтер+ HD
@@ -2216,8 +2216,8 @@ http://176.113.48.221:8986/68
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=mi-ukraina
 #GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="konkurent_ua" tvg-name="Конкурент Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Конкурент Україна
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=konkurent_ua
-#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="suspilne-tb" tvg-name="Перший HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Перший HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=suspilne-tb
+#EXTINF:-1 group-title="Загальні" tvg-id="suspilne-tb" tvg-name="Перший HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Перший HD
+http://138.201.201.47//playlist.php?id=suspilne-tb
 #GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="rada" tvg-name="Рада" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Рада
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=rada
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="inter" tvg-name="Iнтер" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Iнтер
@@ -2230,10 +2230,10 @@ http://176.113.48.221:8986/68
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ntn-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-kiiv" tvg-name="Суспільне Київ" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Київ
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=suspilne-kiiv
-#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="ua-kultura" tvg-name="Суспільне Культура" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Культура
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ua-kultura
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_kino" tvg-name="Viasat Kino" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_kino
+#EXTINF:-1 group-title="Загальні" tvg-id="ua-kultura" tvg-name="Суспільне Культура" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Культура
+http://138.201.201.47//playlist.php?id=ua-kultura
+#EXTINF:-1 group-title="Фільми" tvg-id="viasat_kino" tvg-name="Viasat Kino" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino
+http://138.201.201.47//playlist.php?id=viasat_kino
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_action" tvg-name="Viasat Kino Action" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Action
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_action
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Comedy
@@ -2248,8 +2248,8 @@ http://176.113.48.221:8986/68
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=4ever-cinema-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="kinosweet" tvg-name="Kinosweet" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Kinosweet
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=kinosweet
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Наше улюблене кіно UA
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=nashe-ulyublene-kino-ua
+#EXTINF:-1 group-title="Фільми" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Наше улюблене кіно UA
+http://138.201.201.47//playlist.php?id=nashe-ulyublene-kino-ua
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="enter-film" tvg-name="Enter-фільм" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=enter-film
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм HD
@@ -2272,8 +2272,8 @@ http://176.113.48.221:8986/68
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=k1
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="k1-hd" tvg-name="К1 HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",К1 HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=k1-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="k2" tvg-name="К2" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",К2
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=k2
+#EXTINF:-1 group-title="Розважальні" tvg-id="k2" tvg-name="К2" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",К2
+http://138.201.201.47//playlist.php?id=k2
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="k2-hd" tvg-name="К2 HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",К2 HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=k2-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Пізнавальні" tvg-id="tlc-hd" tvg-name="TLC HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",TLC HD
@@ -2300,8 +2300,8 @@ http://176.113.48.221:8986/68
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=svit_plus
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="continent-e" tvg-name="Континент E" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Континент E
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=continent-e
-#GURALTV-DISABLED #EXTINF:-1 group-title="Стиль життя" tvg-id="utravel" tvg-name="UTravel" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",UTravel
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=utravel
+#EXTINF:-1 group-title="Стиль життя" tvg-id="utravel" tvg-name="UTravel" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",UTravel
+http://138.201.201.47//playlist.php?id=utravel
 #GURALTV-DISABLED #EXTINF:-1 group-title="Пізнавальні" tvg-id="eko-tb" tvg-name="ECO TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",ECO TV
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=eko-tb
 #GURALTV-DISABLED #EXTINF:-1 group-title="Пізнавальні" tvg-id="mashina_chasu" tvg-name="Машина Часу" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Машина Часу
@@ -2380,76 +2380,76 @@ http://176.113.48.221:8986/68
 #GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/p9XTgSkmOpF84dJv.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Блеф 2026 США|Драма|Бойовик|Пригоди|Історичний
 https://calypso.tortuga.tw/content/stream/films/the.bluff.2026.webdl.1080p.uaflix.dvo_123150/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Анаконда 2025 США|екшн|пригоди|комедія
-https://zetvideo.net/content/stream/films/anaconda_2025_bdremux_1080p_2xukr_eng_hurtom_50094/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Анаконда 4 Кривавий слід екшн 2009|Румунія-США|жахи|фантастика|трилер
-https://zetvideo.net/content/stream/films/anaconda.4.trail.of.blood.2009.88.films.gbr.bdremux.1080putopia_24335/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Грабіжник за покликанням 2025 США|Біографія-Комедія/Ченнінґ Татум
-https://zetvideo.net/content/stream/films/roofman.2025.ua.dub.cinemaker_33685/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Анаконда 2025 США|екшн|пригоди|комедія
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/anaconda_2025_bdremux_1080p_2xukr_eng_hurtom_50094/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Анаконда 4 Кривавий слід екшн 2009|Румунія-США|жахи|фантастика|трилер
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/anaconda.4.trail.of.blood.2009.88.films.gbr.bdremux.1080putopia_24335/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Грабіжник за покликанням 2025 США|Біографія-Комедія/Ченнінґ Татум
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/roofman.2025.ua.dub.cinemaker_33685/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Грабіжник за покликанням 2025 США|Біографія-Комедія/Ченнінґ Татум/дзеркало
 https://calypso.tortuga.tw/content/stream/films/roofman.2025.webdl.1080p.cinemaker.dub_119582/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Почерк кілера 2024|США-Британія|Детектив|Кримінал|Бойовик
 https://calypso.tortuga.tw/content/stream/films/damaged.2024.bdrip.1080p.dub_115690/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Водій для копа 2019 США|Комедія|Трилер|Кримінал|Бойовик
-https://s10.hdvbua.pro/media1/content/stream/films/stuber_2019_bdrip_1080p_ukr_eng_hurtom_1514/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Голий пістолет 2025|комедія|екшн|США|Ліам Нісон
-https://zetvideo.net/content/stream/films/the.naked.gun.2025.1080p.amzn.webdl.ddp5.1.h.264utopia_28040/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Весілля моєї мами(2025)США/Велика Британія/Комедія/Скарлетт Йоганссон
-https://zetvideo.net/content/stream/films/my.mothers.wedding.2025.ua_26379/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Світ Юрського періоду 4 частина - Відродження (2025)
-https://zetvideo.net/content/stream/films/jurassic.world.rebirth.2025.bdremux.1080putopia_26922/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Місія нездійсненна 8 Фінальна розплата /2025
-https://zetvideo.net/content/stream/films/mission.impossible..the.final.reckoning.2025.1080p.amzn.webdl.ddp5.1.h.264byndrrgb_25215/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мама Життя по-новому(2025)Мексика/Комедія
-https://zetvideo.net/content/stream/films/mama.reinventada.2025.1080p.webrip.x264.aac.uaflix_25912/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Водій для копа 2019 США|Комедія|Трилер|Кримінал|Бойовик
+#GURALTV-DISABLED https://s10.hdvbua.pro/media1/content/stream/films/stuber_2019_bdrip_1080p_ukr_eng_hurtom_1514/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Голий пістолет 2025|комедія|екшн|США|Ліам Нісон
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/the.naked.gun.2025.1080p.amzn.webdl.ddp5.1.h.264utopia_28040/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Весілля моєї мами(2025)США/Велика Британія/Комедія/Скарлетт Йоганссон
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/my.mothers.wedding.2025.ua_26379/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Світ Юрського періоду 4 частина - Відродження (2025)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/jurassic.world.rebirth.2025.bdremux.1080putopia_26922/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Місія нездійсненна 8 Фінальна розплата /2025
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/mission.impossible..the.final.reckoning.2025.1080p.amzn.webdl.ddp5.1.h.264byndrrgb_25215/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Мама Життя по-новому(2025)Мексика/Комедія
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/mama.reinventada.2025.1080p.webrip.x264.aac.uaflix_25912/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Руда Соня
 https://ashdi.vip/video13/2/new/red_sonja_2025_webdl_1080p_h264_ukr_eng_hurtom_194897/hls/BKiPlHaNkftZhAz4/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Аларум(2025)
-http://zetvideo.net/content/stream/films/alarum.2025.1080p.webdlrip.x264.aac.uaflix_11002/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Календарний вбивця(2025)
-http://zetvideo.net/content/stream/films/the.calendar.killer.2025.1080p.webdlrip.x264.aac.uaflix_11003/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",БДЖОЛЯР (2024)Джейсон Стейтем
-https://zetvideo.net/content/stream/films/the.beekeeper.2024.1080p.bdrip.dd5.1.x264utopia_16512/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Субстанція(2024)
-https://zetvideo.net/content/stream/films/the_substance_2024_webdl_1080p_3xukr_eng_hurtom_9132/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ціле життя(2024)
-https://zetvideo.net/content/stream/films/a.whole.life.2023.ua.mvo_16085/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Спокуслива пропозиція(2024)
-https://zetvideo.net/content/stream/films/cellar_door_2024_webdl_1080p_ukr_eng_hurtom_14121/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Екзорцизм Святого Патріка(2024)
-https://zetvideo.net/content/stream/films/the.exorcism.of.saint.patrick.2024.1080p.webdlrip.x264.aac.uaflix_7759/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Земля після(2024)
-https://zetvideo.net/content/stream/films/survivre.2024.1080p.webdlrip.x264.aac.uaflix_8409/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Земля після нашої ери (2023)
-https://zetvideo.net/content/stream/films/after_earth_2013_bdrip_1080p_16415/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Час жити(2024)
-https://zetvideo.net/content/stream/films/we.live.in.time.2024.amzn.webdl.1080p.renatohd_11103/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Підбурювачі(2024)
-https://zetvideo.net/content/stream/films/the.instigators.2024.1080p.webdlrip.x264.aac.uaflix_7026/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Поселенці(2024) кримінальний/драма/історичний/вестерн
-https://jk29ocmjeoyql3tj.ashdi.vip/content/stream/films/the.settlers.2023.1080p.amzn.webdl.ddp5.1.h.264.uafluxrgb_135302/hls/720/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Одне життя(2024)Велика Британія/драма/біографія/історичний/воєнний
-https://zetvideo.net/content/stream/films/one.life.2023.ua.ts_15724/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Химера(2024)Італія/Франція/драма/комедія
-https://zetvideo.net/content/stream/films/la.chimera.2023.bdremux.1080p.renatohd_20729/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Каскадер(2024)США/екшн/комедія
-https://zetvideo.net/content/stream/films/the_fall_guy_2024_bdrip_1080p_h.265_ukr_engexterminus_16414/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Любов брехня та кровопролиття(2024)Велика Британія/США/трилер/екшн/кримінальний/мелодрама
-https://zetvideo.net/content/stream/films/love.lies.bleeding/love.lies.bleeding.2024.1080p.webdlrip.x264.aac.uaflix_5664/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Смак пристрасті (2024)Франція/Бельгія/романтичний/історичний
-https://zetvideo.net/content/stream/films/la.passion.de.dodin.bouffant.2023.1080p.bluray.dd5.1.x264blxy_24880/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Шлях до слави. Лянча проти Ауді (2024)Італія/Велика Британія/Ірландія/біографія
-https://zetvideo.net/content/stream/films/race.for.glory_.audi.vs.lancia.2024.bdremux.1080p.renatohd_19870/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Проклята діва (2024)/Італія/США/жахи/детектив/трилер
-https://zetvideo.net/content/stream/films/immaculate.2024.1080p.webdlrip.x264.aac.uaflix_5349/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",КОНКЛАВ 2024
-https://zetvideo.net/content/stream/films/conclave.2024.bdremux.1080prenatohd_25492/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Непробивні(2024)
-http://zetvideo.net/content/stream/films/armor.2024.1080p.webdlrip.x264.aac.uaflix_9306/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ларго Вінч 3 Гнів минулого(2024)
-http://zetvideo.net/content/stream/films/the.price.of.money.a.largo.winch.adventure.2024.1080p.webdlrip.x264.aac.uaflix_9995/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Кодове ім’я Червоний(2024)
-http://zetvideo.net/content/stream/films/red.one.2024.1080p.amzn.webdl.ddp5.1.atmos.h.264.multifluxrgb_9911/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Аларум(2025)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/alarum.2025.1080p.webdlrip.x264.aac.uaflix_11002/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Календарний вбивця(2025)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.calendar.killer.2025.1080p.webdlrip.x264.aac.uaflix_11003/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",БДЖОЛЯР (2024)Джейсон Стейтем
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/the.beekeeper.2024.1080p.bdrip.dd5.1.x264utopia_16512/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Субстанція(2024)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/the_substance_2024_webdl_1080p_3xukr_eng_hurtom_9132/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Ціле життя(2024)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/a.whole.life.2023.ua.mvo_16085/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Спокуслива пропозиція(2024)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/cellar_door_2024_webdl_1080p_ukr_eng_hurtom_14121/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Екзорцизм Святого Патріка(2024)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/the.exorcism.of.saint.patrick.2024.1080p.webdlrip.x264.aac.uaflix_7759/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Земля після(2024)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/survivre.2024.1080p.webdlrip.x264.aac.uaflix_8409/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Земля після нашої ери (2023)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/after_earth_2013_bdrip_1080p_16415/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Час жити(2024)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/we.live.in.time.2024.amzn.webdl.1080p.renatohd_11103/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Підбурювачі(2024)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/the.instigators.2024.1080p.webdlrip.x264.aac.uaflix_7026/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Поселенці(2024) кримінальний/драма/історичний/вестерн
+#GURALTV-DISABLED https://jk29ocmjeoyql3tj.ashdi.vip/content/stream/films/the.settlers.2023.1080p.amzn.webdl.ddp5.1.h.264.uafluxrgb_135302/hls/720/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Одне життя(2024)Велика Британія/драма/біографія/історичний/воєнний
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/one.life.2023.ua.ts_15724/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Химера(2024)Італія/Франція/драма/комедія
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/la.chimera.2023.bdremux.1080p.renatohd_20729/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Каскадер(2024)США/екшн/комедія
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/the_fall_guy_2024_bdrip_1080p_h.265_ukr_engexterminus_16414/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Любов брехня та кровопролиття(2024)Велика Британія/США/трилер/екшн/кримінальний/мелодрама
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/love.lies.bleeding/love.lies.bleeding.2024.1080p.webdlrip.x264.aac.uaflix_5664/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Смак пристрасті (2024)Франція/Бельгія/романтичний/історичний
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/la.passion.de.dodin.bouffant.2023.1080p.bluray.dd5.1.x264blxy_24880/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Шлях до слави. Лянча проти Ауді (2024)Італія/Велика Британія/Ірландія/біографія
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/race.for.glory_.audi.vs.lancia.2024.bdremux.1080p.renatohd_19870/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Проклята діва (2024)/Італія/США/жахи/детектив/трилер
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/immaculate.2024.1080p.webdlrip.x264.aac.uaflix_5349/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",КОНКЛАВ 2024
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/conclave.2024.bdremux.1080prenatohd_25492/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Непробивні(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/armor.2024.1080p.webdlrip.x264.aac.uaflix_9306/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Ларго Вінч 3 Гнів минулого(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.price.of.money.a.largo.winch.adventure.2024.1080p.webdlrip.x264.aac.uaflix_9995/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Кодове ім’я Червоний(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/red.one.2024.1080p.amzn.webdl.ddp5.1.atmos.h.264.multifluxrgb_9911/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мертві землі(2024)
 http://ashdi.vip/video15/1/new/elevation.2024.1080p.amzn.webdl.ddp5.1.h.264.multifluxrgb_153136/hls/BKeMlHaNkPtdngjhBIw=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Кохання в тренінговому таборі(2024)
@@ -2538,50 +2538,50 @@ http://ashdi.vip/video06/2/new/the.platform.2.2024.1080p.nf.webdl.ddp5.1.h.264ut
 http://ashdi.vip/video06/2/new/trouble.strul.2024.ua_144718/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Не говори зі злом(2024)
 http://ashdi.vip/video06/2/new/speak.no.evil.2024.ua_144744/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Сміливіше за мене(2024)
-http://zetvideo.net/content/stream/films/auron.mein.kahan.dum.tha.2024.1080p.webdlrip.x264.aac.uaflix_8101/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Смертельне клацання(2024)
-http://zetvideo.net/content/stream/films/finger.licking.2024.1080p.webdlrip.x264.aac.uaflix_8100/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Паспорт кохання(2024)
-http://zetvideo.net/content/stream/films/passport.to.love.2024.1080p.webdlrip.x264.aac.uaflix_8099/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Смердюче літо(2024)
-http://zetvideo.net/content/stream/films/stinky.summer.2024.1080p.webdlrip.x264.aac.uaflix_8096/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Метаморфози / Перетворення(2024)
-http://zetvideo.net/content/stream/films/roopanthara.2024.1080p.webdlrip.x264.aac.uaflix_8091/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Життя Судхіра Пхадке(2024)
-http://zetvideo.net/content/stream/films/swaragandharv.sudhir.phadke.2024.1080p.webdlrip.x264.aac.uaflix_8087/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Контрл / CTRL(2024)
-http://zetvideo.net/content/stream/films/ctrl.2024.1080p.webdlrip.x264.aac.uaflix_8086/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Примарне серце(2024)
-http://zetvideo.net/content/stream/films/haunted.heart.2024.1080p.webdlrip.x264.aac.uaflix_8014/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Гра кілера(2024)
-https://zetvideo.net/content/stream/films/the.killers.game.2024.1080p.bluray.dd7.1.atmos.x264utopia_25913/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Бхагаван Дасанте Рамраджам(2024)
-http://zetvideo.net/content/stream/films/bhagavan.dasante.ramrajyam.2024.1080p.webdlrip.x264.aac.uaflix_8084/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Трой син Бхарата(2024)
-http://zetvideo.net/content/stream/films/troy.the.bharat.putra.2024.1080p.webdlrip.x264.aac.uaflix_8043/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Гравець / Мертві гроші(2024)
-http://zetvideo.net/content/stream/films/dead.money.2024.1080p.webdlrip.x264.aac.uaflix_8054/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Кассіно на острові Іскія(2024)
-http://zetvideo.net/content/stream/films/cassino.in.ischia.2024.1080p.webdlrip.x264.aac.uaflix_8013/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Погані новини(2024)
-http://zetvideo.net/content/stream/films/bad.newz.2024.1080p.webdlrip.x264.aac.uaflix_8012/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Джокер 2 Божевілля на двох (2024)
-https://zetvideo.net/content/stream/films/joker.folie.a.deux.2024.1080p.amzn.webdl.ddp5.1.h.264fluxrgb_8632/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Самотні вовки(2024)
-http://zetvideo.net/content/stream/films/wolfs.2024.1080p.webdlrip.x264.aac.uaflix_7936/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Вбивча спека(2024)
-http://zetvideo.net/content/stream/films/killer.heat.2024.1080p.webdlrip.x264.aac.uaflix_7923/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Прихильниця / Віруюча(2024)
-http://zetvideo.net/content/stream/films/believer.2024.1080p.webdlrip.x264.aac.uaflix_7835/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Убий їх усіх 2(2024)
-http://zetvideo.net/content/stream/films/kill.em.all.2.2024.1080p.webdlrip.x264.aac.uaflix_7837/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Хаща(2024)
-http://zetvideo.net/content/stream/films/the.thicket.2024.1080p.webdlrip.x264.aac.uaflix_7919/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Виклик у Бангкоку Рай і пекло(2024)
-http://zetvideo.net/content/stream/films/bangkok.breaking.heaven.and.hell.2024.1080p.webdlrip.x264.aac.uaflix_7856/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Резбол Баскетбол резервацій(2024)
-http://zetvideo.net/content/stream/films/rez.ball.2024.1080p.nf.webdl.ddp5.1.h.264utopia_7893/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Сміливіше за мене(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/auron.mein.kahan.dum.tha.2024.1080p.webdlrip.x264.aac.uaflix_8101/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Смертельне клацання(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/finger.licking.2024.1080p.webdlrip.x264.aac.uaflix_8100/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Паспорт кохання(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/passport.to.love.2024.1080p.webdlrip.x264.aac.uaflix_8099/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Смердюче літо(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/stinky.summer.2024.1080p.webdlrip.x264.aac.uaflix_8096/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Метаморфози / Перетворення(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/roopanthara.2024.1080p.webdlrip.x264.aac.uaflix_8091/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Життя Судхіра Пхадке(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/swaragandharv.sudhir.phadke.2024.1080p.webdlrip.x264.aac.uaflix_8087/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Контрл / CTRL(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/ctrl.2024.1080p.webdlrip.x264.aac.uaflix_8086/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Примарне серце(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/haunted.heart.2024.1080p.webdlrip.x264.aac.uaflix_8014/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Гра кілера(2024)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/the.killers.game.2024.1080p.bluray.dd7.1.atmos.x264utopia_25913/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Бхагаван Дасанте Рамраджам(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/bhagavan.dasante.ramrajyam.2024.1080p.webdlrip.x264.aac.uaflix_8084/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Трой син Бхарата(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/troy.the.bharat.putra.2024.1080p.webdlrip.x264.aac.uaflix_8043/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Гравець / Мертві гроші(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/dead.money.2024.1080p.webdlrip.x264.aac.uaflix_8054/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Кассіно на острові Іскія(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/cassino.in.ischia.2024.1080p.webdlrip.x264.aac.uaflix_8013/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Погані новини(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/bad.newz.2024.1080p.webdlrip.x264.aac.uaflix_8012/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Джокер 2 Божевілля на двох (2024)
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/joker.folie.a.deux.2024.1080p.amzn.webdl.ddp5.1.h.264fluxrgb_8632/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Самотні вовки(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/wolfs.2024.1080p.webdlrip.x264.aac.uaflix_7936/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Вбивча спека(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/killer.heat.2024.1080p.webdlrip.x264.aac.uaflix_7923/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Прихильниця / Віруюча(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/believer.2024.1080p.webdlrip.x264.aac.uaflix_7835/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Убий їх усіх 2(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/kill.em.all.2.2024.1080p.webdlrip.x264.aac.uaflix_7837/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Хаща(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.thicket.2024.1080p.webdlrip.x264.aac.uaflix_7919/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Виклик у Бангкоку Рай і пекло(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/bangkok.breaking.heaven.and.hell.2024.1080p.webdlrip.x264.aac.uaflix_7856/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Резбол Баскетбол резервацій(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/rez.ball.2024.1080p.nf.webdl.ddp5.1.h.264utopia_7893/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Розлучені(2024)
 http://ashdi.vip/video27/2/new/divorce.2024.ua_143583/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Прискорення(2024)
@@ -2648,8 +2648,8 @@ http://ashdi.vip/video22/2/serials/kinds.of.kindness.2024.1080p.amzn.webdl.ddp5.
 http://ashdi.vip/video22/2/films/trisha_on_the_rocks_2024_amzn_webdl_1080p_ukr_guj_hurtom_139337/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Викрадення 1971(2024)
 http://ashdi.vip/video22/2/serials/hijak.film_139511/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Колодязь(2024)
-http://zetvideo.net/content/stream/films/the.well.2024.1080p.webdlrip.x264.aac.uaflix_7761/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Колодязь(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.well.2024.1080p.webdlrip.x264.aac.uaflix_7761/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Чужий Ромул(2024)
 http://ashdi.vip/video15/2/new/alien.romulus.2024.1080p.amzn.webdl.ddp5.1.atmos.h.264fluxrgb_146544/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Свіжі вбивства(2024)
@@ -2668,8 +2668,8 @@ http://ashdi.vip/video24/2/new/the.dead.dont.hurt.2023.1080p__uakino.club_138074
 http://ashdi.vip/video28/2/films/jackpot_2024_amzn_webdl_2160p_h.265_sdr_ukr_eng_hurtom_137903/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Спілка(2024)
 http://ashdi.vip/video24/2/films/the.union.2024.nf.1080p.webdl_137706/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Смерчі(2024)
-http://zetvideo.net/content/stream/films/twisters.2024.1080p.webdl.ddp5.1.atmos.h.264fluxrgb_9984/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Смерчі(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/twisters.2024.1080p.webdl.ddp5.1.atmos.h.264fluxrgb_9984/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Гам Гам Ганеша(2024)
 http://ashdi.vip/video24/1/new/gam_gam_ganesha_136984/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Поклик серця(2024)
@@ -2688,44 +2688,44 @@ http://ashdi.vip/video22/2/films/a_quiet_place_day_one_2024_webdl_1080p_2xukr_en
 http://ashdi.vip/video22/1/films/bad.boys.ride.or.die.2024.1080p.webdl.dd5.1.h.264alleyesonmergb_134818/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Горизонт Американська сага – Частина 1(2024)
 http://ashdi.vip/video28/1/films/horizonts_135281/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Любов брехня та кровопролиття(2024)
-http://zetvideo.net/content/stream/films/love.lies.bleeding/love.lies.bleeding.2024.1080p.webdlrip.x264.aac.uaflix_5664/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",КМ17(2024)
-http://zetvideo.net/content/stream/films/km17.2024.1080p.webdlrip.x264.aac.uaflix_6824/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Диявол на кампусі(2024)
-http://zetvideo.net/content/stream/films/devil.on.campus.the.larry.ray.story.2024.1080p.webdlrip.x264.aac.uaflix_6822/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Любов брехня та кровопролиття(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/love.lies.bleeding/love.lies.bleeding.2024.1080p.webdlrip.x264.aac.uaflix_5664/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",КМ17(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/km17.2024.1080p.webdlrip.x264.aac.uaflix_6824/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Диявол на кампусі(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/devil.on.campus.the.larry.ray.story.2024.1080p.webdlrip.x264.aac.uaflix_6822/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Не чекайте занадто багато від кінця світу(2024)
 http://ashdi.vip/video30/1/new/do.not.expect.too.much.from.the.end.of.the.world.2023.1080p.web.uargb_134374/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Впаду до твоїх ніг(2024)
 http://ashdi.vip/video30/1/films/find_me_falling_2024_webdl_1080p_ukr_eng_hurtom_134426/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мій шпигун 2 Вічне місто(2024)
-http://zetvideo.net/content/stream/films/my.spy.the.eternal.city.2024.1080p.webdlrip.x264.aac.uaflix_6615/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Холод дме вітром(2024)
-http://zetvideo.net/content/stream/films/cold.blows.the.wind.2024.1080p.webdlrip.x264.aac.uaflix_6572/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Рендел Цикл помсти(2024)
-http://zetvideo.net/content/stream/films/rendel.cycle.of.revenge.2024.1080p.webdlrip.x264.aac.uaflix_6570/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Коп і пес(2024)
-http://zetvideo.net/content/stream/films/muzzle.2023.1080p.webdlrip.x264.aac.uaflix_6569/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",На краю Землі(2024)
-http://zetvideo.net/content/stream/films/the.convert.2024.1080p.webdlrip.x264.aac.uaflix_6563/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Байкери(2024)
-http://zetvideo.net/content/stream/films/the.bikeriders.2023.1080p.webdlrip.x264.aac.uaflix_6479/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Мій шпигун 2 Вічне місто(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/my.spy.the.eternal.city.2024.1080p.webdlrip.x264.aac.uaflix_6615/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Холод дме вітром(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/cold.blows.the.wind.2024.1080p.webdlrip.x264.aac.uaflix_6572/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Рендел Цикл помсти(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/rendel.cycle.of.revenge.2024.1080p.webdlrip.x264.aac.uaflix_6570/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Коп і пес(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/muzzle.2023.1080p.webdlrip.x264.aac.uaflix_6569/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",На краю Землі(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.convert.2024.1080p.webdlrip.x264.aac.uaflix_6563/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Байкери(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.bikeriders.2023.1080p.webdlrip.x264.aac.uaflix_6479/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Зрадниця(2024)
 http://ashdi.vip/video11/1/serials/stella.ein.leben.2023.german.eac3.1080p.web.h264.uasixtyninergb_133120/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Екзорцизм(2024)
 http://ashdi.vip/video11/1/new/the.exorcism.2024.1080p.web.multirgb_133248/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Поліцейський із Беверлі Гіллз 4 частина Аксель Ф(2024)
-http://zetvideo.net/content/stream/films/beverly_hills_cop/beverly_hills_cop__axel_f__ua_6409/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Поліцейський із Беверлі Гіллз 4 частина Аксель Ф(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/beverly_hills_cop/beverly_hills_cop__axel_f__ua_6409/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Лазня диявола(2024)
 http://ashdi.vip/video28/1/films/the.devils.bath.2024.1080p.amzn.webdl.aac2.0.h.264utopia_132942/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Садиба Кемптон(2024)
-http://zetvideo.net/content/stream/films/campton.manor/campton.manor.2024.1080p.webdlrip.x264.aac.uaflix_6420/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Посеред верб(2024)
-http://zetvideo.net/content/stream/films/among.the.willows.2023.1080p.webdlrip.x264.aac.uaflix_6324/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Сімейна справа(2024)
-http://zetvideo.net/content/stream/films/a_family_affair__2ua_6360/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ближче ніж будь-коли(2024)
-http://zetvideo.net/content/stream/films/drawing.closer/drawing.closer.2024.1080p.webdlrip.x264.aac.uaflix_6386/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Садиба Кемптон(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/campton.manor/campton.manor.2024.1080p.webdlrip.x264.aac.uaflix_6420/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Посеред верб(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/among.the.willows.2023.1080p.webdlrip.x264.aac.uaflix_6324/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Сімейна справа(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/a_family_affair__2ua_6360/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Ближче ніж будь-коли(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/drawing.closer/drawing.closer.2024.1080p.webdlrip.x264.aac.uaflix_6386/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Скеллі(2024)
 http://ashdi.vip/video24/1/new/skelly_131550/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Спостерігачі(2024)
@@ -2738,224 +2738,224 @@ http://ashdi.vip/video30/1/films/we.grown.now.2023.1080p.amzn.webdl.aac2.0.h.264
 http://ashdi.vip/video30/1/serials/ser/funny.birds.2024.1080p.web.multirgb_132049/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Блаженні мертві(2024)
 http://ashdi.vip/video30/1/films/handling.the.undead.2024.1080p.amzn.webdl.aac2.0.h.264utopia_131558/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",День Праці(2024)
-http://zetvideo.net/content/stream/films/day.labor/day.labor.2024.1080p.webdlrip.x264.aac.uaflix_6205/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",6 годин погоні(2024)
-http://zetvideo.net/content/stream/films/6.hours.away.2024.1080p.webdlrip.x264.aac.uaflix_6202/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Давай зустрічатися(2024)
-http://zetvideo.net/content/stream/films/ayo.balikan.2024.1080p.webdlrip.x264.aac.uaflix_6203/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Життя собаки(2024)
-http://zetvideo.net/content/stream/films/perra.vida.2024.1080p.webdlrip.x264.aac.uaflix_6204/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Академія пана Клекса(2024)
-http://zetvideo.net/content/stream/films/kleks_academy_6225/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",День Праці(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/day.labor/day.labor.2024.1080p.webdlrip.x264.aac.uaflix_6205/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",6 годин погоні(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/6.hours.away.2024.1080p.webdlrip.x264.aac.uaflix_6202/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Давай зустрічатися(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/ayo.balikan.2024.1080p.webdlrip.x264.aac.uaflix_6203/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Життя собаки(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/perra.vida.2024.1080p.webdlrip.x264.aac.uaflix_6204/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Академія пана Клекса(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/kleks_academy_6225/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Шлях відплати(2024)
 http://ashdi.vip/video21/1/films/trigger.warning.2024.1080p.nf.webdl.ddp5.1.atmos.h.264utopia_131429/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ліга Справедливості Криза на нескінченних Землях. Частина 2(2024)
 http://ashdi.vip/video17/1/films/justice_league._crisis_on_infinite_earths_part_two_2024_bdrip_1080p_ukr.eng_sub.eng_hurtom_130950/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Біжи!(2024)
-http://zetvideo.net/content/stream/films/run.2024.1080p.webdlrip.x264.aac.uaflix_6113/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Біжи!(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/run.2024.1080p.webdlrip.x264.aac.uaflix_6113/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ебіґейл(2024)
 http://ashdi.vip/video28/1/films/abigail_2024_bdrip_1080p_ukr_eng_hurtom_135283/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Остання зупинка в окрузі Юма(2024)
 http://ashdi.vip/video13/1/films/the_last_stop_in_yuma_county_2023_1080p__uakino.club_130172/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Каменяр(2024)
-http://zetvideo.net/content/stream/films/the.bricklayer.2023.1080p.webdlrip.x264.aac.uaflix_6141/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Боєць(2024)
-http://zetvideo.net/content/stream/films/yodha/yodha.2024.1080p.webdlrip.x264.aac.uaflix_6109/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Стресові позиції(2024)
-http://zetvideo.net/content/stream/films/stress.positions/stress.positions.2024.1080p.webdlrip.x264.aac.uaflix_6108/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ґодзілла та Конґ Нова імперія(2024)
-http://zetvideo.net/content/stream/films/godzilla_x_kong_the_new_empire_2024_webdl_1080prgb_5649/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ґодзілла Мінус один(2024)
-http://zetvideo.net/content/stream/films/godzilla.minus.one.minus.color.2024.1080p.webdlrip.x264.aac.uaflix_6907/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Найманий вбивця(2024)
-http://zetvideo.net/content/stream/films/hit.man/hit.man.2024.1080p.webdlrip.x264.aac.uaflix_6069/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Каменяр(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.bricklayer.2023.1080p.webdlrip.x264.aac.uaflix_6141/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Боєць(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/yodha/yodha.2024.1080p.webdlrip.x264.aac.uaflix_6109/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Стресові позиції(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/stress.positions/stress.positions.2024.1080p.webdlrip.x264.aac.uaflix_6108/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Ґодзілла та Конґ Нова імперія(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/godzilla_x_kong_the_new_empire_2024_webdl_1080prgb_5649/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Ґодзілла Мінус один(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/godzilla.minus.one.minus.color.2024.1080p.webdlrip.x264.aac.uaflix_6907/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Найманий вбивця(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/hit.man/hit.man.2024.1080p.webdlrip.x264.aac.uaflix_6069/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Лампо Вірний пес(2024)
 http://ashdi.vip/video07/1/new/o.psie.ktry.jezdzil.koleja.2023.1080p.web.uargb_129667/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Як пограбувати банк(2024)
 http://ashdi.vip/video07/1/new/how_to_rob_a_bank_129573/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ціна бабусиного спадку(2024)
-http://zetvideo.net/content/stream/films/the_price_of_nonnas_inheritance_6010/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",У глибинах Сени(2024)
-http://zetvideo.net/content/stream/films/under_paris__ua_6008/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Думка про тебе(2024)
-http://zetvideo.net/content/stream/films/the.idea.of.you/s01/the.idea.of.you.2024.1080p.webdlrip.x264.aac.uaflix_5554/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Ціна бабусиного спадку(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the_price_of_nonnas_inheritance_6010/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",У глибинах Сени(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/under_paris__ua_6008/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Думка про тебе(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.idea.of.you/s01/the.idea.of.you.2024.1080p.webdlrip.x264.aac.uaflix_5554/hls/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Рольові ігри(2024)
 http://ashdi.vip/video28/1/films/role_play_2023_amzn_webdl_1080p_ukr_eng_hurtom_129335/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Омен Початок(2024)
 http://ashdi.vip/video28/1/films/the.first.omen.2024.1080p.webdl.ddp5.1.atmos.h.264fluxrgb_128749/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Кольори зла Червоний(2024)
-http://zetvideo.net/content/stream/films/colors_of_evil__red_ua_5908/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Авешам(2024)
-http://zetvideo.net/content/stream/films/aavesham/aavesham.2024.1080p.webdlrip.x264.aac.uaflix_5889/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Зла королева фей(2024)
-http://zetvideo.net/content/stream/films/the.evil.fairy.queen/the.evil.fairy.queen.2024.1080p.webdlrip.x264.aac.uaflix_5888/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Полювання на прибульця(2024)
-http://zetvideo.net/content/stream/films/alien.hunt.2024.1080p.webdlrip.x264.aac.uaflix_5877/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Порочний роман Історія Вікі Вайт(2024)
-http://zetvideo.net/content/stream/films/bad.romance.the.vicky.white.story/bad.romance.the.vicky.white.story.2023.1080p.webdlrip.x264.aac.uaflix_5887/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Материнський Інстинкт(2024)
-http://zetvideo.net/content/stream/films/mothers.instinct.2024.1080p.webdlrip.x264.aac.uaflix_5876/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Атлас(2024)
-http://zetvideo.net/content/stream/films/atlas__2ua_5818/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Золоте божество(2024)
-http://zetvideo.net/content/stream/films/golden.kamuy/golden.kamuy.2024.1080p.webdlrip.x264.aac.uaflix_5743/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Погоня за Рейн(2024)
-http://zetvideo.net/content/stream/films/chasing.raine/chasing.raine.2024.1080p.webdlrip.x264.aac.uaflix_5742/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Іспанський кур’єр(2024)
-http://zetvideo.net/content/stream/films/the.courier/the.courier.2024.1080p.webdlrip.x264.aac.uaflix_5745/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",У добрі руки 2(2024)
-http://zetvideo.net/content/stream/films/in.good.hands.2.2024.1080p.webdlrip.x264.aac.uaflix_5814/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Королівський ексклюзив(2024)
-http://zetvideo.net/content/stream/films/scoop/scoop.2024.1080p.webdlrip.x264.aac.uaflix_5036/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Кілер іде геть(2024)
-http://zetvideo.net/content/stream/films/knox.goes.away/knox.goes.away.2023.1080p.webdlrip.x264.aac.uaflix_5647/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Міністерство неджентльменської війни(2024)
-http://zetvideo.net/content/stream/films/the.ministry.of.ungentlemanly.warfare.2024.1080p.webdlrip.x264.aac.uaflix_5639/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мати нареченої(2024)
-http://zetvideo.net/content/stream/films/mother_of_the_bride_5585/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Довга гра(2024)
-http://zetvideo.net/content/stream/films/the.long.game/the.long.game.2023.1080p.webdlrip.x264.aac.uaflix_5572/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Щось у воді(2024)
-http://zetvideo.net/content/stream/films/something.in.the.water/something.in.the.water.2024.1080p.webdlrip.x264.aac.uaflix_5571/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Пара на випуск(2024)
-http://zetvideo.net/content/stream/films/prom.dates/prom.dates.2024.1080p.webdlrip.x264.aac.uaflix_5570/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Патрач Спадщина(2024)
-http://zetvideo.net/content/stream/films/bloodline.killer/bloodline.killer.2024.1080p.webdlrip.x264.aac.uaflix_5567/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Вбивства у Зірковому містечку(2024)
-http://zetvideo.net/content/stream/films/the.star.city.murders/the.star.city.murders.2024.1080p.webdlrip.x264.aac.uaflix_5470/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Зірвати банк(2024)
-http://zetvideo.net/content/stream/films/cash.out.2024.1080p.webdlrip.x264.aac.uaflix_5461/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Міський мисливець(2024)
-http://zetvideo.net/content/stream/films/city.hunter.2024.1080p.webdlrip.x264.aac.uaflix_5422/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Артур ти король(2024)
-http://zetvideo.net/content/stream/films/arthur.the.king.2024.1080p.webdlrip.x264.aac.uaflix_5424/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Агент-9: Зроби або помри(2024)
-http://zetvideo.net/content/stream/films/mr9.do.or.die/mr9.do.or.die.2023.1080p.webdlrip.x264.aac.uaflix_5426/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Манкімен / Людина-мавпа(2024)
-http://zetvideo.net/content/stream/films/monkey.man/monkey.man.2024.1080p.webdlrip.x264.aac.uaflix_5427/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мене звати Ро Кі Ван(2024)
-http://zetvideo.net/content/stream/films/my.name.is.loh.kiwan.2024.1080p.webdlrip.x264.aac.uaflix_4370/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Сплячі Собаки(2024)
-http://zetvideo.net/content/stream/films/sleeping.dogs/sleeping.dogs.2024.1080p.webdlrip.x264.aac.uaflix_5346/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Паралель(2024)
-http://zetvideo.net/content/stream/films/parallel/parallel.2024.1080p.webdlrip.x264.aac.uaflix_5355/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",В розшуку(2024)
-http://zetvideo.net/content/stream/films/wanted.man.2024.1080p.webdlrip.x264.aac.uaflix_5354/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Оновлено(2024)
-http://zetvideo.net/content/stream/films/upgraded/upgraded.2024.1080p.webdlrip.x264.aac.uaflix_5353/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Спочивай із миром(2024)
-http://zetvideo.net/content/stream/films/rest.in.peace.2024.1080p.webdlrip.x264.aac.uaflix_4812/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Сльозотворець(2024)
-http://zetvideo.net/content/stream/films/the_tearsmith__ua_4978/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Прекрасна гра(2024)
-http://zetvideo.net/content/stream/films/the_beautiful_game_ua_4873/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Придорожній заклад(2024)
-http://zetvideo.net/content/stream/films/road.house.2024.1080p.webdlrip.x264.aac.uaflix_4742/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мистецтво кохання (2024)
-http://zetvideo.net/content/stream/films/art_of_love_ua_4641/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ідеальні дні (2024)
-http://jk19ocmjeoyql3tj.ashdi.vip/content/stream/new/perfect.days.2023.1080p.web.uargb_121132/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Діва проти біди (2024)
-http://zetvideo.net/content/stream/films/damsel_ua_1_4531/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Хранителі лісу 2025
-https://jk19ocmjeoyql3tj.ashdi.vip/content/stream/new/woodwalkers.2024.ua.dub_164596/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Кольори зла Червоний(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/colors_of_evil__red_ua_5908/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Авешам(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/aavesham/aavesham.2024.1080p.webdlrip.x264.aac.uaflix_5889/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Зла королева фей(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.evil.fairy.queen/the.evil.fairy.queen.2024.1080p.webdlrip.x264.aac.uaflix_5888/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Полювання на прибульця(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/alien.hunt.2024.1080p.webdlrip.x264.aac.uaflix_5877/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Порочний роман Історія Вікі Вайт(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/bad.romance.the.vicky.white.story/bad.romance.the.vicky.white.story.2023.1080p.webdlrip.x264.aac.uaflix_5887/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Материнський Інстинкт(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/mothers.instinct.2024.1080p.webdlrip.x264.aac.uaflix_5876/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Атлас(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/atlas__2ua_5818/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Золоте божество(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/golden.kamuy/golden.kamuy.2024.1080p.webdlrip.x264.aac.uaflix_5743/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Погоня за Рейн(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/chasing.raine/chasing.raine.2024.1080p.webdlrip.x264.aac.uaflix_5742/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Іспанський кур’єр(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.courier/the.courier.2024.1080p.webdlrip.x264.aac.uaflix_5745/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",У добрі руки 2(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/in.good.hands.2.2024.1080p.webdlrip.x264.aac.uaflix_5814/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Королівський ексклюзив(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/scoop/scoop.2024.1080p.webdlrip.x264.aac.uaflix_5036/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Кілер іде геть(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/knox.goes.away/knox.goes.away.2023.1080p.webdlrip.x264.aac.uaflix_5647/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Міністерство неджентльменської війни(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.ministry.of.ungentlemanly.warfare.2024.1080p.webdlrip.x264.aac.uaflix_5639/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Мати нареченої(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/mother_of_the_bride_5585/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Довга гра(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.long.game/the.long.game.2023.1080p.webdlrip.x264.aac.uaflix_5572/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Щось у воді(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/something.in.the.water/something.in.the.water.2024.1080p.webdlrip.x264.aac.uaflix_5571/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Пара на випуск(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/prom.dates/prom.dates.2024.1080p.webdlrip.x264.aac.uaflix_5570/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Патрач Спадщина(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/bloodline.killer/bloodline.killer.2024.1080p.webdlrip.x264.aac.uaflix_5567/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Вбивства у Зірковому містечку(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the.star.city.murders/the.star.city.murders.2024.1080p.webdlrip.x264.aac.uaflix_5470/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Зірвати банк(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/cash.out.2024.1080p.webdlrip.x264.aac.uaflix_5461/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Міський мисливець(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/city.hunter.2024.1080p.webdlrip.x264.aac.uaflix_5422/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Артур ти король(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/arthur.the.king.2024.1080p.webdlrip.x264.aac.uaflix_5424/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Агент-9: Зроби або помри(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/mr9.do.or.die/mr9.do.or.die.2023.1080p.webdlrip.x264.aac.uaflix_5426/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Манкімен / Людина-мавпа(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/monkey.man/monkey.man.2024.1080p.webdlrip.x264.aac.uaflix_5427/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Мене звати Ро Кі Ван(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/my.name.is.loh.kiwan.2024.1080p.webdlrip.x264.aac.uaflix_4370/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Сплячі Собаки(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/sleeping.dogs/sleeping.dogs.2024.1080p.webdlrip.x264.aac.uaflix_5346/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Паралель(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/parallel/parallel.2024.1080p.webdlrip.x264.aac.uaflix_5355/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",В розшуку(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/wanted.man.2024.1080p.webdlrip.x264.aac.uaflix_5354/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Оновлено(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/upgraded/upgraded.2024.1080p.webdlrip.x264.aac.uaflix_5353/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Спочивай із миром(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/rest.in.peace.2024.1080p.webdlrip.x264.aac.uaflix_4812/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Сльозотворець(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the_tearsmith__ua_4978/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Прекрасна гра(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/the_beautiful_game_ua_4873/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Придорожній заклад(2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/road.house.2024.1080p.webdlrip.x264.aac.uaflix_4742/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Мистецтво кохання (2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/art_of_love_ua_4641/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Ідеальні дні (2024)
+#GURALTV-DISABLED http://jk19ocmjeoyql3tj.ashdi.vip/content/stream/new/perfect.days.2023.1080p.web.uargb_121132/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Діва проти біди (2024)
+#GURALTV-DISABLED http://zetvideo.net/content/stream/films/damsel_ua_1_4531/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Хранителі лісу 2025
+#GURALTV-DISABLED https://jk19ocmjeoyql3tj.ashdi.vip/content/stream/new/woodwalkers.2024.ua.dub_164596/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Вчитель року 2005 Райан Рейнольдс
 https://calypso.tortuga.tw/content/stream/films/school.of.life.2005.bdremux.1080p.cine.mvo_104014/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Повертайся до мене 2000 Девід Духовни
 https://calypso.tortuga.tw/content/stream/films/return.to.me.2000.bdremux.1080p.amc.mvo_104134/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Нікчемний Я 4 2024 професійний дубльований
 https://calypso.tortuga.tw/content/stream/films/despicable.me.4.2024.bdremux.1080p.ledoyen.dub_102367/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Операція Фортуна Мистецтво перемагати 2023 Д Стетхем
-https://jk29ocmjeoyql3tj.ashdi.vip/content/stream/serials/operation_fortune._ruse_de_guerre_2023_bdrip_1080p_2xukr.eng_sub_eng_hurtom_91230/hls/1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Операція Фортуна Мистецтво перемагати 2023 Д Стетхем
+#GURALTV-DISABLED https://jk29ocmjeoyql3tj.ashdi.vip/content/stream/serials/operation_fortune._ruse_de_guerre_2023_bdrip_1080p_2xukr.eng_sub_eng_hurtom_91230/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Раптове Різдво 2024 Денні ДеВіто
 https://calypso.tortuga.tw/content/stream/films/a.sudden.case.of.christmas.2024.webdl.1080p.uaflix.dvo_106664/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Перед Різдвом 2020 Канада
 https://calypso.tortuga.tw/content/stream/films/too.close.for.christmas.2020.webdl.1080p.vodnerilo.mvo_105860/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Вгадай хто 2005
 https://calypso.tortuga.tw/content/stream/films/guess_who_2005_webdl_1080p_100046/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Манкімен 2024
-https://zetvideo.net:443/content/stream/films/monkey.man/monkey.man.2024.1080p.webdlrip.x264.aac.uaflix_5427/hls/./1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Лялькова анімація 2024
-https://zetvideo.net:443/content/stream/films/stopmotion.2023.1080p.webdlrip.x264.aac.uaflix_5318/hls/./1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Небезпечні води 2024
-https://zetvideo.net:443/content/stream/films/dangerous.waters.2023.1080p.webdlrip.x264.aac.uaflix_5327/hls/./1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Бунтівний місяць 2 2024
-https://zetvideo.net:443/content/stream/films/rebel_moon__part_two__the_scargiver__kopya_5338/hls/./1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Кривава права рука 2024
-https://zetvideo.net:443/content/stream/films/red.right.hand.2024.1080p.webdlrip.x264.aac.uaflix_5343/hls/./1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мандрівка 2024
-https://zetvideo.net:443/content/stream/films/a.journey/a.journey.2024.1080p.webdlrip.x264.aac.uaflix_5234/hls/./1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Прокляття Беґхет 2024
-https://zetvideo.net/content/stream/serials/baghead/s01/baghead.2023.1080p.webdlrip.x264.aac.uaflix_5060/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Звичайні Янголи 2024
-https://zetvideo.net:443/content/stream/films/ordinary.angels.2024.1080p.webdlrip.x264.aac.uaflix_4904/hls/./1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Культовий Убивця 2024
-https://zetvideo.net:443/content/stream/films/cult.killer.2024.1080p.webdlrip.x264.aac.uaflix_5061/hls/./1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Крадіжка 2024
-https://zetvideo.net:443/content/stream/films/stold/stold.2024.1080p.webdlrip.x264.aac.uaflix_5152/hls/./1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Плата за страх 2024
-https://zetvideo.net/content/stream/films/the_wages_of_fear__ua_4874/hls/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мисливці пустельних земель 2024
-https://zetvideo.net:443/content/stream/films/badland.hunters.2024.1080p.webdlrip.x264.aac.uaflix_4092/hls/./1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",ВСЕ ТВ
-https://iptv.org.ua/wp-content/uploads/2022/01/Moyo-slayd33-shou.mp4
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Манкімен 2024
+#GURALTV-DISABLED https://zetvideo.net:443/content/stream/films/monkey.man/monkey.man.2024.1080p.webdlrip.x264.aac.uaflix_5427/hls/./1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Лялькова анімація 2024
+#GURALTV-DISABLED https://zetvideo.net:443/content/stream/films/stopmotion.2023.1080p.webdlrip.x264.aac.uaflix_5318/hls/./1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Небезпечні води 2024
+#GURALTV-DISABLED https://zetvideo.net:443/content/stream/films/dangerous.waters.2023.1080p.webdlrip.x264.aac.uaflix_5327/hls/./1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Бунтівний місяць 2 2024
+#GURALTV-DISABLED https://zetvideo.net:443/content/stream/films/rebel_moon__part_two__the_scargiver__kopya_5338/hls/./1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Кривава права рука 2024
+#GURALTV-DISABLED https://zetvideo.net:443/content/stream/films/red.right.hand.2024.1080p.webdlrip.x264.aac.uaflix_5343/hls/./1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Мандрівка 2024
+#GURALTV-DISABLED https://zetvideo.net:443/content/stream/films/a.journey/a.journey.2024.1080p.webdlrip.x264.aac.uaflix_5234/hls/./1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Прокляття Беґхет 2024
+#GURALTV-DISABLED https://zetvideo.net/content/stream/serials/baghead/s01/baghead.2023.1080p.webdlrip.x264.aac.uaflix_5060/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Звичайні Янголи 2024
+#GURALTV-DISABLED https://zetvideo.net:443/content/stream/films/ordinary.angels.2024.1080p.webdlrip.x264.aac.uaflix_4904/hls/./1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Культовий Убивця 2024
+#GURALTV-DISABLED https://zetvideo.net:443/content/stream/films/cult.killer.2024.1080p.webdlrip.x264.aac.uaflix_5061/hls/./1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Крадіжка 2024
+#GURALTV-DISABLED https://zetvideo.net:443/content/stream/films/stold/stold.2024.1080p.webdlrip.x264.aac.uaflix_5152/hls/./1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Плата за страх 2024
+#GURALTV-DISABLED https://zetvideo.net/content/stream/films/the_wages_of_fear__ua_4874/hls/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",Мисливці пустельних земель 2024
+#GURALTV-DISABLED https://zetvideo.net:443/content/stream/films/badland.hunters.2024.1080p.webdlrip.x264.aac.uaflix_4092/hls/./1080/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-22",ВСЕ ТВ
+#GURALTV-DISABLED https://iptv.org.ua/wp-content/uploads/2022/01/Moyo-slayd33-shou.mp4
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Праведник 3 Остання глава
 https://calypso.tortuga.tw/content/stream/films/the_equalizer_3_2023_bdrip_1080p_92893/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Нещасний випадок 2 Пан Випадок Відпустка убивці/Скотт Едкінс/2022/UA
 https://calypso.tortuga.tw/content/stream/films/accident_man_hitmans_holiday_2022_webdl.1080p_99389/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju+ Comedy HD
-http://185.46.16.239:8000/VIP_Comedy
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju+ Megahit HD
-http://185.46.16.239:8000/VIP_Megahit
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju+ Premiere HD
-http://185.46.16.239:8000/VIP_Premiere
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Бровари Кіно TV
-https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Иллюзион+
-http://185.46.16.239:8000/Illyuzion+
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кино ТВ
-http://185.46.16.239:8000/Kino_TV
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Kino TV
-http://194.152.35.17/kino-tv/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",ЗОВ ТВ Black
-https://live20.bozztv.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/chunks.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Cinema
-http://194.152.35.17/cinema/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Смотрим 100% Любовь
-https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
-#EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",TvBoom-ViP
-https://kb.catcast.tv/content/49702/index.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 2
-https://lbgo.bozztv.com/07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 3
-https://lbgo.bozztv.com/07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 4
-https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 5
-https://lbgo.bozztv.com/07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 6
-https://lbgo.bozztv.com/07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 7
-https://lbgo.bozztv.com/07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 8
-https://lbgo.bozztv.com/07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 9
-https://lbgo.bozztv.com/07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 10
-https://lbgo.bozztv.com/07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 11
-https://lbgo.bozztv.com/07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 12
-https://lbgo.bozztv.com/07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 13
-https://lbgo.bozztv.com/07/ushba64/index.m3u8
-#EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кинозалы 14
-https://lbgo.bozztv.com/07/ushba65/index.m3u8
-#EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Che TV
-http://194.152.35.17/che/index.m3u8
-#EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",ТВ3
-http://194.152.35.17/tv-3/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",viju+ Comedy HD
+#GURALTV-DISABLED http://185.46.16.239:8000/VIP_Comedy
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",viju+ Megahit HD
+#GURALTV-DISABLED http://185.46.16.239:8000/VIP_Megahit
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",viju+ Premiere HD
+#GURALTV-DISABLED http://185.46.16.239:8000/VIP_Premiere
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Бровари Кіно TV
+#GURALTV-DISABLED https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Иллюзион+
+#GURALTV-DISABLED http://185.46.16.239:8000/Illyuzion+
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кино ТВ
+#GURALTV-DISABLED http://185.46.16.239:8000/Kino_TV
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Kino TV
+#GURALTV-DISABLED http://194.152.35.17/kino-tv/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",ЗОВ ТВ Black
+#GURALTV-DISABLED https://live20.bozztv.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/chunks.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Cinema
+#GURALTV-DISABLED http://194.152.35.17/cinema/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Смотрим 100% Любовь
+#GURALTV-DISABLED https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",TvBoom-ViP
+#GURALTV-DISABLED https://kb.catcast.tv/content/49702/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 2
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 3
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 4
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 5
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 6
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 7
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 8
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 9
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 10
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 11
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 12
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 13
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba64/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Кинозалы 14
+#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba65/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",Che TV
+#GURALTV-DISABLED http://194.152.35.17/che/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-22",ТВ3
+#GURALTV-DISABLED http://194.152.35.17/tv-3/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",M Золотая коллекция
 http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
 #EXTINF:-1 group-title="Інше" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",Zee Russia
@@ -2982,41 +2982,41 @@ http://185.249.173.133:3333/play/a07w/index.m3u8
 http://185.249.173.133:3333/play/a0c0/index.m3u8
 #EXTINF:-1 group-title="Інше" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",QAZSPORT HD
 http://185.249.173.133:3333/play/a03j/index.m3u8
-#EXTINF:0 tvg-id="elb4313" catchup="flussonic" catchup-days="3" tvg-name="VeleS 60 FPS" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/VELES_60FPS_normal.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS 60 FPS
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_60FPS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4308" catchup="flussonic" catchup-days="3" tvg-name="VeleS Premiere" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_premiere.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Premiere
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_PREMIERE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4310" catchup="flussonic" catchup-days="3" tvg-name="VeleS Movie Hits" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/Veles_Movies_Hits.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Movie Hits
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_MOVIE_HITS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4312" catchup="flussonic" catchup-days="3" tvg-name="VeleS Kids" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/Veles_Kids.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Kids
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_KIDS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4309" catchup="flussonic" catchup-days="3" tvg-name="VeleS Киноплёнка" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_kinoplenka_normal.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Киноплёнка
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_KINOPLENKA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4303" catchup="flussonic" catchup-days="3" tvg-name="VeleS СССР" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_sssr_normal.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS СССР
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_USSSR/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4306" catchup="flussonic" catchup-days="3" tvg-name="VeleS Киносерия" group-title="Серіали" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_kinoseries.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Киносерия
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_KINOSERIES/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4307" catchup="flussonic" catchup-days="3" tvg-name="VeleS Страшное" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_strashnoe.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Страшное
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_STRASHNOE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4311" catchup="flussonic" catchup-days="3" tvg-name="VeleS Магнитофон" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_magnitofon.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Магнитофон
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_MAGNITOFON/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4304" catchup="flussonic" catchup-days="3" tvg-name="VeleS Криминальный" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_criminal_normal.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Криминальный
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_CRIMINAL/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4315" catchup="flussonic" catchup-days="3" tvg-name="VeleS Комедия" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_comedy_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Комедия
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08936901/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4316" catchup="flussonic" catchup-days="3" tvg-name="VeleS Наше Кино" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_our_cinema_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Наше Кино
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936911/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4314" catchup="flussonic" catchup-days="3" tvg-name="VeleS С Новым годом!" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_newyear_normal.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS С Новым годом!
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08936906/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4319" catchup="flussonic" catchup-days="3" tvg-name="VeleS Семейный" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_family_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Семейный
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936909/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4318" catchup="flussonic" catchup-days="3" tvg-name="VeleS Триллер" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_triller_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Триллер
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/08936925/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4317" catchup="flussonic" catchup-days="3" tvg-name="VeleS Аниме" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_anime_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Аниме
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08936904/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4320" catchup="flussonic" catchup-days="3" tvg-name="VeleS Вестерн" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_vestern_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Вестерн
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936910/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4321" catchup="flussonic" catchup-days="3" tvg-name="VeleS Гоблин" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_goblin_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Гоблин
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936912/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb4305" catchup="flussonic" catchup-days="3" tvg-name="VeleS Dj Set" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_djset.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS",VeleS Dj Set
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_DJ_SET/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4313" catchup="flussonic" catchup-days="3" tvg-name="VeleS 60 FPS" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/VELES_60FPS_normal.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS 60 FPS
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_60FPS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4308" catchup="flussonic" catchup-days="3" tvg-name="VeleS Premiere" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_premiere.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Premiere
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_PREMIERE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4310" catchup="flussonic" catchup-days="3" tvg-name="VeleS Movie Hits" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/Veles_Movies_Hits.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Movie Hits
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_MOVIE_HITS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4312" catchup="flussonic" catchup-days="3" tvg-name="VeleS Kids" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/Veles_Kids.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Kids
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_KIDS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4309" catchup="flussonic" catchup-days="3" tvg-name="VeleS Киноплёнка" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_kinoplenka_normal.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Киноплёнка
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_KINOPLENKA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4303" catchup="flussonic" catchup-days="3" tvg-name="VeleS СССР" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_sssr_normal.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS СССР
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_USSSR/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4306" catchup="flussonic" catchup-days="3" tvg-name="VeleS Киносерия" group-title="Серіали" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_kinoseries.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Киносерия
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_KINOSERIES/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4307" catchup="flussonic" catchup-days="3" tvg-name="VeleS Страшное" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_strashnoe.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Страшное
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_STRASHNOE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4311" catchup="flussonic" catchup-days="3" tvg-name="VeleS Магнитофон" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_magnitofon.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Магнитофон
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_MAGNITOFON/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4304" catchup="flussonic" catchup-days="3" tvg-name="VeleS Криминальный" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_criminal_normal.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Криминальный
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_CRIMINAL/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4315" catchup="flussonic" catchup-days="3" tvg-name="VeleS Комедия" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_comedy_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Комедия
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08936901/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4316" catchup="flussonic" catchup-days="3" tvg-name="VeleS Наше Кино" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_our_cinema_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Наше Кино
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936911/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4314" catchup="flussonic" catchup-days="3" tvg-name="VeleS С Новым годом!" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_newyear_normal.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS С Новым годом!
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08936906/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4319" catchup="flussonic" catchup-days="3" tvg-name="VeleS Семейный" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_family_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Семейный
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936909/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4318" catchup="flussonic" catchup-days="3" tvg-name="VeleS Триллер" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_triller_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Триллер
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/08936925/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4317" catchup="flussonic" catchup-days="3" tvg-name="VeleS Аниме" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_anime_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Аниме
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08936904/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4320" catchup="flussonic" catchup-days="3" tvg-name="VeleS Вестерн" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_vestern_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Вестерн
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936910/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4321" catchup="flussonic" catchup-days="3" tvg-name="VeleS Гоблин" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_goblin_new.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Гоблин
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936912/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4305" catchup="flussonic" catchup-days="3" tvg-name="VeleS Dj Set" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_djset.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-22",VeleS Dj Set
+#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_DJ_SET/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
