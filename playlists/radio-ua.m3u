@@ -373,8 +373,8 @@ https://radio.dzvony.org.ua/
 http://176.67.8.31:8000/stream
 #EXTINF:-1 tvg-name="РАДІОПІХОТА" tvg-logo="https://pihota.fm/imgs/default-cover.png" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="a978a096-5b89-4212-a751-b825e50ee6c1",РАДІОПІХОТА
 https://online.pihota.fm/listen/radio/aac64
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Сфера-ФМ (Рівне)" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241021_191337666.jpg?alt=media&token=ac61d26b-80e0-4044-ade5-8e7f86bb69ed" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="d41500d4-87f6-46ef-a3e1-f43a32dde9dd" guraltv-auto-off="2026-12-22",Сфера-ФМ (Рівне)
-#GURALTV-DISABLED https://cdn-br2.live-tv.cloud/sferarvFM/64k/icecast.audio
+#EXTINF:-1 tvg-name="Сфера-ФМ (Рівне)" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241021_191337666.jpg?alt=media&token=ac61d26b-80e0-4044-ade5-8e7f86bb69ed" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="d41500d4-87f6-46ef-a3e1-f43a32dde9dd",Сфера-ФМ (Рівне)
+https://cdn-br2.live-tv.cloud/sferarvFM/64k/icecast.audio
 #EXTINF:-1 tvg-name="Люкс ФМ – Chill and Relax" tvg-logo="https://slukhay.com/uploads/2026/2/3/0fc2953e-4564-4e15-8368-4600ac738071.png" group-title="Релакс і лаунж" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="99a2654f-97ae-45d9-a5c9-60f1ba914192",Люкс ФМ – Chill and Relax
 https://lux.radio.tvstitch.com/chill-sd
 #EXTINF:-1 tvg-name="Українське радіо: Казки AAC" group-title="Дитячі" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="d2561d39-1eaf-4508-ba0b-4496b82a29da",Українське радіо: Казки AAC
@@ -407,8 +407,8 @@ https://www.myinstants.com/media/sounds/live-dy-chat-sound.mp3
 https://radio.dobreff.com/ukraine.mp3
 #EXTINF:-1 tvg-name="Jazz Radio" group-title="Джаз і блюз" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="7c78de8b-6e61-4df0-977a-9618c76e7b43",Jazz Radio
 https://online.radiojazz.ua/RadioJazz
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Сфера-ФМ" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240923_181121171.jpg?alt=media&token=2323172f-9633-412e-b3f7-57231503ed2c" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="5ba60a62-6886-4243-9e8e-71ace6b60df9" guraltv-auto-off="2026-12-22",Сфера-ФМ
-#GURALTV-DISABLED https://cdn-br2.live-tv.cloud/sferarvFM/320k/icecast.audio
+#EXTINF:-1 tvg-name="Сфера-ФМ" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240923_181121171.jpg?alt=media&token=2323172f-9633-412e-b3f7-57231503ed2c" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="5ba60a62-6886-4243-9e8e-71ace6b60df9",Сфера-ФМ
+https://cdn-br2.live-tv.cloud/sferarvFM/320k/icecast.audio
 #EXTINF:-1 tvg-name="ТІМ FM" tvg-logo="https://timfm.online/favicon.ico" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="d19a08a6-7439-4e88-ae90-2759f1f43e76",ТІМ FM
 https://tim-fm.tim.ua/mp3
 #EXTINF:-1 tvg-name="Українське Радіо: Казки" group-title="Дитячі" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="3ffce9a6-8adc-42df-92fa-ea14dd9bbe72",Українське Радіо: Казки
@@ -451,8 +451,8 @@ https://radio.dobreff.com/lounge.mp3
 https://radiofiorda.pl/stream/
 #EXTINF:-1 tvg-name="Радіо Лампа" tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D0%B0%D0%B4%D1%96%D0%BE+%D0%9B%D0%B0%D0%BC%D0%BF%D0%B0&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="265481c1-aa21-4fcb-8ed1-186356cb2906",Радіо Лампа
 https://cast.gossdhosting.com/listen/radio_lampa/radio.mp3
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Жидачів FM" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="12c25025-f962-48dc-b7af-714a3853a98b" guraltv-auto-off="2026-12-22",Жидачів FM
-#GURALTV-DISABLED https://complex.in.ua/zhudachiv
+#EXTINF:-1 tvg-name="Жидачів FM" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="12c25025-f962-48dc-b7af-714a3853a98b",Жидачів FM
+https://complex.in.ua/zhudachiv
 #EXTINF:-1 tvg-name="Worship" tvg-logo="https://dobreff.com/images/radio/favicon.svg" group-title="Релігійні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="94543b27-7148-4328-83d6-27927a452965",Worship
 https://radio.dobreff.com/worship.mp3
 #EXTINF:-1 tvg-name="Teren.fm" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="952bb6e5-61b6-48fd-98ee-bef77e96ea0b",Teren.fm
@@ -555,8 +555,8 @@ http://radio.ukr.radio:8000/ur2-mp3-m
 https://a1.asurahosting.com/listen/rukh/radio.mp3
 #EXTINF:-1 tvg-name="Стильне радіо Перець ФМ" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.urg.ua&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="d86a01e2-a175-4669-b0d0-7ee4ec3bbb66",Стильне радіо Перець ФМ
 https://radio.urg.ua/radio-stilnoe
-#EXTINF:-1 tvg-name="Умпако Радио" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fumpako.com&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e628d00f-1772-4bd3-9e06-9559b73ef00f",Умпако Радио
-https://umpako.com/stream
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Умпако Радио" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fumpako.com&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e628d00f-1772-4bd3-9e06-9559b73ef00f" guraltv-auto-off="2026-12-22",Умпако Радио
+#GURALTV-DISABLED https://umpako.com/stream
 #EXTINF:-1 tvg-name="SahajRadio" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="7e3f88b5-b1fb-4ef3-834b-9de705bbb677",SahajRadio
 https://sahaj.radio.fm/bhajans.mp3
 #EXTINF:-1 tvg-name="1000 HITS Spain" tvg-logo="https://ui-avatars.com/api/?name=1000+HITS+Spain&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="409f86f9-0034-4aa6-a9cd-88ce5f132473",1000 HITS Spain
