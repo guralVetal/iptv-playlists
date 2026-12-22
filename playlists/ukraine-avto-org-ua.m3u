@@ -35,8 +35,8 @@ http://cdn10.live-tv.od.ua:8081/izod/izod-abr/playlist.m3u8
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 group-title="Інше",МАСОН ТВ
 http://195.189.60.253/mason_tv_hd/video.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-auto-off="2026-12-21",Суспільне Миколаїв HD (T2)
-#GURALTV-DISABLED http://portal.ott.pink/C5UK_SyspilneMykolaiv/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
+#EXTINF:-1 group-title="Регіональні",Суспільне Миколаїв HD (T2)
+http://portal.ott.pink/C5UK_SyspilneMykolaiv/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
 #EXTINF:-1 group-title="Новини",5 Канал HD fas-tv*com
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
 #EXTINF:-1 group-title="Новини",Армія ТБ
@@ -168,8 +168,8 @@ https://vcdn.produck.company/out/ngrp:divisport_all/playlist.m3u8
 http://178.134.1.158:8081/eurosport/index.m3u8
 #EXTINF:-1 group-title="Спорт",X-Stream
 http://iptv.prosto.tv:7000/ch313/video.m3u8?secret=cledwwov
-#EXTINF:-1 group-title="Спорт",Real Madrid
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Спорт" guraltv-auto-off="2026-12-22",Real Madrid
+#GURALTV-DISABLED https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:-1 group-title="Дитячі",Піксель TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 #EXTINF:-1 group-title="Kino TV",Кролецип та хом'як темряви (2022)

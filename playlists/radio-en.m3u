@@ -353,8 +353,8 @@ http://croonerradio_franksinatra.ice.infomaniak.ch/croonerradio-franksinatra-mid
 https://media-ssl.musicradio.com/LBCNewsUK
 #EXTINF:-1 tvg-name="# 70s 80s 90s RdMix Network" group-title="Ретро" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="cf14b5ee-f03e-4468-8ce1-379f171fd8c4",# 70s 80s 90s RdMix Network
 https://cast1.torontocast.com:1830/stream
-#EXTINF:-1 tvg-name="DnB&EDM" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="e2f8a671-835a-4223-ad0f-33ac7aa9ed05",DnB&EDM
-https://edmdnb.com:448/radio/8000/radio.mp3
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="DnB&EDM" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="e2f8a671-835a-4223-ad0f-33ac7aa9ed05" guraltv-auto-off="2026-12-22",DnB&EDM
+#GURALTV-DISABLED https://edmdnb.com:448/radio/8000/radio.mp3
 #EXTINF:-1 tvg-name="100hitz Hot Hitz" tvg-logo="https://100hitz.com/favicon.ico" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="31830efa-2398-4289-b337-28d67cdc0b06",100hitz Hot Hitz
 http://pureplay.cdnstream1.com/6027_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NjY1OSwiaXNzIjoidGlzcnYifQ.qFjTFowI3sAHS4IFwRsz-zxLYbgTlfZFse1AtCH642s
 #EXTINF:-1 tvg-name="181.FM - Fusion Jazz" tvg-logo="http://www.181.fm/favicon.ico" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638bd5f-0601-11e8-ae97-52543be04c81",181.FM - Fusion Jazz
