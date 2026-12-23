@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 50,
-  "updatedAt": "2026-12-23T06:19:03Z",
+  "version": 51,
+  "updatedAt": "2026-12-23T07:38:03Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 38,
+      "version": 39,
       "enabled": true,
-      "sha256": "c311c886ad9537cf2d885ea3313baf68d0e781c90bd40d7d38fdbe2b77291a59",
+      "sha256": "357e762628d7866de97846a4c1703f210487421404a481708c6a4c06dc7167f2",
       "shortUrl": "https://is.gd/gtv_full_avto",
       "epgUrl": "https://iptvx.one/EPG"
     },
@@ -94,9 +94,9 @@
       "name": "fas-tv-kino-plus",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/fas-tv-kino-plus.m3u",
-      "version": 3,
+      "version": 4,
       "enabled": true,
-      "sha256": "dc0b967980b8989748ad0d91b060861cd594a9fb42bc20ef9b694135dbe86314",
+      "sha256": "43b064cc875bc786fa313f0a8e81b3fe19b60c2daff600970b267c557acb5693",
       "shortUrl": "https://is.gd/gtv_fas_tv_kino_plus"
     }
   ]

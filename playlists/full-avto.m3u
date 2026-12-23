@@ -1846,8 +1846,8 @@ http://185.249.173.133:3333/play/a0a9/index.m3u8
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Серіали" guraltv-src="4ac5bcaf9c4f",VIP Serial HD
 http://176.113.48.221:8986/68
-#EXTINF:-1 group-title="Загальні" tvg-id="1plus1" tvg-name="1+1 Марафон" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",1+1 Марафон
-http://138.201.201.47//playlist.php?id=1plus1
+#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1" tvg-name="1+1 Марафон" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",1+1 Марафон
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1-hd" tvg-name="1+1 Марафон HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",1+1 Марафон HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1-ukraina" tvg-name="1+1 Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",1+1 Україна
@@ -1860,8 +1860,8 @@ http://138.201.201.47//playlist.php?id=1plus1
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1_international_hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="2plus2" tvg-name="2+2" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",2+2
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=2plus2
-#EXTINF:-1 group-title="Розважальні" tvg-id="2plus2-hd" tvg-name="2+2 HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",2+2 HD
-http://138.201.201.47//playlist.php?id=2plus2-hd
+#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="2plus2-hd" tvg-name="2+2 HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",2+2 HD
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=2plus2-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="interplus" tvg-name="Iнтер+" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Iнтер+
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=interplus
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="interplus-hd" tvg-name="Інтер+ HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Інтер+ HD
@@ -1870,34 +1870,34 @@ http://138.201.201.47//playlist.php?id=2plus2-hd
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=tet
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="tet-hd" tvg-name="ТЕТ HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",ТЕТ HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=tet-hd
-#EXTINF:-1 group-title="Новини" tvg-id="mi-ukraina" tvg-name="Ми - Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Ми - Україна
-http://138.201.201.47//playlist.php?id=mi-ukraina
-#EXTINF:-1 group-title="Новини" tvg-id="konkurent_ua" tvg-name="Конкурент Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Конкурент Україна
-http://138.201.201.47//playlist.php?id=konkurent_ua
+#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="mi-ukraina" tvg-name="Ми - Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Ми - Україна
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=mi-ukraina
+#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="konkurent_ua" tvg-name="Конкурент Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Конкурент Україна
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=konkurent_ua
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="suspilne-tb" tvg-name="Перший HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Перший HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=suspilne-tb
 #GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="rada" tvg-name="Рада" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Рада
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=rada
-#EXTINF:-1 group-title="Загальні" tvg-id="inter" tvg-name="Iнтер" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Iнтер
-http://138.201.201.47//playlist.php?id=inter
+#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="inter" tvg-name="Iнтер" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Iнтер
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=inter
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="inter-hd" tvg-name="Iнтер HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Iнтер HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=inter-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="ntn" tvg-name="НТН" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",НТН
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ntn
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="ntn-hd" tvg-name="НТН HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",НТН HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ntn-hd
-#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-kiiv" tvg-name="Суспільне Київ" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Київ
-http://138.201.201.47//playlist.php?id=suspilne-kiiv
-#EXTINF:-1 group-title="Загальні" tvg-id="ua-kultura" tvg-name="Суспільне Культура" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Культура
-http://138.201.201.47//playlist.php?id=ua-kultura
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-kiiv" tvg-name="Суспільне Київ" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Київ
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=suspilne-kiiv
+#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="ua-kultura" tvg-name="Суспільне Культура" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Культура
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ua-kultura
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_kino" tvg-name="Viasat Kino" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_kino
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_action" tvg-name="Viasat Kino Action" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Action
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_action
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Comedy
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_comedy
-#EXTINF:-1 group-title="Фільми" tvg-id="viasat_world" tvg-name="Viasat Kino World" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino World
-http://138.201.201.47//playlist.php?id=viasat_world
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_world" tvg-name="Viasat Kino World" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino World
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_world
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="4ever-theater-hd" tvg-name="4ever Theater HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",4ever Theater HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=4ever-theater-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="4ever-drama-hd" tvg-name="4ever Drama HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",4ever Drama HD
@@ -1908,8 +1908,8 @@ http://138.201.201.47//playlist.php?id=viasat_world
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=kinosweet
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Наше улюблене кіно UA
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=nashe-ulyublene-kino-ua
-#EXTINF:-1 group-title="Фільми" tvg-id="enter-film" tvg-name="Enter-фільм" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм
-http://138.201.201.47//playlist.php?id=enter-film
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="enter-film" tvg-name="Enter-фільм" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=enter-film
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=enter-film-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Серіали" tvg-id="unian" tvg-name="УНІАН.Серіал" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",УНІАН.Серіал
@@ -1918,8 +1918,8 @@ http://138.201.201.47//playlist.php?id=enter-film
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=unian-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="mi-ukrainaplus" tvg-name="Ми - Україна+" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Ми - Україна+
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=mi-ukrainaplus
-#EXTINF:-1 group-title="Стиль життя" tvg-id="bigudi" tvg-name="Бігуді" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Бігуді
-http://138.201.201.47//playlist.php?id=bigudi
+#GURALTV-DISABLED #EXTINF:-1 group-title="Стиль життя" tvg-id="bigudi" tvg-name="Бігуді" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Бігуді
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=bigudi
 #GURALTV-DISABLED #EXTINF:-1 group-title="Стиль життя" tvg-id="bigudi-hd" tvg-name="Бігуді HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Бігуді HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=bigudi-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="sonce" tvg-name="Сонце" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Сонце
@@ -1942,18 +1942,18 @@ http://138.201.201.47//playlist.php?id=bigudi
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=kvartal_int
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="zoom" tvg-name="Zoom" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Zoom
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=zoom
-#EXTINF:-1 group-title="Розважальні" tvg-id="zoom-hd" tvg-name="Zoom HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Zoom HD
-http://138.201.201.47//playlist.php?id=zoom-hd
-#EXTINF:-1 group-title="Релігійні" tvg-id="svitlo-hd" tvg-name="Світло HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Світло HD
-http://138.201.201.47//playlist.php?id=svitlo-hd
-#EXTINF:-1 group-title="Пізнавальні" tvg-id="discovery-channel-hd" tvg-name="Discovery Channel HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Discovery Channel HD
-http://138.201.201.47//playlist.php?id=discovery-channel-hd
-#EXTINF:-1 group-title="Стиль життя" tvg-id="travelchannel" tvg-name="Travel Channel HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Travel Channel HD
-http://138.201.201.47//playlist.php?id=travelchannel
-#EXTINF:-1 group-title="Пізнавальні" tvg-id="mega-hd" tvg-name="Мега HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Мега HD
-http://138.201.201.47//playlist.php?id=mega-hd
-#EXTINF:-1 group-title="Хобі та відпочинок" tvg-id="ribalka-hd" tvg-name="Рибалка HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Рибалка HD
-http://138.201.201.47//playlist.php?id=ribalka-hd
+#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="zoom-hd" tvg-name="Zoom HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Zoom HD
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=zoom-hd
+#GURALTV-DISABLED #EXTINF:-1 group-title="Релігійні" tvg-id="svitlo-hd" tvg-name="Світло HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Світло HD
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=svitlo-hd
+#GURALTV-DISABLED #EXTINF:-1 group-title="Пізнавальні" tvg-id="discovery-channel-hd" tvg-name="Discovery Channel HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Discovery Channel HD
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=discovery-channel-hd
+#GURALTV-DISABLED #EXTINF:-1 group-title="Стиль життя" tvg-id="travelchannel" tvg-name="Travel Channel HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Travel Channel HD
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=travelchannel
+#GURALTV-DISABLED #EXTINF:-1 group-title="Пізнавальні" tvg-id="mega-hd" tvg-name="Мега HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Мега HD
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=mega-hd
+#GURALTV-DISABLED #EXTINF:-1 group-title="Хобі та відпочинок" tvg-id="ribalka-hd" tvg-name="Рибалка HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Рибалка HD
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ribalka-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="svit_plus" tvg-name="Світ+" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Світ+
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=svit_plus
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="continent-e" tvg-name="Континент E" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Континент E

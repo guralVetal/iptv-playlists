@@ -247,14 +247,14 @@ http://85.117.61.84/tv21/index.m3u8
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_action
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Comedy
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_comedy
-#EXTINF:-1 group-title="Фільми" tvg-id="viasat_world" tvg-name="Viasat Kino World" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Viasat Kino World
-http://138.201.201.47//playlist.php?id=viasat_world
-#EXTINF:-1 group-title="Фільми" tvg-id="4ever-theater-hd" tvg-name="4ever Theater HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",4ever Theater HD
-http://138.201.201.47//playlist.php?id=4ever-theater-hd
-#EXTINF:-1 group-title="Фільми" tvg-id="4ever-drama-hd" tvg-name="4ever Drama HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",4ever Drama HD
-http://138.201.201.47//playlist.php?id=4ever-drama-hd
-#EXTINF:-1 group-title="Фільми" tvg-id="4ever-cinema-hd" tvg-name="4ever Cinema HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",4ever Cinema HD
-http://138.201.201.47//playlist.php?id=4ever-cinema-hd
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_world" tvg-name="Viasat Kino World" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Viasat Kino World
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_world
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="4ever-theater-hd" tvg-name="4ever Theater HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",4ever Theater HD
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=4ever-theater-hd
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="4ever-drama-hd" tvg-name="4ever Drama HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",4ever Drama HD
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=4ever-drama-hd
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="4ever-cinema-hd" tvg-name="4ever Cinema HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",4ever Cinema HD
+#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=4ever-cinema-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="kinosweet" tvg-name="Kinosweet" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Kinosweet
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=kinosweet
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Наше улюблене кіно UA
