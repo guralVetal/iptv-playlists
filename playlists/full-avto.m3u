@@ -859,8 +859,6 @@ http://185.121.1.163:8083/Kineko/index.m3u8
 http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Хобі та відпочинок" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Tест-17-08",Ohota Rybalka
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Tест-17-08",Navo
-http://185.121.1.163:8083/Navo/index.m3u8
 #EXTINF:-1 group-title="Kino TV",ИНДИЙСКОЕ КИНО
 http://176.113.48.221:8986/85
 #EXTINF:-1 group-title="Хобі та відпочинок",АВТО ПЛЮС
@@ -1597,15 +1595,15 @@ http://194.213.121.1:4321/udp/228.0.3.225:1234
 http://194.213.121.1:4321/udp/228.0.3.238:1234
 #EXTINF:-1 group-title="Загальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",CTV HD
 http://194.213.121.1:4321/udp/228.0.3.239:1234
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",КІНОВУД
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",КІНОВУД
 http://194.213.121.1:4321/udp/228.2.0.230:1234
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",Kinosweet HD
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",Kinosweet HD
 http://194.213.121.1:4321/udp/228.0.1.22:1234
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",XIT TVOE KINO HD
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",XIT TVOE KINO HD
 http://194.213.121.1:4321/udp/228.0.3.173:1234
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",ACTION TVOE KINO HD
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",ACTION TVOE KINO HD
 http://194.213.121.1:4321/udp/228.0.3.174:1234
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",RELAX TVOE KINO HD
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",RELAX TVOE KINO HD
 http://194.213.121.1:4321/udp/228.0.3.175:1234
 #EXTINF:-1 group-title="Регіональні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",СK 1
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
@@ -1617,29 +1615,29 @@ https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 #EXTINF:-1 group-title="Стиль життя" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",Stingray Naturescape
 https://stream.ads.ottera.tv/cl/240211cn4j7g65sur7fq378vpg/1920x1080_5711200_3_f.m3u8
-#EXTINF:-1 tvg-id="FilmBox + ONE" group-title="Фільми" tvg-logo="https://icon.uspeh.my/icon/FilmBox_ONE.png" catchup-days="0" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",FilmBox + ONE
+#EXTINF:-1 tvg-id="FilmBox + ONE" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/FilmBox_ONE.png" catchup-days="0" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",FilmBox + ONE
 https://live.uspeh.my/8938/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-id="BCU Russian HDR" group-title="Фільми" tvg-logo="https://icon.uspeh.my/icon/BCU%20Cosmo%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8480/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",BCU Russian HDR
+#EXTINF:-1 tvg-id="BCU Russian HDR" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/BCU%20Cosmo%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8480/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",BCU Russian HDR
 https://live.uspeh.my/8480/video.m3u8?token=CnzFfhGywnYLtwQr
-#EXTINF:-1 tvg-id="BCU Russia 90s HD" group-title="Фільми" tvg-logo="https://icon.uspeh.my/icon/BCU%20Russia%2090s%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8980/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",BCU Russia 90s HD
+#EXTINF:-1 tvg-id="BCU Russia 90s HD" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/BCU%20Russia%2090s%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8980/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",BCU Russia 90s HD
 https://live.uspeh.my/8980/video.m3u8?token=CnzFfhGywnYLtwQr
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",Блокбастер HD
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f",Блокбастер HD
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/blokbaster_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",Дом кино премиум
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f",Дом кино премиум
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/dom_kino_premium/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",Мужское кино
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f",Мужское кино
 http://176.113.48.221:8986/136
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",Kinojam 2
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f",Kinojam 2
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/kinojam2/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",magic vhs
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f",magic vhs
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/magic_vhs/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",Мосфильм. Золотая коллекция
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f",Мосфильм. Золотая коллекция
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/mosfilm/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",Кинопоказ HD
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f",Кинопоказ HD
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/nash_kinopokaz_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",Star cinema
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",Star cinema
 http://185.249.173.133:3333/play/a0a9/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f",Советская Киноклассика
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f",Советская Киноклассика
 #GURALTV-DISABLED http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Серіали" guraltv-src="4ac5bcaf9c4f",VIP Serial HD
 http://176.113.48.221:8986/68
@@ -1687,27 +1685,27 @@ http://176.113.48.221:8986/68
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=suspilne-kiiv
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="ua-kultura" tvg-name="Суспільне Культура" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Культура
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ua-kultura
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_kino" tvg-name="Viasat Kino" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_kino" tvg-name="Viasat Kino" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_kino
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_action" tvg-name="Viasat Kino Action" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Action
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_action" tvg-name="Viasat Kino Action" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Action
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_action
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Comedy
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Comedy
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_comedy
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="viasat_world" tvg-name="Viasat Kino World" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino World
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_world" tvg-name="Viasat Kino World" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino World
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_world
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="4ever-theater-hd" tvg-name="4ever Theater HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",4ever Theater HD
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="4ever-theater-hd" tvg-name="4ever Theater HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",4ever Theater HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=4ever-theater-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="4ever-drama-hd" tvg-name="4ever Drama HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",4ever Drama HD
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="4ever-drama-hd" tvg-name="4ever Drama HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",4ever Drama HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=4ever-drama-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="4ever-cinema-hd" tvg-name="4ever Cinema HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",4ever Cinema HD
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="4ever-cinema-hd" tvg-name="4ever Cinema HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",4ever Cinema HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=4ever-cinema-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="kinosweet" tvg-name="Kinosweet" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Kinosweet
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="kinosweet" tvg-name="Kinosweet" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Kinosweet
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=kinosweet
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Наше улюблене кіно UA
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Наше улюблене кіно UA
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=nashe-ulyublene-kino-ua
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="enter-film" tvg-name="Enter-фільм" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="enter-film" tvg-name="Enter-фільм" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=enter-film
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм HD
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=enter-film-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Серіали" tvg-id="unian" tvg-name="УНІАН.Серіал" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",УНІАН.Серіал
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=unian
@@ -2031,25 +2029,25 @@ http://ashdi.vip/video30/1/films/find_me_falling_2024_webdl_1080p_ukr_eng_hurtom
 #GURALTV-DISABLED https://calypso.tortuga.tw/content/stream/films/the_equalizer_3_2023_bdrip_1080p_92893/hls/1080/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Нещасний випадок 2 Пан Випадок Відпустка убивці/Скотт Едкінс/2022/UA
 #GURALTV-DISABLED https://calypso.tortuga.tw/content/stream/films/accident_man_hitmans_holiday_2022_webdl.1080p_99389/hls/1080/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju+ Comedy HD
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju+ Comedy HD
 #GURALTV-DISABLED http://185.46.16.239:8000/VIP_Comedy
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju+ Megahit HD
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju+ Megahit HD
 #GURALTV-DISABLED http://185.46.16.239:8000/VIP_Megahit
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju+ Premiere HD
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju+ Premiere HD
 #GURALTV-DISABLED http://185.46.16.239:8000/VIP_Premiere
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Бровари Кіно TV
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Бровари Кіно TV
 #GURALTV-DISABLED https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Иллюзион+
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Иллюзион+
 #GURALTV-DISABLED http://185.46.16.239:8000/Illyuzion+
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кино ТВ
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Кино ТВ
 #GURALTV-DISABLED http://185.46.16.239:8000/Kino_TV
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Kino TV
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Kino TV
 #GURALTV-DISABLED http://194.152.35.17/kino-tv/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",ЗОВ ТВ Black
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",ЗОВ ТВ Black
 #GURALTV-DISABLED https://live20.bozztv.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/chunks.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Cinema
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Cinema
 #GURALTV-DISABLED http://194.152.35.17/cinema/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Смотрим 100% Любовь
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Смотрим 100% Любовь
 #GURALTV-DISABLED https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",TvBoom-ViP
 #GURALTV-DISABLED https://kb.catcast.tv/content/49702/index.m3u8
@@ -2057,19 +2055,19 @@ http://ashdi.vip/video30/1/films/find_me_falling_2024_webdl_1080p_ukr_eng_hurtom
 #GURALTV-DISABLED http://194.152.35.17/che/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",ТВ3
 #GURALTV-DISABLED http://194.152.35.17/tv-3/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",M Золотая коллекция
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",M Золотая коллекция
 http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
 #EXTINF:-1 group-title="Інше" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",Zee Russia
 http://185.249.173.133:3333/play/a08y/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",FilmBox
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",FilmBox
 http://185.249.173.133:3333/play/a08s/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",viju TV1000 р
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",viju TV1000 р
 http://185.249.173.133:3333/play/a0b0/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",Кино 24
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",Кино 24
 http://185.249.173.133:3333/play/a09p/index.m3u8
 #EXTINF:-1 group-title="Інше" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",НСТВ
 http://185.249.173.133:3333/play/a09r/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",viju+ Planet
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",viju+ Planet
 http://185.249.173.133:3333/play/a07b/index.m3u8
 #EXTINF:-1 group-title="Пізнавальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",viju Explore
 http://185.249.173.133:3333/play/a0b3/index.m3u8

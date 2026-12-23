@@ -63,5 +63,3 @@ http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #GURALTV-DISABLED https://live.uspeh.my/9226/video.m3u8?token=L63kuWtcoB6mpHg2
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="viju History HD" group-title="Пізнавальні" tvg-logo="https://icon.uspeh.my/icon/Viju%20History%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8086/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14" guraltv-src="292f9d5dea3e" guraltv-src-group="Познавательные",viju History HD
 #GURALTV-DISABLED https://live.uspeh.my/8086/video.m3u8?token=L63kuWtcoB6mpHg2
-#EXTINF:-1 group-title="Фільми" guraltv-src="292f9d5dea3e" guraltv-src-group="Tест-17-08",Navo
-http://185.121.1.163:8083/Navo/index.m3u8
