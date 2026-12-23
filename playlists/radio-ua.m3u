@@ -113,8 +113,6 @@ http://195.95.206.13:8000/RadioROKS
 https://cast.fex.net/djfm_x
 #EXTINF:-1 tvg-name="FM Disco Melody" group-title="Танцювальна та електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="70f82553-eb32-463e-9bd9-a17331a89177",FM Disco Melody
 https://online.melodiafm.ua/MelodiaFM_Disco
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Holos.FM" tvg-logo="http://holos.fm/webplayer/img/coverart.png" group-title="Кантрі та фолк" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="0c3270e5-2990-4fb3-9dc2-12cfb65b13ab" guraltv-auto-off="2026-12-21",Holos.FM
-#GURALTV-DISABLED http://holos.fm:8000/holos
 #EXTINF:-1 tvg-name="Hromadske Radio" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/c/cd/Hromadsjke_radio_logo.png/798px-Hromadsjke_radio_logo.png" group-title="Новини та розмовні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="4d053715-e515-4116-b14e-410c27dee72a",Hromadske Radio
 http://91.218.212.67:8000/stream
 #EXTINF:-1 tvg-name="Zakarpattya FM 101.9" tvg-logo="http://zakarpattyafm.com.ua/wp-content/themes/zakfm/ico.png" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="0fc4a565-7909-11ea-8a3b-52543be04c81",Zakarpattya FM 101.9
@@ -205,12 +203,8 @@ https://cast.brg.ua/powerfm_main_public_mp3_hq
 https://radio.mfm.ua/online128
 #EXTINF:-1 tvg-name="Yantarne FM" tvg-logo="https://yantarne.fm/img/main/favicon.webp" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="007a6934-18bc-4b23-8b21-54db0e9cc98a",Yantarne FM
 https://complex.in.ua/yantarne
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Radio Shanson" group-title="Ретро" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e2e83370-1d1b-4cb9-a9ef-168a50b5c900" guraltv-auto-off="2026-12-22",Radio Shanson
-#GURALTV-DISABLED https://cast.brg.ua/newshanson_main_public_mp3_hq
 #EXTINF:-1 tvg-name="Світле Радіо Еммануїл" tvg-logo="https://svitle.org/images/favicon/mstile-70x70.png" group-title="Релігійні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="35816aca-368d-4993-9b4f-d02dce9248ef",Світле Радіо Еммануїл
 http://online.svitle.org:6728/fm
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Trans World Radio Ukraine" tvg-logo="https://radio.eclipse-streaming.co.za/static/uploads/transworldradioukraine/album_art.1708590525.jpg" group-title="Релігійні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="ff2ab1e0-e007-4f48-aeb0-396c3d177717" guraltv-auto-off="2026-12-18",Trans World Radio Ukraine
-#GURALTV-DISABLED https://radio.eclipse-streaming.co.za/listen/transworldradioukraine/radio.mp3
 #EXTINF:-1 tvg-name="Явір ФМ" tvg-logo="https://yavir.fm/assets/images/logon.png" group-title="Регіональні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="4a1c7503-b670-4e20-ae86-2e0db9ab8b0b",Явір ФМ
 https://complex.in.ua/Yavir
 #EXTINF:-1 tvg-name="Фреш FM (Стрий, 104.8 FM)" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e36b7879-26f1-418c-8c48-76f50476e9e5",Фреш FM (Стрий, 104.8 FM)
@@ -235,8 +229,6 @@ http://stream.zeno.fm/71ntub27u18uv
 http://193.169.80.7:8001/efir
 #EXTINF:-1 tvg-name="Polskie Radio dla Ukrainy/Польське Радіо для України" group-title="Новини та розмовні" tvg-language="Ukrainian" tvg-country="PL" radio="true" rb-uuid="8ce88be3-e637-4247-8119-ea4f9aac8234",Polskie Radio dla Ukrainy/Польське Радіо для України
 https://stream85.polskieradio.pl/radio_ukraina/ukraina.stream/playlist.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="DJFM DANCE" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241110_104536688.jpg?alt=media&token=283f1a5c-c8df-4193-9771-9c85a3e09078" group-title="Танцювальна та електронна" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="44a503e9-9663-4cbd-b4d2-6c1cd6bdf4b7" guraltv-auto-off="2026-12-22",DJFM DANCE
-#GURALTV-DISABLED https://cast.brg.ua/djfmdance_main_public_mp3_hq
 #EXTINF:-1 tvg-name="Liqui Radio" tvg-logo="https://liquiradio.com/assets/images/logo-liqui-radio-60x60.png" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="ee24220c-e0db-4133-bbfb-05a5f186c8ef",Liqui Radio
 http://stream.zeno.fm/ug59eq099yzuv
 #EXTINF:-1 tvg-name="Tik Tok Hits" tvg-logo="https://telegram.org/img/apple-touch-icon.png" group-title="Рок" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e96961c3-24dd-42ac-9cd2-52e7dd35fa4b",Tik Tok Hits
@@ -365,8 +357,6 @@ https://stream.ntktv.ua/syaivo.mp3
 https://radio.kyivstar.ua/stream/worldchart/master.m3u8
 #EXTINF:-1 tvg-name="Голос Мира" tvg-logo="https://golosmira.com/favicon.ico" group-title="Релігійні" tvg-language="Ukrainian" tvg-country="US" radio="true" rb-uuid="4ff73d54-6775-49b6-a804-8548f19dbc78",Голос Мира
 http://sv5.golosmira.com/radio/8020/rgm.mp3
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Бізнес Радіо" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="5538ea54-668e-480b-a4d1-5992732f8d6a" guraltv-auto-off="2026-12-22",Бізнес Радіо
-#GURALTV-DISABLED https://cast.brg.ua/businessradio_main_public_mp3_hq
 #EXTINF:-1 tvg-name="Радіо Дзвони" group-title="Релігійні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="cc45c968-e9b9-4597-8ffb-1629ff6abc3c",Радіо Дзвони
 https://radio.dzvony.org.ua/
 #EXTINF:-1 tvg-name="Радіо Магніт" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250105_091806626.jpg?alt=media&token=134cca09-3fb9-42ec-b4df-7a77757f51f8" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="81c9a275-e0c1-4faa-bdb9-cd3d548c5a22",Радіо Магніт
@@ -555,8 +545,6 @@ http://radio.ukr.radio:8000/ur2-mp3-m
 https://a1.asurahosting.com/listen/rukh/radio.mp3
 #EXTINF:-1 tvg-name="Стильне радіо Перець ФМ" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.urg.ua&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="d86a01e2-a175-4669-b0d0-7ee4ec3bbb66",Стильне радіо Перець ФМ
 https://radio.urg.ua/radio-stilnoe
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Умпако Радио" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fumpako.com&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e628d00f-1772-4bd3-9e06-9559b73ef00f" guraltv-auto-off="2026-12-23",Умпако Радио
-#GURALTV-DISABLED https://umpako.com/stream
 #EXTINF:-1 tvg-name="SahajRadio" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="7e3f88b5-b1fb-4ef3-834b-9de705bbb677",SahajRadio
 https://sahaj.radio.fm/bhajans.mp3
 #EXTINF:-1 tvg-name="1000 HITS Spain" tvg-logo="https://ui-avatars.com/api/?name=1000+HITS+Spain&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="409f86f9-0034-4aa6-a9cd-88ce5f132473",1000 HITS Spain

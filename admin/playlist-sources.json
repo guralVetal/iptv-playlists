@@ -141,6 +141,35 @@
     "url": "https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-full.m3u",
     "user": "admin"
   },
+  "iptv-org-github-io-movies": {
+    "kind": "url",
+    "knownGroups": [
+      "Movies",
+      "Movies;Series",
+      "Entertainment;General;Movies;Music",
+      "Movies;Religious",
+      "Comedy;Family;Movies",
+      "Culture;Documentary;Entertainment;General;Movies;Music",
+      "Culture;Entertainment;Movies;Music",
+      "Classic;Movies",
+      "Movies;News",
+      "Animation;Movies",
+      "Entertainment;Movies",
+      "Kids;Movies",
+      "Movies;Shop",
+      "Family;General;Movies",
+      "Movies;Music",
+      "Comedy;Movies",
+      "Entertainment;Movies;Series",
+      "Classic;Comedy;Movies",
+      "Comedy;Movies;Series",
+      "Comedy;Movies;Series;Sports",
+      "Family;Movies"
+    ],
+    "lastImportAt": "2026-12-23T08:07:56.163Z",
+    "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+    "user": "admin"
+  },
   "radio-en": {
     "kind": "radio-browser",
     "knownGroups": [

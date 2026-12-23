@@ -15,8 +15,6 @@ http://portal.ott.pink/C5UK_1plus1SD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78
 http://portal.ott.pink/C5UK_1plus1SD/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
 #EXTINF:-1 group-title="Загальні" guraltv-src="ee9f179cb0a2",NTN
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
-#GURALTV-DISABLED #EXTINF:0 tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml" tvg-name="FILM TV HD" tvg-logo="http://filmtvgroup.site/uploads/channel/FILMTVHD.png" group-title="Kino TV" guraltv-auto-off="2026-12-21" guraltv-src="ee9f179cb0a2",FILM TV HD
-#GURALTV-DISABLED https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:-1 group-title="Серіали" guraltv-src="ee9f179cb0a2",Epic Drama HD
 http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2",D1
@@ -35,8 +33,6 @@ http://cdn10.live-tv.od.ua:8081/izod/izod-abr/playlist.m3u8
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 group-title="Інше" guraltv-src="ee9f179cb0a2",МАСОН ТВ
 http://195.189.60.253/mason_tv_hd/video.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-auto-off="2026-12-23",Суспільне Миколаїв HD (T2)
-#GURALTV-DISABLED http://portal.ott.pink/C5UK_SyspilneMykolaiv/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
 #EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2",5 Канал HD fas-tv*com
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
 #EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2",Армія ТБ
@@ -61,10 +57,6 @@ https://api-tv.ipnet.ua/api/v1/manifest/1312714970.m3u8
 http://portal.ott.pink/C5UK_RadaHD/index.m3u8?token=B0B73593320445A22451378DF37B3E76
 #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2",НТК Коломия
 https://stream.ntktv.ua/s/ntk/ntk.m3u8?cur=tva.org.ua&key=3i277
-#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-auto-off="2026-12-23",ТВА tva*org-ua
-#GURALTV-DISABLED http://hls.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-auto-off="2026-12-23",ТВА tva*in-ua
-#GURALTV-DISABLED http://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2",33 канал
 https://33news.org/33chanel/live/chunklist_w1484176056.m3u8
 #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2",33 канал (Хмельницький)
@@ -168,8 +160,6 @@ https://vcdn.produck.company/out/ngrp:divisport_all/playlist.m3u8
 http://178.134.1.158:8081/eurosport/index.m3u8
 #EXTINF:-1 group-title="Спорт" guraltv-src="ee9f179cb0a2" guraltv-src-group="SPORT 🏆",X-Stream
 http://iptv.prosto.tv:7000/ch313/video.m3u8?secret=cledwwov
-#GURALTV-DISABLED #EXTINF:-1 group-title="Спорт" guraltv-auto-off="2026-12-22" guraltv-src="ee9f179cb0a2" guraltv-src-group="SPORT 🏆",Real Madrid
-#GURALTV-DISABLED https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:-1 group-title="Дитячі" guraltv-src="ee9f179cb0a2" guraltv-src-group="ДІТИ",Піксель TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 #EXTINF:-1 group-title="Kino TV" guraltv-src="ee9f179cb0a2" guraltv-src-group="ДІТИ",Кролецип та хом'як темряви (2022)
@@ -248,9 +238,6 @@ https://ext.cdn.nashnet.tv/228.0.0.49/index.m3u8
 #EXTINF:-1 group-title="Стиль життя" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Lale HD
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" guraltv-auto-off="2026-12-18" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Obozrevatel TV HD
-#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
-#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.148/index.m3u8
 #EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Megogo live HD
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8

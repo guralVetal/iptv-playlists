@@ -41,5 +41,3 @@ https://online-news.radioplayer.ua/RadioNews
 https://online-radio.nv.ua/radionv.mp3
 #EXTINF:-1 tvg-name="Радіо Сокаль (Sokal FM)" tvg-logo="https://sokalfm.com/wp-content/uploads/2022/06/cropped-logo.png" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true",Радіо Сокаль (Sokal FM)
 http://online.sokal.lviv.ua:8000/sokalfm96.mp3
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="Нео Радіо Шептицький 100.5 FM" tvg-logo="https://images.zeno.fm/t130biLvSN_tbA4myw6iD3Z9Y11PkRuP44ttBWDDQs4/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMjBiMzE3MDgtZDFlMS00YmE1LWJiNjctY2ViMmI0N2JkODdiL2ltYWdlLz91PTE3MzM5MjcxMzQwMDA" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" guraltv-auto-off="2026-12-18",Нео Радіо Шептицький 100.5 FM
-#GURALTV-DISABLED https://radio.groza.ua:8443/neoradio

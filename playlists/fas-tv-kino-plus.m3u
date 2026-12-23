@@ -9,8 +9,6 @@ http://93.170.254.17/Kinomiks/index.m3u8
 #GURALTV-DISABLED http://185.46.16.239:8000/VIP_Premiere
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",viju TV1000 action
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
-#GURALTV-DISABLED #EXTINF:0 tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml" tvg-name="FILM TV HD" group-title="Фільми" tvg-logo="http://filmtvgroup.site/uploads/channel/FILMTVHD.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",FILM TV HD
-#GURALTV-DISABLED https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Бровари Кіно TV
 #GURALTV-DISABLED https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Hollywood
@@ -39,40 +37,12 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",NST
 http://178.134.1.158:8081/nst/index.m3u8?token=tva.in.ua
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 2
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 3
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 4
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 5
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 6
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 7
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 8
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 9
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 10
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 11
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 12
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 13
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba64/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Кинозалы 14
-#GURALTV-DISABLED https://lbgo.bozztv.com/07/ushba65/index.m3u8
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",TNT
 https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",СТС
 http://5.188.221.43:8080/play/sts
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",СТС 720x576
 http://31.131.141.195:8000/play/2030/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",STS
-#GURALTV-DISABLED http://185.46.16.239:8000/STS
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Домашний
 http://5.188.221.43:8080/play/domashniy
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Домашний 720x576
@@ -91,8 +61,6 @@ http://5.188.221.43:8080/play/Pyatnica
 http://31.131.141.195:8000/play/2060/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",M Золотая коллекция
 http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
-#GURALTV-DISABLED #EXTINF:-1 group-title="Іноземні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-23",Бел 3 HD
-#GURALTV-DISABLED https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
 #EXTINF:-1 group-title="Загальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Україна 🇺🇦",1+1 International
 https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
 #EXTINF:-1 group-title="Загальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Україна 🇺🇦",1+1 UA
@@ -139,34 +107,6 @@ http://195.189.60.253/zakon_tv_hd/video.m3u8
 http://195.189.60.253/mason_tv_hd/video.m3u8
 #EXTINF:-1 group-title="Новини" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Україна 🇺🇦",МИ+ УКРАЇНА HD
 https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Bollywood HD
-#GURALTV-DISABLED http://176.118.197.101/Bollywood_HD/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Дом Кино
-#GURALTV-DISABLED http://176.118.197.101/Dom_kino/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Інше" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",НСТ
-#GURALTV-DISABLED http://176.118.197.101/HCT/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Кинокомедия
-#GURALTV-DISABLED http://176.118.197.101/Kinokomediya/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Киномикс
-#GURALTV-DISABLED http://176.118.197.101/Kinomix/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Родное кино
-#GURALTV-DISABLED http://176.118.197.101/RodnoeKino/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Кинопоказ
-#GURALTV-DISABLED http://176.118.197.101/Kinopokaz/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Серіали" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Киносерия
-#GURALTV-DISABLED http://176.118.197.101/Kinoseria/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Комедия
-#GURALTV-DISABLED http://176.118.197.101/Komediya/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Любимое кино
-#GURALTV-DISABLED http://176.118.197.101/LubimoeKino/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Серіали" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Мир сериала
-#GURALTV-DISABLED http://176.118.197.101/MirSeriala/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Дитячі" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",2x2
-#GURALTV-DISABLED http://176.118.197.101/2x2/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Інше" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Ностальгия
-#GURALTV-DISABLED http://176.118.197.101/Nostalgiya/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Internet42 LLC" guraltv-auto-off="2026-12-23",Ретро
-#GURALTV-DISABLED http://176.118.197.101/Retro/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Tест-17-08",Kinoman
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Tест-17-08",Kinomiks
@@ -275,63 +215,3 @@ http://85.117.61.84/tv21/index.m3u8
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=k2
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="k2-hd" tvg-name="К2 HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",К2 HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=k2-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",Detective Jam
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/p-cqWk86rLVF17B2.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",FamilyJam
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/NXV3lf360dKhkUN1.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",Про любовь
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/puwUgL7zA2qxHdNU.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Інше" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",Криминальное
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/gI1vV_BlyDNHvLpO.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",Премиальное HD
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/_TE3bAx9C49A4J32.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Інше" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",Horror TV
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/1WENY5W45hRQ8t6X.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",Наш кинопоказ
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/74DrOlHo82iXjIqI.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",Viju TV1000 Новелла HD
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/hWqzf4W6XfDIWdcW.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",Scream
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/TDIgMZzXZbspS6cw.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",Viasat Kino Comedy
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/h52MYt-8srKfJFwa.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="Antenna TV" guraltv-auto-off="2026-12-23",Trash
-#GURALTV-DISABLED https://fr-01.smotret-televizor.sbs/live/VbRatVsGlwOWFf1c.m3u8
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4313" catchup="flussonic" catchup-days="3" tvg-name="VeleS 60 FPS" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/VELES_60FPS_normal.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS 60 FPS
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_60FPS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4308" catchup="flussonic" catchup-days="3" tvg-name="VeleS Premiere" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_premiere.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Premiere
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_PREMIERE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4310" catchup="flussonic" catchup-days="3" tvg-name="VeleS Movie Hits" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/Veles_Movies_Hits.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Movie Hits
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_MOVIE_HITS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4312" catchup="flussonic" catchup-days="3" tvg-name="VeleS Kids" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/Veles_Kids.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Kids
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_KIDS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4309" catchup="flussonic" catchup-days="3" tvg-name="VeleS Киноплёнка" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_kinoplenka_normal.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Киноплёнка
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_KINOPLENKA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4303" catchup="flussonic" catchup-days="3" tvg-name="VeleS СССР" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_sssr_normal.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS СССР
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_USSSR/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4306" catchup="flussonic" catchup-days="3" tvg-name="VeleS Киносерия" group-title="Серіали" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_kinoseries.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Киносерия
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_KINOSERIES/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4307" catchup="flussonic" catchup-days="3" tvg-name="VeleS Страшное" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_strashnoe.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Страшное
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_STRASHNOE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4311" catchup="flussonic" catchup-days="3" tvg-name="VeleS Магнитофон" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_magnitofon.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Магнитофон
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_MAGNITOFON/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4304" catchup="flussonic" catchup-days="3" tvg-name="VeleS Криминальный" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_criminal_normal.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Криминальный
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_CRIMINAL/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4315" catchup="flussonic" catchup-days="3" tvg-name="VeleS Комедия" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_comedy_new.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Комедия
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08936901/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4316" catchup="flussonic" catchup-days="3" tvg-name="VeleS Наше Кино" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_our_cinema_new.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Наше Кино
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936911/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4314" catchup="flussonic" catchup-days="3" tvg-name="VeleS С Новым годом!" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_newyear_normal.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS С Новым годом!
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08936906/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4319" catchup="flussonic" catchup-days="3" tvg-name="VeleS Семейный" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_family_new.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Семейный
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936909/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4318" catchup="flussonic" catchup-days="3" tvg-name="VeleS Триллер" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_triller_new.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Триллер
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/08936925/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4317" catchup="flussonic" catchup-days="3" tvg-name="VeleS Аниме" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_anime_new.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Аниме
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08936904/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4320" catchup="flussonic" catchup-days="3" tvg-name="VeleS Вестерн" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_vestern_new.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Вестерн
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936910/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4321" catchup="flussonic" catchup-days="3" tvg-name="VeleS Гоблин" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_goblin_new.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Гоблин
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08936912/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#GURALTV-DISABLED #EXTINF:0 tvg-id="elb4305" catchup="flussonic" catchup-days="3" tvg-name="VeleS Dj Set" group-title="Фільми" tvg-logo="http://img.velestore.su/img/logos/kinoInt/veles/veles_djset.png" guraltv-src="4ac84dd7b6a3" guraltv-src-group="VeleS" guraltv-auto-off="2026-12-23",VeleS Dj Set
-#GURALTV-DISABLED http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/VELES_DJ_SET/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
