@@ -197,10 +197,10 @@ http://85.117.61.84/tv21/index.m3u8
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=4ever-cinema-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="kinosweet" tvg-name="Kinosweet" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Kinosweet
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=kinosweet
-#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Наше улюблене кіно UA
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=nashe-ulyublene-kino-ua
-#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="enter-film" tvg-name="Enter-фільм" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Enter-фільм
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=enter-film
+#EXTINF:-1 group-title="Kino TV" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Наше улюблене кіно UA
+http://138.201.201.47//playlist.php?id=nashe-ulyublene-kino-ua
+#EXTINF:-1 group-title="Kino TV" tvg-id="enter-film" tvg-name="Enter-фільм" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Enter-фільм
+http://138.201.201.47//playlist.php?id=enter-film
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Enter-фільм HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=enter-film-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Серіали" tvg-id="unian" tvg-name="УНІАН.Серіал" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",УНІАН.Серіал
