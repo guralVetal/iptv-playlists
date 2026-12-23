@@ -555,8 +555,8 @@ http://radio.ukr.radio:8000/ur2-mp3-m
 https://a1.asurahosting.com/listen/rukh/radio.mp3
 #EXTINF:-1 tvg-name="Стильне радіо Перець ФМ" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.urg.ua&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="d86a01e2-a175-4669-b0d0-7ee4ec3bbb66",Стильне радіо Перець ФМ
 https://radio.urg.ua/radio-stilnoe
-#EXTINF:-1 tvg-name="Умпако Радио" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fumpako.com&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e628d00f-1772-4bd3-9e06-9559b73ef00f",Умпако Радио
-https://umpako.com/stream
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Умпако Радио" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fumpako.com&size=128" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="e628d00f-1772-4bd3-9e06-9559b73ef00f" guraltv-auto-off="2026-12-23",Умпако Радио
+#GURALTV-DISABLED https://umpako.com/stream
 #EXTINF:-1 tvg-name="SahajRadio" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="7e3f88b5-b1fb-4ef3-834b-9de705bbb677",SahajRadio
 https://sahaj.radio.fm/bhajans.mp3
 #EXTINF:-1 tvg-name="1000 HITS Spain" tvg-logo="https://ui-avatars.com/api/?name=1000+HITS+Spain&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="409f86f9-0034-4aa6-a9cd-88ce5f132473",1000 HITS Spain

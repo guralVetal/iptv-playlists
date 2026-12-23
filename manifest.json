@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 49,
-  "updatedAt": "2026-12-22T19:41:47Z",
+  "version": 50,
+  "updatedAt": "2026-12-23T06:19:03Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 37,
+      "version": 38,
       "enabled": true,
-      "sha256": "149c232d7ad524f5f2a243dcc2387d6f9b22c91cc289d8a5076603837c104a4a",
+      "sha256": "c311c886ad9537cf2d885ea3313baf68d0e781c90bd40d7d38fdbe2b77291a59",
       "shortUrl": "https://is.gd/gtv_full_avto",
       "epgUrl": "https://iptvx.one/EPG"
     },
@@ -63,9 +63,9 @@
       "name": "Радіо UA",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-ua.m3u",
-      "version": 13,
+      "version": 14,
       "enabled": true,
-      "sha256": "c92429ffc422d135af6df365c2dd05e47ec1179e89cae37e3003479371a54daa",
+      "sha256": "3f030cb6ba0d1a0f8b96a302ba35a5b4e30e351f48020a8ab7dd554a16be12da",
       "shortUrl": "https://is.gd/gtv_radio_ua"
     },
     {
@@ -83,9 +83,9 @@
       "name": "Avto із iptv.org.ua",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/ukraine-avto-org-ua.m3u",
-      "version": 15,
+      "version": 16,
       "enabled": true,
-      "sha256": "c70da3f4f868c02fe3dbc008885e906a7e7256dd9dce06113c2dd3c867757137",
+      "sha256": "f5e723c9c8e17e47acc52c6bdc200682d0ee28f5ca7559d321c420e78be92f33",
       "shortUrl": "https://is.gd/gtv_ukraine_avto_org_ua",
       "epgUrl": "https://iptvx.one/EPG"
     },
@@ -94,9 +94,9 @@
       "name": "fas-tv-kino-plus",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/fas-tv-kino-plus.m3u",
-      "version": 2,
+      "version": 3,
       "enabled": true,
-      "sha256": "dea30a529c1600e0687ea580fd3aa2881c12ebb0701d1ae48f18aa4366ab4327",
+      "sha256": "dc0b967980b8989748ad0d91b060861cd594a9fb42bc20ef9b694135dbe86314",
       "shortUrl": "https://is.gd/gtv_fas_tv_kino_plus"
     }
   ]
