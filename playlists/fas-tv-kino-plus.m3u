@@ -157,10 +157,10 @@ http://85.117.61.84/mosfilm/index.m3u8
 http://85.117.61.84/rusroman/index.m3u8
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-04-11",tv21
 http://85.117.61.84/tv21/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1-ukraina" tvg-name="1+1 Україна" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",1+1 Україна
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1-ukraina
-#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1-ukraina-hd" tvg-name="1+1 Україна HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",1+1 Україна HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1-ukraina-hd
+#EXTINF:-1 group-title="Загальні" tvg-id="1plus1-ukraina" tvg-name="1+1 Україна" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",1+1 Україна
+http://138.201.201.47//playlist.php?id=1plus1-ukraina
+#EXTINF:-1 group-title="Загальні" tvg-id="1plus1-ukraina-hd" tvg-name="1+1 Україна HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",1+1 Україна HD
+http://138.201.201.47//playlist.php?id=1plus1-ukraina-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1_international" tvg-name="1+1 International" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",1+1 International
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1_international
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1_international_hd" tvg-name="1+1 International HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",1+1 International HD

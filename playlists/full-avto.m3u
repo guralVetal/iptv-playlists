@@ -25,8 +25,8 @@ https://jk29ocmjeoyql3tj.ashdi.vip/content/stream/new/planet.single.greek.advent
 https://jk29ocmjeoyql3tj.ashdi.vip/content/stream/new/elio.2025.ua.dub.ledoyen_193841/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",П0ЛЮВАННЯ НА ЗЛ0ДІЇВ-2 ПАНТЕРА (2025) UA
 https://ashdi.vip/video2/1/new/den.of.thieves.2.pantera.2024.ua.mvo.dniprofilm_163955/hls/1080/B66KlHWMkPtUnBH+Bg==/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Знову в дії(2025)
-#GURALTV-DISABLED http://ashdi.vip/video21/1/new/back.in.action.2025.ua.dub.ledoyen_160706/hls/DK6Xi36KjuxVhA75AA==/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Знову в дії(2025)
+http://ashdi.vip/video21/1/new/back.in.action.2025.ua.dub.ledoyen_160706/hls/DK6Xi36KjuxVhA75AA==/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ад Вітам(2025)
 http://ashdi.vip/video21/1/new/ad.vitam.2025.ua.dub.ledoyen_159658/hls/DK6Xi36KjuxVhA75AA==/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Нестримний(2025)
@@ -401,30 +401,30 @@ https://kinoleha.net/load/serdce-stoun?original
 https://kinoleha.net/load/zasekrecheno?original
 #EXTINF:-1 group-title="Пізнавальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мистецтво на війні (Док.фільм)
 https://e12p.starlight.digital/get-playlist/hls-vod/files/29/62/2426229/mq.mp4/index.m3u8
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/145?unique=2026-05-08+10%3A10%3A26.888981&access_token=a42741f9-209b-4564-8365-956cb507495f" group-title="Серіали",VideoSerial
-http://kinowalk.hopto.org/video_serial_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/195?unique=2026-02-20+01%3A57%3A49.533570&access_token=543f16a6-9ce8-47da-af23-a874c900debe" group-title="Інше",AkudjiTV
-http://kinowalk.hopto.org/akudjitv_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/376?unique=2026-08-22+20%3A52%3A38.421591&access_token=daa8cbb4-cf59-4084-acf6-7d68facfee86" group-title="Інше",Mr DRAGON live
-http://kinowalk.hopto.org/mrdragonlive_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/379?unique=2026-08-23+10%3A13%3A52.193697&access_token=a623ad3d-f8fe-4f32-8900-55e7566b086c" group-title="Інше",Kira_freak1993
-http://kinowalk.hopto.org/kirafreak_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/396?unique=2026-09-24+19%3A57%3A51.509738&access_token=d3adaef7-f195-40f4-9f8f-90946394df57" group-title="Інше",Йохан грохан
-http://kinowalk.hopto.org/johan_grohan_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/397?unique=2026-09-26+12%3A23%3A29.559068&access_token=a790e444-cc11-40ea-9c11-056bd845b688" group-title="Інше",STRIMACH
-http://kinowalk.hopto.org/strimach_live
-#EXTINF:-1 tvg-logo="https://avatars.mds.yandex.net/get-shedevrum/12368819/img_c1fc747df90211ee8b43d2e8332488c0/orig" group-title="Інше",LucyBedma
-http://kinowalk.hopto.org/lucyvedminaaaa_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/145?unique=2026-05-08+10%3A10%3A26.888981&access_token=a42741f9-209b-4564-8365-956cb507495f" group-title="Серіали" guraltv-auto-off="2026-12-24",VideoSerial
+#GURALTV-DISABLED http://kinowalk.hopto.org/video_serial_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/195?unique=2026-02-20+01%3A57%3A49.533570&access_token=543f16a6-9ce8-47da-af23-a874c900debe" group-title="Інше" guraltv-auto-off="2026-12-24",AkudjiTV
+#GURALTV-DISABLED http://kinowalk.hopto.org/akudjitv_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/376?unique=2026-08-22+20%3A52%3A38.421591&access_token=daa8cbb4-cf59-4084-acf6-7d68facfee86" group-title="Інше" guraltv-auto-off="2026-12-24",Mr DRAGON live
+#GURALTV-DISABLED http://kinowalk.hopto.org/mrdragonlive_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/379?unique=2026-08-23+10%3A13%3A52.193697&access_token=a623ad3d-f8fe-4f32-8900-55e7566b086c" group-title="Інше" guraltv-auto-off="2026-12-24",Kira_freak1993
+#GURALTV-DISABLED http://kinowalk.hopto.org/kirafreak_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/396?unique=2026-09-24+19%3A57%3A51.509738&access_token=d3adaef7-f195-40f4-9f8f-90946394df57" group-title="Інше" guraltv-auto-off="2026-12-24",Йохан грохан
+#GURALTV-DISABLED http://kinowalk.hopto.org/johan_grohan_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/397?unique=2026-09-26+12%3A23%3A29.559068&access_token=a790e444-cc11-40ea-9c11-056bd845b688" group-title="Інше" guraltv-auto-off="2026-12-24",STRIMACH
+#GURALTV-DISABLED http://kinowalk.hopto.org/strimach_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="https://avatars.mds.yandex.net/get-shedevrum/12368819/img_c1fc747df90211ee8b43d2e8332488c0/orig" group-title="Інше" guraltv-auto-off="2026-12-24",LucyBedma
+#GURALTV-DISABLED http://kinowalk.hopto.org/lucyvedminaaaa_live
 #EXTINF:-1 tvg-logo="https://goodgame.ru/files/avatars/av_1116296_BCRx.png" group-title="Інше",SeverTV
 http://kinowalk.hopto.org/severtv_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/232?unique=2026-03-03+11%3A23%3A02.745062&access_token=d51627b4-7222-48a3-a991-1111fed44292" group-title="Хобі та відпочинок",Play 4 Fun
-http://kinowalk.hopto.org/play4fun_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/349?unique=2026-07-28+15%3A30%3A15.709752&access_token=2a4b04bf-4c80-42f3-963d-adad4d6baf08" group-title="Інше",mp4_collection
-http://kinowalk.hopto.org/mp4_collection_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/351?unique=2026-07-31+08%3A05%3A20.215597&access_token=46199c98-2416-4c56-b58a-888b0929008f" group-title="Музичні",TechnoDanceMusic
-http://kinowalk.hopto.org/technodancemusic_live
-#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/350?unique=2026-07-28+15%3A30%3A52.044357&access_token=f8bb024a-3bb0-432e-a855-32f43147d5c6" group-title="Музичні",Песни о любви
-http://kinowalk.hopto.org/meteor_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/232?unique=2026-03-03+11%3A23%3A02.745062&access_token=d51627b4-7222-48a3-a991-1111fed44292" group-title="Хобі та відпочинок" guraltv-auto-off="2026-12-24",Play 4 Fun
+#GURALTV-DISABLED http://kinowalk.hopto.org/play4fun_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/349?unique=2026-07-28+15%3A30%3A15.709752&access_token=2a4b04bf-4c80-42f3-963d-adad4d6baf08" group-title="Інше" guraltv-auto-off="2026-12-24",mp4_collection
+#GURALTV-DISABLED http://kinowalk.hopto.org/mp4_collection_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/351?unique=2026-07-31+08%3A05%3A20.215597&access_token=46199c98-2416-4c56-b58a-888b0929008f" group-title="Музичні" guraltv-auto-off="2026-12-24",TechnoDanceMusic
+#GURALTV-DISABLED http://kinowalk.hopto.org/technodancemusic_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/350?unique=2026-07-28+15%3A30%3A52.044357&access_token=f8bb024a-3bb0-432e-a855-32f43147d5c6" group-title="Музичні" guraltv-auto-off="2026-12-24",Песни о любви
+#GURALTV-DISABLED http://kinowalk.hopto.org/meteor_live
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Киномикс HD
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju TV1000 action
@@ -1649,22 +1649,22 @@ http://138.201.201.47//playlist.php?id=1plus1-ukraina
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1_international
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="1plus1_international_hd" tvg-name="1+1 International HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",1+1 International HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1_international_hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="2plus2" tvg-name="2+2" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",2+2
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=2plus2
-#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="2plus2-hd" tvg-name="2+2 HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",2+2 HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=2plus2-hd
+#EXTINF:-1 group-title="Розважальні" tvg-id="2plus2" tvg-name="2+2" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",2+2
+http://138.201.201.47//playlist.php?id=2plus2
+#EXTINF:-1 group-title="Розважальні" tvg-id="2plus2-hd" tvg-name="2+2 HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",2+2 HD
+http://138.201.201.47//playlist.php?id=2plus2-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="interplus" tvg-name="Iнтер+" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Iнтер+
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=interplus
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="interplus-hd" tvg-name="Інтер+ HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Інтер+ HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=interplus-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="tet" tvg-name="ТЕТ" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",ТЕТ
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=tet
-#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="tet-hd" tvg-name="ТЕТ HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",ТЕТ HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=tet-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="mi-ukraina" tvg-name="Ми - Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Ми - Україна
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=mi-ukraina
-#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="konkurent_ua" tvg-name="Конкурент Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Конкурент Україна
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=konkurent_ua
+#EXTINF:-1 group-title="Розважальні" tvg-id="tet-hd" tvg-name="ТЕТ HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",ТЕТ HD
+http://138.201.201.47//playlist.php?id=tet-hd
+#EXTINF:-1 group-title="Новини" tvg-id="mi-ukraina" tvg-name="Ми - Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Ми - Україна
+http://138.201.201.47//playlist.php?id=mi-ukraina
+#EXTINF:-1 group-title="Новини" tvg-id="konkurent_ua" tvg-name="Конкурент Україна" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Конкурент Україна
+http://138.201.201.47//playlist.php?id=konkurent_ua
 #EXTINF:-1 group-title="Загальні" tvg-id="suspilne-tb" tvg-name="Перший HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Перший HD
 http://138.201.201.47//playlist.php?id=suspilne-tb
 #GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="rada" tvg-name="Рада" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Рада
@@ -1677,10 +1677,10 @@ http://138.201.201.47//playlist.php?id=suspilne-tb
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ntn
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="ntn-hd" tvg-name="НТН HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",НТН HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ntn-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-kiiv" tvg-name="Суспільне Київ" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Київ
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=suspilne-kiiv
-#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="ua-kultura" tvg-name="Суспільне Культура" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Культура
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ua-kultura
+#EXTINF:-1 group-title="Регіональні" tvg-id="suspilne-kiiv" tvg-name="Суспільне Київ" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Київ
+http://138.201.201.47//playlist.php?id=suspilne-kiiv
+#EXTINF:-1 group-title="Загальні" tvg-id="ua-kultura" tvg-name="Суспільне Культура" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Суспільне Культура
+http://138.201.201.47//playlist.php?id=ua-kultura
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_kino" tvg-name="Viasat Kino" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_kino
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_action" tvg-name="Viasat Kino Action" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Action
@@ -1701,12 +1701,12 @@ http://138.201.201.47//playlist.php?id=4ever-theater-hd
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=nashe-ulyublene-kino-ua
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="enter-film" tvg-name="Enter-фільм" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=enter-film
-#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=enter-film-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Серіали" tvg-id="unian" tvg-name="УНІАН.Серіал" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",УНІАН.Серіал
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=unian
-#GURALTV-DISABLED #EXTINF:-1 group-title="Серіали" tvg-id="unian-hd" tvg-name="УНІАН.Серіал HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",УНІАН.Серіал HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=unian-hd
+#EXTINF:-1 group-title="Kino TV" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Enter-фільм HD
+http://138.201.201.47//playlist.php?id=enter-film-hd
+#EXTINF:-1 group-title="Серіали" tvg-id="unian" tvg-name="УНІАН.Серіал" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",УНІАН.Серіал
+http://138.201.201.47//playlist.php?id=unian
+#EXTINF:-1 group-title="Серіали" tvg-id="unian-hd" tvg-name="УНІАН.Серіал HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",УНІАН.Серіал HD
+http://138.201.201.47//playlist.php?id=unian-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="mi-ukrainaplus" tvg-name="Ми - Україна+" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Ми - Україна+
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=mi-ukrainaplus
 #EXTINF:-1 group-title="Стиль життя" tvg-id="bigudi" tvg-name="Бігуді" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Бігуді
@@ -1735,10 +1735,10 @@ http://138.201.201.47//playlist.php?id=bigudi-hd
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=zoom
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="zoom-hd" tvg-name="Zoom HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Zoom HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=zoom-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Релігійні" tvg-id="svitlo-hd" tvg-name="Світло HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Світло HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=svitlo-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Пізнавальні" tvg-id="discovery-channel-hd" tvg-name="Discovery Channel HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Discovery Channel HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=discovery-channel-hd
+#EXTINF:-1 group-title="Релігійні" tvg-id="svitlo-hd" tvg-name="Світло HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Світло HD
+http://138.201.201.47//playlist.php?id=svitlo-hd
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="discovery-channel-hd" tvg-name="Discovery Channel HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Discovery Channel HD
+http://138.201.201.47//playlist.php?id=discovery-channel-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Стиль життя" tvg-id="travelchannel" tvg-name="Travel Channel HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Travel Channel HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=travelchannel
 #GURALTV-DISABLED #EXTINF:-1 group-title="Пізнавальні" tvg-id="mega-hd" tvg-name="Мега HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Мега HD
@@ -1959,8 +1959,8 @@ http://ashdi.vip/video24/1/new/gam_gam_ganesha_136984/hls/BKiBlHWKkftdmgjhA44=/i
 http://ashdi.vip/video24/1/new/hearts_creek_136980/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Дівчина і море(2024)
 http://ashdi.vip/video24/1/new/young_woman_and_the_sea_2024_webdl_1080p_h264_ukr_eng_hurtom_136860/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Зірка що падає(2024)
-http://ashdi.vip/video24/1/new/letoile.filante.2023.1080p.web.uargb_136530/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-24",Зірка що падає(2024)
+#GURALTV-DISABLED http://ashdi.vip/video24/1/new/letoile.filante.2023.1080p.web.uargb_136530/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",MаХХХін(2024)
 #GURALTV-DISABLED http://ashdi.vip/video24/1/films/maxxxine.2024.1080p.amzn.webdl.aac2.0.h.264utopia_136918/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Дедпул і Росомаха(2024)
@@ -1975,40 +1975,40 @@ http://ashdi.vip/video28/1/films/horizonts_135281/hls/BKiBlHWKkftdmgjhA44=/index
 #GURALTV-DISABLED http://ashdi.vip/video30/1/new/do.not.expect.too.much.from.the.end.of.the.world.2023.1080p.web.uargb_134374/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Впаду до твоїх ніг(2024)
 http://ashdi.vip/video30/1/films/find_me_falling_2024_webdl_1080p_ukr_eng_hurtom_134426/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Зрадниця(2024)
-#GURALTV-DISABLED http://ashdi.vip/video11/1/serials/stella.ein.leben.2023.german.eac3.1080p.web.h264.uasixtyninergb_133120/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Зрадниця(2024)
+http://ashdi.vip/video11/1/serials/stella.ein.leben.2023.german.eac3.1080p.web.h264.uasixtyninergb_133120/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Екзорцизм(2024)
 #GURALTV-DISABLED http://ashdi.vip/video11/1/new/the.exorcism.2024.1080p.web.multirgb_133248/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Лазня диявола(2024)
-#GURALTV-DISABLED http://ashdi.vip/video28/1/films/the.devils.bath.2024.1080p.amzn.webdl.aac2.0.h.264utopia_132942/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Скеллі(2024)
-#GURALTV-DISABLED http://ashdi.vip/video24/1/new/skelly_131550/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Спостерігачі(2024)
-#GURALTV-DISABLED http://ashdi.vip/video28/1/serials/the.voyeurs.2021.webrip.1080p.ukr.5.1.hdrezka.studio_48802/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Раніше я була смішна(2024)
-#GURALTV-DISABLED http://ashdi.vip/video30/1/films/i.used.to.be.funny.2023.1080p.amzn.webdl.aac2.0.h.264utopia_132227/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ми виросли(2024)
-#GURALTV-DISABLED http://ashdi.vip/video30/1/films/we.grown.now.2023.1080p.amzn.webdl.aac2.0.h.264utopia_131948/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Бабуся з міста(2024)
-#GURALTV-DISABLED http://ashdi.vip/video30/1/serials/ser/funny.birds.2024.1080p.web.multirgb_132049/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Блаженні мертві(2024)
-#GURALTV-DISABLED http://ashdi.vip/video30/1/films/handling.the.undead.2024.1080p.amzn.webdl.aac2.0.h.264utopia_131558/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Шлях відплати(2024)
-#GURALTV-DISABLED http://ashdi.vip/video21/1/films/trigger.warning.2024.1080p.nf.webdl.ddp5.1.atmos.h.264utopia_131429/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ліга Справедливості Криза на нескінченних Землях. Частина 2(2024)
-#GURALTV-DISABLED http://ashdi.vip/video17/1/films/justice_league._crisis_on_infinite_earths_part_two_2024_bdrip_1080p_ukr.eng_sub.eng_hurtom_130950/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ебіґейл(2024)
-#GURALTV-DISABLED http://ashdi.vip/video28/1/films/abigail_2024_bdrip_1080p_ukr_eng_hurtom_135283/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Остання зупинка в окрузі Юма(2024)
-#GURALTV-DISABLED http://ashdi.vip/video13/1/films/the_last_stop_in_yuma_county_2023_1080p__uakino.club_130172/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Лазня диявола(2024)
+http://ashdi.vip/video28/1/films/the.devils.bath.2024.1080p.amzn.webdl.aac2.0.h.264utopia_132942/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Скеллі(2024)
+http://ashdi.vip/video24/1/new/skelly_131550/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Спостерігачі(2024)
+http://ashdi.vip/video28/1/serials/the.voyeurs.2021.webrip.1080p.ukr.5.1.hdrezka.studio_48802/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Раніше я була смішна(2024)
+http://ashdi.vip/video30/1/films/i.used.to.be.funny.2023.1080p.amzn.webdl.aac2.0.h.264utopia_132227/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ми виросли(2024)
+http://ashdi.vip/video30/1/films/we.grown.now.2023.1080p.amzn.webdl.aac2.0.h.264utopia_131948/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Бабуся з міста(2024)
+http://ashdi.vip/video30/1/serials/ser/funny.birds.2024.1080p.web.multirgb_132049/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Блаженні мертві(2024)
+http://ashdi.vip/video30/1/films/handling.the.undead.2024.1080p.amzn.webdl.aac2.0.h.264utopia_131558/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Шлях відплати(2024)
+http://ashdi.vip/video21/1/films/trigger.warning.2024.1080p.nf.webdl.ddp5.1.atmos.h.264utopia_131429/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ліга Справедливості Криза на нескінченних Землях. Частина 2(2024)
+http://ashdi.vip/video17/1/films/justice_league._crisis_on_infinite_earths_part_two_2024_bdrip_1080p_ukr.eng_sub.eng_hurtom_130950/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Ебіґейл(2024)
+http://ashdi.vip/video28/1/films/abigail_2024_bdrip_1080p_ukr_eng_hurtom_135283/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Остання зупинка в окрузі Юма(2024)
+http://ashdi.vip/video13/1/films/the_last_stop_in_yuma_county_2023_1080p__uakino.club_130172/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Лампо Вірний пес(2024)
 #GURALTV-DISABLED http://ashdi.vip/video07/1/new/o.psie.ktry.jezdzil.koleja.2023.1080p.web.uargb_129667/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Як пограбувати банк(2024)
-#GURALTV-DISABLED http://ashdi.vip/video07/1/new/how_to_rob_a_bank_129573/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Рольові ігри(2024)
-#GURALTV-DISABLED http://ashdi.vip/video28/1/films/role_play_2023_amzn_webdl_1080p_ukr_eng_hurtom_129335/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Омен Початок(2024)
-#GURALTV-DISABLED http://ashdi.vip/video28/1/films/the.first.omen.2024.1080p.webdl.ddp5.1.atmos.h.264fluxrgb_128749/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Як пограбувати банк(2024)
+http://ashdi.vip/video07/1/new/how_to_rob_a_bank_129573/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Рольові ігри(2024)
+http://ashdi.vip/video28/1/films/role_play_2023_amzn_webdl_1080p_ukr_eng_hurtom_129335/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
+#EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Омен Початок(2024)
+http://ashdi.vip/video28/1/films/the.first.omen.2024.1080p.webdl.ddp5.1.atmos.h.264fluxrgb_128749/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Вчитель року 2005 Райан Рейнольдс
 #GURALTV-DISABLED https://calypso.tortuga.tw/content/stream/films/school.of.life.2005.bdremux.1080p.cine.mvo_104014/hls/1080/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Повертайся до мене 2000 Девід Духовни

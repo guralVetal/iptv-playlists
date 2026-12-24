@@ -181,8 +181,8 @@ https://rfe-ingest.akamaized.net/hls/live/2035288/axia19/playlist.m3u8
 http://5.9.8.20:8000/stream
 #EXTINF:-1 tvg-name="Західний полюс West Pole 64k AAC+" tvg-logo="https://z-polus.info/wp-content/uploads/2020/06/zah_polus_newlogo_white-1.png" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="55040b59-13c3-439a-80e3-2984e8156679",Західний полюс West Pole 64k AAC+
 https://online.z-polus.info/mobilehq
-#EXTINF:-1 tvg-name="Радіо П'ятниця" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250111_143012889.jpg?alt=media&token=4e6cfe59-e82f-49d9-b79e-57180ef35970" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="f2f1f40c-ded5-46ba-b3f2-9e362d10ea5b",Радіо П'ятниця
-https://cast.mediaonline.net.ua/radiopyatnica320
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Радіо П'ятниця" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250111_143012889.jpg?alt=media&token=4e6cfe59-e82f-49d9-b79e-57180ef35970" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="f2f1f40c-ded5-46ba-b3f2-9e362d10ea5b" guraltv-auto-off="2026-12-24",Радіо П'ятниця
+#GURALTV-DISABLED https://cast.mediaonline.net.ua/radiopyatnica320
 #EXTINF:-1 tvg-name="Radio Jazz Gold FM" group-title="Джаз і блюз" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="8593f489-f319-41af-86e7-f2f7adc121de",Radio Jazz Gold FM
 https://online.radiojazz.ua/RadioJazz_Gold
 #EXTINF:-1 tvg-name="Top Radio FROM UKRAINE TO SPAIN" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="b6ddc823-f87a-4e74-9077-80185593e912",Top Radio FROM UKRAINE TO SPAIN

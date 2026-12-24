@@ -9,8 +9,8 @@ https://icecast.walmradio.com:8443/walm2
 http://jking.cdnstream1.com/b22139_128mp3
 #EXTINF:-1 tvg-name="Your Classical - Relax" tvg-logo="http://www.yourclassical.org/apple-touch-icon.png" group-title="Класична" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960ac54b-0601-11e8-ae97-52543be04c81",Your Classical - Relax
 http://relax.stream.publicradio.org/relax.mp3
-#EXTINF:-1 tvg-name=".977 Country" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961d9b63-0601-11e8-ae97-52543be04c81",.977 Country
-http://24293.live.streamtheworld.com:3690/977_COUNTRY_SC
+#GURALTV-DISABLED #EXTINF:-1 tvg-name=".977 Country" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961d9b63-0601-11e8-ae97-52543be04c81" guraltv-auto-off="2026-12-24",.977 Country
+#GURALTV-DISABLED http://24293.live.streamtheworld.com:3690/977_COUNTRY_SC
 #EXTINF:-1 tvg-name=".977 80s" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961b7325-0601-11e8-ae97-52543be04c81",.977 80s
 http://26433.live.streamtheworld.com/977_80_SC
 #EXTINF:-1 tvg-name=".977 Hitz" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961d5c4e-0601-11e8-ae97-52543be04c81",.977 Hitz
@@ -155,8 +155,8 @@ http://ice.stream101.com:9016/stream
 http://bigrradio.cdnstream1.com/5103_128
 #EXTINF:-1 tvg-name="LBC London (London stream) MP3" tvg-logo="http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961bdac0-0601-11e8-ae97-52543be04c81",LBC London (London stream) MP3
 http://media-ice.musicradio.com/LBCLondonMP3Low
-#EXTINF:-1 tvg-name="CFRB News/Talk 1010 (Toronto, ON)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Newstalk_1010.png/200px-Newstalk_1010.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="9620b36f-0601-11e8-ae97-52543be04c81",CFRB News/Talk 1010 (Toronto, ON)
-http://26103.live.streamtheworld.com/CFRBAMAAC_SC
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="CFRB News/Talk 1010 (Toronto, ON)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Newstalk_1010.png/200px-Newstalk_1010.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="9620b36f-0601-11e8-ae97-52543be04c81" guraltv-auto-off="2026-12-24",CFRB News/Talk 1010 (Toronto, ON)
+#GURALTV-DISABLED http://26103.live.streamtheworld.com/CFRBAMAAC_SC
 #EXTINF:-1 tvg-name="Radio X" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="Рок" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9617bbd8-0601-11e8-ae97-52543be04c81",Radio X
 http://media-the.musicradio.com/RadioXUK
 #EXTINF:-1 tvg-name="CBC Radio 1 Toronto" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP._kBBu0jkxW7vsBMbUIlxpwHaJA%26pid%3DApi&f=1" group-title="Новини та розмовні" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="147a830e-fbc3-4260-9504-6dcc62530923",CBC Radio 1 Toronto
