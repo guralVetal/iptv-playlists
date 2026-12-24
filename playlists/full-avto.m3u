@@ -401,30 +401,8 @@ https://kinoleha.net/load/serdce-stoun?original
 https://kinoleha.net/load/zasekrecheno?original
 #EXTINF:-1 group-title="Пізнавальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мистецтво на війні (Док.фільм)
 https://e12p.starlight.digital/get-playlist/hls-vod/files/29/62/2426229/mq.mp4/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/145?unique=2026-05-08+10%3A10%3A26.888981&access_token=a42741f9-209b-4564-8365-956cb507495f" group-title="Серіали" guraltv-auto-off="2026-12-24",VideoSerial
-#GURALTV-DISABLED http://kinowalk.hopto.org/video_serial_live
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/195?unique=2026-02-20+01%3A57%3A49.533570&access_token=543f16a6-9ce8-47da-af23-a874c900debe" group-title="Інше" guraltv-auto-off="2026-12-24",AkudjiTV
-#GURALTV-DISABLED http://kinowalk.hopto.org/akudjitv_live
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/376?unique=2026-08-22+20%3A52%3A38.421591&access_token=daa8cbb4-cf59-4084-acf6-7d68facfee86" group-title="Інше" guraltv-auto-off="2026-12-24",Mr DRAGON live
-#GURALTV-DISABLED http://kinowalk.hopto.org/mrdragonlive_live
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/379?unique=2026-08-23+10%3A13%3A52.193697&access_token=a623ad3d-f8fe-4f32-8900-55e7566b086c" group-title="Інше" guraltv-auto-off="2026-12-24",Kira_freak1993
-#GURALTV-DISABLED http://kinowalk.hopto.org/kirafreak_live
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/396?unique=2026-09-24+19%3A57%3A51.509738&access_token=d3adaef7-f195-40f4-9f8f-90946394df57" group-title="Інше" guraltv-auto-off="2026-12-24",Йохан грохан
-#GURALTV-DISABLED http://kinowalk.hopto.org/johan_grohan_live
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/397?unique=2026-09-26+12%3A23%3A29.559068&access_token=a790e444-cc11-40ea-9c11-056bd845b688" group-title="Інше" guraltv-auto-off="2026-12-24",STRIMACH
-#GURALTV-DISABLED http://kinowalk.hopto.org/strimach_live
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="https://avatars.mds.yandex.net/get-shedevrum/12368819/img_c1fc747df90211ee8b43d2e8332488c0/orig" group-title="Інше" guraltv-auto-off="2026-12-24",LucyBedma
-#GURALTV-DISABLED http://kinowalk.hopto.org/lucyvedminaaaa_live
 #EXTINF:-1 tvg-logo="https://goodgame.ru/files/avatars/av_1116296_BCRx.png" group-title="Інше",SeverTV
 http://kinowalk.hopto.org/severtv_live
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/232?unique=2026-03-03+11%3A23%3A02.745062&access_token=d51627b4-7222-48a3-a991-1111fed44292" group-title="Хобі та відпочинок" guraltv-auto-off="2026-12-24",Play 4 Fun
-#GURALTV-DISABLED http://kinowalk.hopto.org/play4fun_live
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/349?unique=2026-07-28+15%3A30%3A15.709752&access_token=2a4b04bf-4c80-42f3-963d-adad4d6baf08" group-title="Інше" guraltv-auto-off="2026-12-24",mp4_collection
-#GURALTV-DISABLED http://kinowalk.hopto.org/mp4_collection_live
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/351?unique=2026-07-31+08%3A05%3A20.215597&access_token=46199c98-2416-4c56-b58a-888b0929008f" group-title="Музичні" guraltv-auto-off="2026-12-24",TechnoDanceMusic
-#GURALTV-DISABLED http://kinowalk.hopto.org/technodancemusic_live
-#GURALTV-DISABLED #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/350?unique=2026-07-28+15%3A30%3A52.044357&access_token=f8bb024a-3bb0-432e-a855-32f43147d5c6" group-title="Музичні" guraltv-auto-off="2026-12-24",Песни о любви
-#GURALTV-DISABLED http://kinowalk.hopto.org/meteor_live
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Киномикс HD
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju TV1000 action
@@ -459,9 +437,6 @@ http://5.188.221.43:8080/play/tv3
 http://5.188.221.43:8080/play/Pyatnica
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Пятница 720x576
 http://31.131.141.195:8000/play/2060/index.m3u8
-#EXTINF:-1 group-title="Інше",index.m3u8
-#EXTI RNF:-1 group-title="KINO+📺",M Золотая коллекция
-http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
 #EXTINF:-1 group-title="Загальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",ПЕРШИЙ HD
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 #EXTINF:-1 group-title="Загальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",Суспільне Перший (T2) (UA)
@@ -767,8 +742,6 @@ https://d9rd4243pcy92.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
 #EXTINF:-1 group-title="Стиль життя" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD44000025L_20260422T013535SQUARE.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",Fireplace 4K
 https://jmp2.uk/stvp-KRBD44000025L
-#EXTINF:-1 group-title="Інше",1920x1080_5711200_3_f.m3u8
-https://stream.ads.ottera.tv/cl/240211cn4j7g65sur7fq378vpg/1920x1080_5711200_3_f.m3u8
 #EXTINF:-1 group-title="Стиль життя" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",КАМИН
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=83
 #EXTINF:-1 group-title="Новини" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ОБЩИЕ",ДОЖДЬ
@@ -1959,8 +1932,6 @@ http://ashdi.vip/video24/1/new/gam_gam_ganesha_136984/hls/BKiBlHWKkftdmgjhA44=/i
 http://ashdi.vip/video24/1/new/hearts_creek_136980/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Дівчина і море(2024)
 http://ashdi.vip/video24/1/new/young_woman_and_the_sea_2024_webdl_1080p_h264_ukr_eng_hurtom_136860/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL" guraltv-auto-off="2026-12-24",Зірка що падає(2024)
-#GURALTV-DISABLED http://ashdi.vip/video24/1/new/letoile.filante.2023.1080p.web.uargb_136530/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",MаХХХін(2024)
 #GURALTV-DISABLED http://ashdi.vip/video24/1/films/maxxxine.2024.1080p.amzn.webdl.aac2.0.h.264utopia_136918/hls/BKiBlHWKkftdmgjhA44=/index.m3u8
 #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Дедпул і Росомаха(2024)

@@ -511,10 +511,6 @@ https://playtv4k.live/live/ibmsoultv/index.m3u8
 #GURALTV-DISABLED https://icchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="IFC.us@East" tvg-logo="https://i.imgur.com/bQdkyF9.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",IFC (1080p)
 http://23.237.104.106:8080/USA_IFC/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="iFilm2.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/c/ce/Ifilm2logo.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-23",iFilm 2
-#GURALTV-DISABLED https://live.presstv.co.uk/hls/ifilm2.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="iFilmEnglish.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-23",iFilm English
-#GURALTV-DISABLED https://live.presstv.co.uk/hls/ifilmen.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="IllusionPlus.ru@SD" tvg-logo="https://i.imgur.com/9GvuHQ5.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Illusion+ (576p)
 #GURALTV-DISABLED http://176.118.197.101/Illuzion+/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD" tvg-logo="https://i.imgur.com/LL8GyCh.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Indiyskoye Kino (576p)
@@ -581,8 +577,6 @@ http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #GURALTV-DISABLED http://tv.cootel.com.kh:8077/streams/d/Komsan/playlist.m3u8
 #EXTINF:-1 tvg-id="KuriakosCine.pt@SD" tvg-logo="https://i.imgur.com/CZViCwB.jpg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Kuriakos Cine (1080p)
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="LaxmiTVGujarati.in@SD" tvg-logo="https://i.imgur.com/8wLfkl9.jpg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-23",Laxmi TV Gujarati (576p)
-#GURALTV-DISABLED http://27.124.71.27/Sun_Bangla/index.m3u8
 #EXTINF:-1 tvg-id="LifetimeMovies.us@East" tvg-logo="https://i.imgur.com/BWmqYTO.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Lifetime Movies (1080p)
 http://23.237.104.27:8080/USA_LMN/index.m3u8
 #EXTINF:-1 tvg-id="LollywoodHDTV.cd@SD" tvg-logo="https://i.imgur.com/fQhrsdr.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Lollywood HD TV
@@ -591,8 +585,6 @@ https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
 https://hls.maahtv.live/hls/stream.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="MadeInHollywood.us@SD" tvg-logo="https://i.imgur.com/p16HNIM.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Made In Hollywood (720p)
 #GURALTV-DISABLED https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="MagnificentMoviesNetwork.us@SD" tvg-logo="https://i.imgur.com/CXjo8kn.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Shop" guraltv-auto-off="2026-12-23",Magnificent Movies Network
-#GURALTV-DISABLED https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8
 #EXTINF:-1 tvg-id="MagyarMoziTV.hu@SD" tvg-logo="https://i.imgur.com/cXajs8V.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Magyar Mozi TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/mozi/index.m3u8
@@ -662,8 +654,6 @@ https://cdn4.skygo.mn/live/disk1/MNplus91/HLSv3-FTA/MNplus91.m3u8
 #GURALTV-DISABLED http://31.222.235.15/mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="MovieBangla.bd@SD" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="MoviePunjab.in@SD" tvg-logo="https://papaji.freetvindia.com/media/900_FreeTV_Movie_punjab.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-24",Movie Punjab (720p)
-#GURALTV-DISABLED https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="MovieStar.bg@SD" tvg-logo="https://i.imgur.com/DdZH49P.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Movie Star (720p)
 #GURALTV-DISABLED #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #GURALTV-DISABLED https://shift03.isp.bg/MovieStar/index.m3u8
@@ -1116,10 +1106,6 @@ https://sltwohls.wns.live/hls/stream.m3u8
 #GURALTV-DISABLED https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="Smotrim100Klassika.ru@SD" tvg-logo="https://i.imgur.com/aASNpKq.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Classic;Movies",Smotrim 100% Klassika (1080p)
 #GURALTV-DISABLED https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="SonarBangla.in@SD" tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-24",Sonar Bangla (360p)
-#GURALTV-DISABLED https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="SoneriCinema.in@SD" tvg-logo="https://papaji.freetvindia.com/media/1056_FreeTV_Soneri_Cinema.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-24",Soneri Cinema (360p)
-#GURALTV-DISABLED https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="SonyCanalNovelas.us@SD" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sony Canal Novelas
 #GURALTV-DISABLED https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyMax.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sony Max (720p)

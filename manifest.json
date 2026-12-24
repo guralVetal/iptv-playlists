@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 58,
-  "updatedAt": "2026-12-24T06:16:56Z",
+  "version": 59,
+  "updatedAt": "2026-12-24T08:15:31Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 45,
+      "version": 46,
       "enabled": true,
-      "sha256": "b6fbc9083e220a81d414f9a70c5579cae900695d2d045f1e8a7d5c63a746d5f8",
+      "sha256": "c5ad00a8414e67c1f28699c8b93ef5b5823d331d4a614077f2230b5903d5edae",
       "shortUrl": "https://is.gd/gtv_full_avto",
       "epgUrl": "https://iptvx.one/EPG"
     },
@@ -63,9 +63,9 @@
       "name": "Радіо UA",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-ua.m3u",
-      "version": 16,
+      "version": 17,
       "enabled": true,
-      "sha256": "6cbf9be32802c4a2f264012faa796271016a3d696b5407a7bf01989be4fbb34e",
+      "sha256": "d30098ed7cd2a61c04cc4435f19ca13019701fe7cdd8bfa193c9e500e0742515",
       "shortUrl": "https://is.gd/gtv_radio_ua"
     },
     {
@@ -73,9 +73,9 @@
       "name": "Radio EN",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-en.m3u",
-      "version": 8,
+      "version": 9,
       "enabled": true,
-      "sha256": "dadde5adbfb580f1308ca404312e498d80602a93a8eee24c7ba89e04b7708252",
+      "sha256": "a225bf8b98afc48702cd2378a425a702f862144a61a2891d60b0d516e3c5edd2",
       "shortUrl": "https://is.gd/gtv_radio_en"
     },
     {
@@ -104,9 +104,9 @@
       "name": "iptv-org.github.io-movies",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/iptv-org-github-io-movies.m3u",
-      "version": 5,
+      "version": 6,
       "enabled": true,
-      "sha256": "050309e5999f93561aadfb6249c412eff3c4edab7b7d92da50b6f15cb4c2df3c",
+      "sha256": "c796bae49cb994869110879c7361fbda9c6c27ed3229035d83eccefb67a6cde6",
       "shortUrl": "https://is.gd/gtv_iptv_org_github_io_movies"
     }
   ]
