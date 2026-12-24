@@ -484,7 +484,7 @@ https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae04
 #EXTINF:-1 tvg-id="HallmarkMystery.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Hallmark_Mystery_2024.svg" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Hallmark Mystery (720p) [Geo-blocked]
 http://41.205.93.154/HALLMARK/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Harbin Movie Channel
-#GURALTV-DISABLED https://stream.hrbtv.net/yspd/playlist.m3u8
+#GURALTV-DISABLED http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" tvg-logo="https://i.imgur.com/JiWBsLQ.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",HBO 2 Central Europe HD (1080p) [Geo-blocked]
 #GURALTV-DISABLED http://141.94.193.53/HBO2_HD/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="HBO3CentralEurope.hu@HD" tvg-logo="https://i.imgur.com/3QIHh2V.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",HBO 3 Central Europe HD (1080p) [Geo-blocked]
