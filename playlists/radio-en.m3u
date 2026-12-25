@@ -9,8 +9,8 @@ https://icecast.walmradio.com:8443/walm2
 http://jking.cdnstream1.com/b22139_128mp3
 #EXTINF:-1 tvg-name="Your Classical - Relax" tvg-logo="http://www.yourclassical.org/apple-touch-icon.png" group-title="Класична" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960ac54b-0601-11e8-ae97-52543be04c81",Your Classical - Relax
 http://relax.stream.publicradio.org/relax.mp3
-#EXTINF:-1 tvg-name=".977 80s" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961b7325-0601-11e8-ae97-52543be04c81",.977 80s
-http://26433.live.streamtheworld.com/977_80_SC
+#GURALTV-DISABLED #EXTINF:-1 tvg-name=".977 80s" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961b7325-0601-11e8-ae97-52543be04c81" guraltv-auto-off="2026-12-25",.977 80s
+#GURALTV-DISABLED http://26433.live.streamtheworld.com/977_80_SC
 #EXTINF:-1 tvg-name=".977 Hitz" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961d5c4e-0601-11e8-ae97-52543be04c81",.977 Hitz
 http://14123.live.streamtheworld.com/977_HITS_SC
 #EXTINF:-1 tvg-name="Ambient Sleeping Pill" group-title="Релакс і лаунж" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961fa288-0601-11e8-ae97-52543be04c81",Ambient Sleeping Pill
@@ -53,8 +53,8 @@ https://icecast.walmradio.com:8443/otr_opus
 https://ice6.somafm.com/poptron-128-mp3
 #EXTINF:-1 tvg-name="TMM 1" tvg-logo="https://cdn-profiles.tunein.com/s159857/images/logod.png" group-title="Рок" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="9619e7d7-0601-11e8-ae97-52543be04c81",TMM 1
 https://listen-msmn.sharp-stream.com/nme1.mp3
-#EXTINF:-1 tvg-name=".977 Smooth Jazz" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9610c519-0601-11e8-ae97-52543be04c81",.977 Smooth Jazz
-http://15693.live.streamtheworld.com/977_SMOOJAZZ_SC
+#GURALTV-DISABLED #EXTINF:-1 tvg-name=".977 Smooth Jazz" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9610c519-0601-11e8-ae97-52543be04c81" guraltv-auto-off="2026-12-25",.977 Smooth Jazz
+#GURALTV-DISABLED http://15693.live.streamtheworld.com/977_SMOOJAZZ_SC
 #EXTINF:-1 tvg-name="SomaFM Indie Pop Rocks! (128k AAC)" tvg-logo="https://somafm.com/img3/indiepop-400.jpg" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96394224-0601-11e8-ae97-52543be04c81",SomaFM Indie Pop Rocks! (128k AAC)
 https://ice6.somafm.com/indiepop-128-aac
 #EXTINF:-1 tvg-name="181.FM - Highway 181" tvg-logo="http://www.181.fm/favicon.ico" group-title="Кантрі та фолк" tvg-language="English" tvg-country="US" radio="true" rb-uuid="960d4889-0601-11e8-ae97-52543be04c81",181.FM - Highway 181
@@ -67,8 +67,8 @@ https://media-ssl.musicradio.com/GoldMP3
 http://media-ice.musicradio.com/LBCUKMP3Low
 #EXTINF:-1 tvg-name="BBC World Service" tvg-logo="https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="598c4d0e-6b06-43fb-bff4-717c591213a9",BBC World Service
 https://stream.live.vc.bbcmedia.co.uk/bbc_world_service
-#EXTINF:-1 tvg-name=".977 Oldies" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961e6ff1-0601-11e8-ae97-52543be04c81",.977 Oldies
-http://26433.live.streamtheworld.com:3690/977_OLDIES_SC
+#GURALTV-DISABLED #EXTINF:-1 tvg-name=".977 Oldies" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961e6ff1-0601-11e8-ae97-52543be04c81" guraltv-auto-off="2026-12-25",.977 Oldies
+#GURALTV-DISABLED http://26433.live.streamtheworld.com:3690/977_OLDIES_SC
 #EXTINF:-1 tvg-name="Miami Beach Radio" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="cd477c35-d625-11e8-a54a-52543be04c81",Miami Beach Radio
 https://streaming.radiostreamlive.com/miamibeachradio_devices
 #EXTINF:-1 tvg-name="Classic FM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Classic_FM_logo.svg/472px-Classic_FM_logo.svg.png" group-title="Класична" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="32da2113-229c-11e9-a80b-52543be04c81",Classic FM
@@ -265,8 +265,8 @@ http://media-the.musicradio.com/RadioXLondonMP3
 http://pureplay.cdnstream1.com/6024_128.mp3
 #EXTINF:-1 tvg-name="SomaFM Suburbs of Goa (128k AAC)" tvg-logo="https://somafm.com/img3/suburbsofgoa-400.png" group-title="Інше" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9614f116-0601-11e8-ae97-52543be04c81",SomaFM Suburbs of Goa (128k AAC)
 https://ice6.somafm.com/suburbsofgoa-128-aac
-#EXTINF:-1 tvg-name=".977 Jamz" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961ec4b7-0601-11e8-ae97-52543be04c81",.977 Jamz
-http://26343.live.streamtheworld.com/977_JAMZ_SC
+#GURALTV-DISABLED #EXTINF:-1 tvg-name=".977 Jamz" group-title="Хіп-хоп і R&B" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961ec4b7-0601-11e8-ae97-52543be04c81" guraltv-auto-off="2026-12-25",.977 Jamz
+#GURALTV-DISABLED http://26343.live.streamtheworld.com/977_JAMZ_SC
 #EXTINF:-1 tvg-name="Big R Radio - 80s and 90s Pop Mix" tvg-logo="http://www.bigrradio.com/image/favicon/apple-touch-icon.png" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="96288fcc-0601-11e8-ae97-52543be04c81",Big R Radio - 80s and 90s Pop Mix
 http://bigrradio.cdnstream1.com/5183_128
 #EXTINF:-1 tvg-name="181.FM - Classic Hits 181" tvg-logo="http://www.181.fm/images/playerlanding/181.FM.jpg" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="961fa34a-0601-11e8-ae97-52543be04c81",181.FM - Classic Hits 181

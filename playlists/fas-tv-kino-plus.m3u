@@ -11,8 +11,8 @@ http://93.170.254.17/Kinomiks/index.m3u8
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Бровари Кіно TV
 #GURALTV-DISABLED https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
-#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Hollywood
-http://212.42.102.51:802/play/hollywood
+#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-25",Hollywood
+#GURALTV-DISABLED http://212.42.102.51:802/play/hollywood
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Иллюзион+
 #GURALTV-DISABLED http://185.46.16.239:8000/Illyuzion+
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Кино ТВ
@@ -167,8 +167,8 @@ http://138.201.201.47//playlist.php?id=1plus1-ukraina-hd
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=1plus1_international_hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="2plus2" tvg-name="2+2" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",2+2
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=2plus2
-#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="2plus2-hd" tvg-name="2+2 HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",2+2 HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=2plus2-hd
+#EXTINF:-1 group-title="Розважальні" tvg-id="2plus2-hd" tvg-name="2+2 HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",2+2 HD
+http://138.201.201.47//playlist.php?id=2plus2-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="interplus" tvg-name="Iнтер+" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Iнтер+
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=interplus
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="interplus-hd" tvg-name="Інтер+ HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Інтер+ HD
@@ -201,8 +201,8 @@ http://138.201.201.47//playlist.php?id=1plus1-ukraina-hd
 http://138.201.201.47//playlist.php?id=nashe-ulyublene-kino-ua
 #EXTINF:-1 group-title="Kino TV" tvg-id="enter-film" tvg-name="Enter-фільм" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Enter-фільм
 http://138.201.201.47//playlist.php?id=enter-film
-#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Enter-фільм HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=enter-film-hd
+#EXTINF:-1 group-title="Kino TV" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Enter-фільм HD
+http://138.201.201.47//playlist.php?id=enter-film-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Серіали" tvg-id="unian" tvg-name="УНІАН.Серіал" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",УНІАН.Серіал
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=unian
 #GURALTV-DISABLED #EXTINF:-1 group-title="Серіали" tvg-id="unian-hd" tvg-name="УНІАН.Серіал HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",УНІАН.Серіал HD
