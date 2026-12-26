@@ -27,8 +27,8 @@ http://5.188.221.43:8080/play/kinosat
 #GURALTV-DISABLED https://live20.bozztv.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/chunks.m3u8
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",STAR CINEMA HD
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
-#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Cinema
-#GURALTV-DISABLED http://85.117.61.84/cinema/index.m3u8
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Cinema
+http://85.117.61.84/cinema/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Смотрим 100% Любовь
 #GURALTV-DISABLED https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",TvBoom-ViP
@@ -53,8 +53,8 @@ http://31.131.141.195:8000/play/a001/index.m3u8
 http://176.113.48.221:8986/82
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",ТV 3
 http://5.188.221.43:8080/play/tv3
-#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",ТВ3
-#GURALTV-DISABLED http://31.131.141.195:8000/play/a002/index.m3u8
+#EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",ТВ3
+http://31.131.141.195:8000/play/a002/index.m3u8
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Пятница
 http://5.188.221.43:8080/play/Pyatnica
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Пятница 720x576
@@ -175,10 +175,10 @@ http://138.201.201.47//playlist.php?id=2plus2-hd
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=interplus-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="tet" tvg-name="ТЕТ" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",ТЕТ
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=tet
-#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="tet-hd" tvg-name="ТЕТ HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",ТЕТ HD
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=tet-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="ntn" tvg-name="НТН" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",НТН
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ntn
+#EXTINF:-1 group-title="Розважальні" tvg-id="tet-hd" tvg-name="ТЕТ HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",ТЕТ HD
+http://138.201.201.47//playlist.php?id=tet-hd
+#EXTINF:-1 group-title="Загальні" tvg-id="ntn" tvg-name="НТН" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",НТН
+http://138.201.201.47//playlist.php?id=ntn
 #GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="ntn-hd" tvg-name="НТН HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",НТН HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=ntn-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_kino" tvg-name="Viasat Kino" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",Viasat Kino
@@ -207,8 +207,8 @@ http://138.201.201.47//playlist.php?id=enter-film-hd
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=unian
 #GURALTV-DISABLED #EXTINF:-1 group-title="Серіали" tvg-id="unian-hd" tvg-name="УНІАН.Серіал HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",УНІАН.Серіал HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=unian-hd
-#GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="k1" tvg-name="К1" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",К1
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=k1
+#EXTINF:-1 group-title="Розважальні" tvg-id="k1" tvg-name="К1" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",К1
+http://138.201.201.47//playlist.php?id=k1
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="k1-hd" tvg-name="К1 HD" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",К1 HD
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=k1-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" tvg-id="k2" tvg-name="К2" guraltv-src="4ac84dd7b6a3" guraltv-src-group="ТЕСТ-02-12",К2
