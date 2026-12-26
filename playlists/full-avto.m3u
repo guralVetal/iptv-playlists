@@ -430,7 +430,7 @@ http://5.188.221.43:8080/play/domashniy
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Домашний 720x576
 http://31.131.141.195:8000/play/a001/index.m3u8
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Че!
-http://5.188.221.43:8080/play/che
+http://176.113.48.221:8986/82
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",ТV 3
 http://5.188.221.43:8080/play/tv3
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Пятница
@@ -609,7 +609,7 @@ http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 #EXTINF:-1 group-title="Дитячі" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="CHILDREN'S 🧙",СоюзМультфильм
 http://194.26.229.213/souzmultfilm/index.m3u8
 #EXTINF:-1 group-title="Дитячі" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="CHILDREN'S 🧙",2x2
-http://5.188.221.43:8080/play/2x2
+http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 group-title="Дитячі" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="CHILDREN'S 🧙",Солнце
 http://5.188.221.43:8080/play/disney
 #EXTINF:-1 group-title="Дитячі" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="CHILDREN'S 🧙",Карусель
@@ -2013,7 +2013,7 @@ http://ashdi.vip/video28/1/films/the.first.omen.2024.1080p.webdl.ddp5.1.atmos.h.
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",ЗОВ ТВ Black
 #GURALTV-DISABLED https://live20.bozztv.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/chunks.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Cinema
-#GURALTV-DISABLED http://194.152.35.17/cinema/index.m3u8
+#GURALTV-DISABLED http://85.117.61.84/cinema/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Смотрим 100% Любовь
 #GURALTV-DISABLED https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",TvBoom-ViP
@@ -2021,7 +2021,7 @@ http://ashdi.vip/video28/1/films/the.first.omen.2024.1080p.webdl.ddp5.1.atmos.h.
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Che TV
 #GURALTV-DISABLED http://194.152.35.17/che/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",ТВ3
-#GURALTV-DISABLED http://194.152.35.17/tv-3/index.m3u8
+#GURALTV-DISABLED http://31.131.141.195:8000/play/a002/index.m3u8
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",M Золотая коллекция
 http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
 #EXTINF:-1 group-title="Інше" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-19-12",Zee Russia
