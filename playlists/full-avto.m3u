@@ -407,8 +407,8 @@ http://kinowalk.hopto.org/severtv_live
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju TV1000 action
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
-#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-25",Hollywood
-#GURALTV-DISABLED http://212.42.102.51:802/play/hollywood
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Hollywood
+http://212.42.102.51:802/play/hollywood
 #EXTINF:-1 group-title="Розважальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",ТВ|21
 http://178.134.1.158:8081/TVXXI/index.m3u8?token=test
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",КИНОСАТ
@@ -529,12 +529,12 @@ http://otv3.ocfl.net:1936/OrangeTV/smil:OrangeTV.smil/playlist.m3u8
 https://2-fss-1.streamhoster.com/pl_134/amlst:200914-1282960/chunklist.m3u8
 #EXTINF:-1 group-title="Іноземні" tvg-logo="https://worcester.vod.castus.tv/wccalive.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="USA 🇺🇸",WCCA-TV (Worcester)
 https://worcester.vod.castus.tv/live/ch1.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Іноземні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Чехия 🇨🇿" guraltv-auto-off="2026-12-25",TV BRNO 1 HD
-#GURALTV-DISABLED https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Чехия 🇨🇿" guraltv-auto-off="2026-12-25",Vzpravy TV HD
-#GURALTV-DISABLED https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Іноземні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Чехия 🇨🇿" guraltv-auto-off="2026-12-25",Polar TV
-#GURALTV-DISABLED https://stream.polar.cz/polar/polarlive-1/playlist.m3u8
+#EXTINF:-1 group-title="Іноземні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Чехия 🇨🇿",TV BRNO 1 HD
+https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8
+#EXTINF:-1 group-title="Новини" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Чехия 🇨🇿",Vzpravy TV HD
+https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
+#EXTINF:-1 group-title="Іноземні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Чехия 🇨🇿",Polar TV
+https://stream.polar.cz/polar/polarlive-1/playlist.m3u8
 #EXTINF:-1 group-title="Іноземні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Чехия 🇨🇿",Elektrika TV HD
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Іноземні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Чехия 🇨🇿",JC1 HD
@@ -1578,8 +1578,8 @@ http://194.213.121.1:4321/udp/228.0.3.175:1234
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
 #EXTINF:-1 group-title="Регіональні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Україна 🇺🇦",СК1 (Житомир)
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr-lq/playlist.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Спорт" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="SPORT 🏆" guraltv-auto-off="2026-12-25",Motor sport revue HD
-#GURALTV-DISABLED https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
+#EXTINF:-1 group-title="Спорт" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="SPORT 🏆",Motor sport revue HD
+https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
 #EXTINF:-1 group-title="Стиль життя" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",Better Life Nature Channel
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 #EXTINF:-1 group-title="Стиль життя" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",Stingray Naturescape
@@ -1658,10 +1658,10 @@ http://138.201.201.47//playlist.php?id=ua-kultura
 http://138.201.201.47//playlist.php?id=viasat_kino
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_action" tvg-name="Viasat Kino Action" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Action
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_action
-#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Comedy
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_comedy
-#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_world" tvg-name="Viasat Kino World" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino World
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_world
+#EXTINF:-1 group-title="Kino TV" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Comedy
+http://138.201.201.47//playlist.php?id=viasat_comedy
+#EXTINF:-1 group-title="Kino TV" tvg-id="viasat_world" tvg-name="Viasat Kino World" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino World
+http://138.201.201.47//playlist.php?id=viasat_world
 #EXTINF:-1 group-title="Kino TV" tvg-id="4ever-theater-hd" tvg-name="4ever Theater HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",4ever Theater HD
 http://138.201.201.47//playlist.php?id=4ever-theater-hd
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="4ever-drama-hd" tvg-name="4ever Drama HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",4ever Drama HD

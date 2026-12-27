@@ -169,8 +169,8 @@ http://51.255.235.165:5528/stream
 https://streaming.radiostreamlive.com/radiolovelive_devices
 #EXTINF:-1 tvg-name="LOVE.radio Only Love Songs 70s80s90s" group-title="Поп" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="6dea6c7d-9b22-4698-889f-e7c34203ee6a",LOVE.radio Only Love Songs 70s80s90s
 https://loveradio.streamingmedia.it/england
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="My70sRadio" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962b79be-0601-11e8-ae97-52543be04c81" guraltv-auto-off="2026-12-26",My70sRadio
-#GURALTV-DISABLED http://usa14.fastcast4u.com:5132/stream
+#EXTINF:-1 tvg-name="My70sRadio" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="962b79be-0601-11e8-ae97-52543be04c81",My70sRadio
+http://usa14.fastcast4u.com:5132/stream
 #EXTINF:-1 tvg-name="Radio X Manchester" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="Інше" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="961796d7-0601-11e8-ae97-52543be04c81",Radio X Manchester
 http://media-the.musicradio.com/RadioXManchester
 #EXTINF:-1 tvg-name="PulseEDM Dance Music Radio" group-title="Танцювальна та електронна" tvg-language="English" tvg-country="US" radio="true" rb-uuid="963f9bfc-0601-11e8-ae97-52543be04c81",PulseEDM Dance Music Radio

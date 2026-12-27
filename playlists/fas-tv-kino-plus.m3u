@@ -11,8 +11,8 @@ http://93.170.254.17/Kinomiks/index.m3u8
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Бровари Кіно TV
 #GURALTV-DISABLED https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺" guraltv-auto-off="2026-12-25",Hollywood
-#GURALTV-DISABLED http://212.42.102.51:802/play/hollywood
+#EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Hollywood
+http://212.42.102.51:802/play/hollywood
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Иллюзион+
 #GURALTV-DISABLED http://185.46.16.239:8000/Illyuzion+
 #GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac84dd7b6a3" guraltv-src-group="KINO+📺",Кино ТВ
