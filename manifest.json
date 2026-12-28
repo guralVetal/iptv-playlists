@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 64,
-  "updatedAt": "2026-12-27T06:18:51Z",
+  "version": 65,
+  "updatedAt": "2026-12-28T09:42:26Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -83,9 +83,9 @@
       "name": "Avto із iptv.org.ua",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/ukraine-avto-org-ua.m3u",
-      "version": 18,
+      "version": 19,
       "enabled": true,
-      "sha256": "b7834cbd2cff858123e0d0d530acdd53dee8eaafc54b63be916b8804612ff129",
+      "sha256": "7fd629c2bf6e2f597f93c4667db4fb661d5390ddb2407b4f87bcd82ceedc4d02",
       "shortUrl": "https://is.gd/gtv_ukraine_avto_org_ua",
       "epgUrl": "https://iptvx.one/EPG"
     },
@@ -104,9 +104,9 @@
       "name": "iptv-org.github.io-movies",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/iptv-org-github-io-movies.m3u",
-      "version": 11,
+      "version": 12,
       "enabled": true,
-      "sha256": "6a1c64e300c571da42f30a0e86d9ceda0a6c30574de241c82c618bd9336fdec3",
+      "sha256": "35d8397b34a7deab3a98cc4d076b18f8029cba4b7d0a8d31310eb9da16c5faf6",
       "shortUrl": "https://is.gd/gtv_iptv_org_github_io_movies"
     }
   ]
