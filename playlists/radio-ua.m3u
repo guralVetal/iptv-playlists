@@ -161,8 +161,8 @@ http://www.segenswelle.de:8000/ukrainisch
 https://stream.zeno.fm/r6o4xljca6cvv
 #EXTINF:-1 tvg-name="Hit FM" tvg-logo="https://www.hitfm.ua/static/img/fav-icon/apple-icon-120x120.png" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="9d2b71ab-0135-45a7-8008-d7be59e40976",Hit FM
 http://195.95.206.17/HitFM
-#EXTINF:-1 tvg-name="Power Кременчуг" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="f74978ea-ea82-4802-90b9-4e880a1b3621",Power Кременчуг
-http://radio.moa.org.ua/power
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="Power Кременчуг" group-title="Поп" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="f74978ea-ea82-4802-90b9-4e880a1b3621" guraltv-auto-off="2026-12-29",Power Кременчуг
+#GURALTV-DISABLED http://radio.moa.org.ua/power
 #EXTINF:-1 tvg-name="Українське радіо" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Ukrainske_Radio_%282022%29.svg/960px-Ukrainske_Radio_%282022%29.svg.png" group-title="Новини та розмовні" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="0988bac7-46ac-4a26-b674-f0f15d53715f",Українське радіо
 http://91.218.213.49:8000/ur1-mp3
 #EXTINF:-1 tvg-name="Pulzus Rádió" group-title="Інше" tvg-language="Ukrainian" tvg-country="UA" radio="true" rb-uuid="3e297a50-6912-11ea-b1cf-52543be04c81",Pulzus Rádió

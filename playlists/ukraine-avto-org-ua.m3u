@@ -275,8 +275,8 @@ https://live.uspeh.my/8345/video.m3u8?token=CnzFfhGywnYLtwQr
 https://live.uspeh.my/9324/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="К1 HD UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9A1.png" catchup-days="0" guraltv-src="ee9f179cb0a2" guraltv-src-group="Украина-test",К1 HD UA
 https://live.uspeh.my/9325/video.m3u8?token=CnzFfhGywnYLtwQr
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="К2 HD UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9A2.png" catchup-days="0" guraltv-src="ee9f179cb0a2" guraltv-src-group="Украина-test" guraltv-auto-off="2026-12-27",К2 HD UA
-#GURALTV-DISABLED https://live.uspeh.my/9326/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="К2 HD UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/%D0%9A2.png" catchup-days="0" guraltv-src="ee9f179cb0a2" guraltv-src-group="Украина-test",К2 HD UA
+https://live.uspeh.my/9326/video.m3u8?token=CnzFfhGywnYLtwQr
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="Zoom HD UA" group-title="Розважальні" tvg-logo="https://icon.uspeh.my/icon/Zoom%20HD.png" catchup-days="0" guraltv-src="ee9f179cb0a2" guraltv-src-group="Украина-test" guraltv-auto-off="2026-12-27",Zoom HD UA
 #GURALTV-DISABLED https://live.uspeh.my/9332/video.m3u8?token=CnzFfhGywnYLtwQr
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="Enter-фільм HD UA" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/Enter-%D1%84%D1%96%D0%BB%D1%8C%D0%BC%20HD%20UA.png" catchup-days="0" guraltv-src="ee9f179cb0a2" guraltv-src-group="Украина-test" guraltv-auto-off="2026-12-27",Enter-фільм HD UA
