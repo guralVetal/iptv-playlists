@@ -692,7 +692,7 @@ http://88.212.7.14/live/mozi_plusz/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/moziverzum/index.m3u8
 #EXTINF:-1 tvg-id="MultiPremier.mx@SD" tvg-logo="https://i.imgur.com/H3PzGZW.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",MultiPremier (1080p)
-http://168.196.127.137:6001/play/a08n/index.m3u8
+https://streaming.onnethn.com/MULTIPREMIER/playlist.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru@SD" tvg-logo="https://i.imgur.com/8RN3tQC.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Muzhskoe kino (576p)
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoy.ru@HD" tvg-logo="https://i.imgur.com/xyztpBf.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Muzhskoy HD (1080p)
