@@ -5,14 +5,14 @@ https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 #GURALTV-DISABLED https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 #EXTINF:-1 tvg-id="30ATVClassicMovies.us@SD" group-title="Іноземні" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",30A TV Classic Movies (720p)
 https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="50CentAction.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series" guraltv-auto-off="2026-12-29",50 Cent Action (720p)
-#GURALTV-DISABLED https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="70sCinema.us@SD" tvg-logo="https://i.imgur.com/mgXeEE4.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",70s Cinema
-#GURALTV-DISABLED https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="80sRewind.us@SD" tvg-logo="https://i.imgur.com/nkEeYfI.png" group-title="Музичні" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",80s Rewind
-#GURALTV-DISABLED https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="90sThrowback.us@SD" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="Музичні" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",90s Throwback
-#GURALTV-DISABLED https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
+#EXTINF:-1 tvg-id="50CentAction.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",50 Cent Action (720p)
+https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
+#EXTINF:-1 tvg-id="70sCinema.us@SD" tvg-logo="https://i.imgur.com/mgXeEE4.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",70s Cinema
+https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
+#EXTINF:-1 tvg-id="80sRewind.us@SD" tvg-logo="https://i.imgur.com/nkEeYfI.png" group-title="Музичні" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",80s Rewind
+https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
+#EXTINF:-1 tvg-id="90sThrowback.us@SD" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="Музичні" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",90s Throwback
+https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="312Kino.kg@SD" tvg-logo="https://i.ibb.co/3m9LrLj/k7gIibH.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",312 Kino (406p)
 #GURALTV-DISABLED http://176.126.166.43:1935/live/312kino/playlist.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="AndTV.in@International" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDTV/images/LOGO_HD/LOGO_HD_image.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",&TV International (1080p)
@@ -31,8 +31,8 @@ https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 #GURALTV-DISABLED https://live.relentlessinnovations.net:1936/afghannobel/afghannobel/playlist.m3u8
 #EXTINF:-1 tvg-id="Aflam.sa@SD" tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Aflam (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
-#EXTINF:-1 tvg-id="AflamTV.ma@SD" tvg-logo="https://i.imgur.com/XqQxO9J.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Aflam TV (720p)
-http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="AflamTV.ma@SD" tvg-logo="https://i.imgur.com/XqQxO9J.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Aflam TV (720p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 #EXTINF:-1 tvg-id="AfraFilm.ir@SD" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Afra Film
 https://afrafhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AlankarTV.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ALANKAR/images/LOGO_HD/image.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Alankar TV (720p)
@@ -56,10 +56,10 @@ https://tv.alterna.ar/web/live.m3u8
 #GURALTV-DISABLED http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 #EXTINF:-1 tvg-id="AmericanHorrors.us@SD" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",American Horrors (480p)
 http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="AneflixLive.us@HD" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" http-referrer="https://vaughn.live/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Aneflix Live (720p)
-#GURALTV-DISABLED #EXTVLCOPT:http-referrer=https://vaughn.live/
-#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36
-#GURALTV-DISABLED https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
+#EXTINF:-1 tvg-id="AneflixLive.us@HD" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" http-referrer="https://vaughn.live/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Aneflix Live (720p)
+#EXTVLCOPT:http-referrer=https://vaughn.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36
+https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 #EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr@HD" tvg-logo="https://direct.animationvideophoto.fr/logo/logo-webtv.png" group-title="Музичні" guraltv-src="ac21b55b3c27" guraltv-src-group="Culture;Entertainment;Movies;Music",AnimationVideoPhoto WebTV (720p)
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
 #EXTINF:-1 tvg-id="AnmolCinema2.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_ANMOL_CINEMA_2/images/LOGO_HD/LOGO_HD_image.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Anmol Cinema 2 (576p)
@@ -135,20 +135,20 @@ http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 #EXTINF:-1 tvg-id="BattlestarGalactica.us@SD" tvg-logo="https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoPNG_1776982986391.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Battlestar Galactica
 https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8
-#EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="Спорт" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",beIN Movies 1 Premiere (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
-#EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="Спорт" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",beIN Movies 2 Action (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
-#EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="Спорт" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",beIN Movies 3 Drama (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
-#EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="Спорт" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",beIN Movies 4 Family (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="Спорт" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",beIN Movies 1 Premiere (720p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="Спорт" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",beIN Movies 2 Action (720p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="Спорт" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",beIN Movies 3 Drama (720p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="Спорт" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",beIN Movies 4 Family (720p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 #EXTINF:-1 tvg-id="BETCinema.us@SD" tvg-logo="https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoPNG_1759338280891.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",BET Cinema
 https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
 #EXTINF:-1 tvg-id="BETComedyMovies.us@SD" tvg-logo="https://images.pluto.tv/channels/68c32d88f56983aba40052bd/colorLogoPNG_1759246622596.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",BET Comedy Movies
 https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="BETVisionaries.us@SD" tvg-logo="https://images.pluto.tv/channels/663946c1b18d700008d9c168/colorLogoPNG_1759338795452.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",BET Visionaries
-#GURALTV-DISABLED https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
+#EXTINF:-1 tvg-id="BETVisionaries.us@SD" tvg-logo="https://images.pluto.tv/channels/663946c1b18d700008d9c168/colorLogoPNG_1759338795452.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",BET Visionaries
+https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
 #EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Bhojpuri Cinema (1080p)
 https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="BIZCinema.uz@SD" tvg-logo="https://biztv.uz/static/media/biz-cinema.286b83dc.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",BIZ Cinema (1080p)
@@ -161,10 +161,10 @@ http://185.121.1.163:8083/Bollywood/index.m3u8
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 tvg-id="BomCine.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Bom Cine (576p)
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="Bonanza.us@SD" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series" guraltv-auto-off="2026-12-29",Bonanza
-#GURALTV-DISABLED https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="Bonanza.us@CA" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series" guraltv-auto-off="2026-12-29",Bonanza CA
-#GURALTV-DISABLED https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
+#EXTINF:-1 tvg-id="Bonanza.us@SD" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Bonanza
+https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
+#EXTINF:-1 tvg-id="Bonanza.us@CA" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Bonanza CA
+https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
 #EXTINF:-1 tvg-id="Boreal.do@SD" tvg-logo="https://i.imgur.com/KSquHTG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Boreal (720p) [Not 24/7]
 https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BoxHits.vn@SD" tvg-logo="https://i.imgur.com/kL9ubfw.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Box Hits (720p)
@@ -184,10 +184,10 @@ http://213.91.179.28:8000/play/a05i
 https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-logo="https://i.imgur.com/S4xqZgV.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
-#EXTINF:-1 tvg-id="CanalHollywood.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Canal Hollywood (1080p)
-http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Canal+ Box Office (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="CanalHollywood.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Canal Hollywood (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Canal+ Box Office (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="CCTV6.cn@SD" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",CCTV-6 [Geo-blocked]
 #GURALTV-DISABLED https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",CCTV-6 HD (1080p)
@@ -210,12 +210,12 @@ https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #GURALTV-DISABLED https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Cine666byPlutoTV.de@FR" tvg-logo="https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cine 666 by Pluto TV
 https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="CineActionbyPlutoTV.de@FR" tvg-logo="https://images.pluto.tv/channels/5f8ed1ff5c39700007e2204a/colorLogoPNG_1752228138963.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Cine Action by Pluto TV
-#GURALTV-DISABLED https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8
+#EXTINF:-1 tvg-id="CineActionbyPlutoTV.de@FR" tvg-logo="https://images.pluto.tv/channels/5f8ed1ff5c39700007e2204a/colorLogoPNG_1752228138963.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cine Action by Pluto TV
+https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8
 #EXTINF:-1 tvg-id="CineAdrenalina.us@SD" tvg-logo="https://i.imgur.com/njCKaMv.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cine Adrenalina
 https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="CineAmor.us@SD" tvg-logo="https://i.imgur.com/eAS86qH.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Cine Amor
-#GURALTV-DISABLED https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8
+#EXTINF:-1 tvg-id="CineAmor.us@SD" tvg-logo="https://i.imgur.com/eAS86qH.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cine Amor
+https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8
 #EXTINF:-1 tvg-id="CinebyPlutoTV.de@FR" tvg-logo="https://images.pluto.tv/channels/5f8ed0f17564a300082b676a/colorLogoPNG_1775048900088.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cine by Pluto TV
 https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8
 #EXTINF:-1 tvg-id="CineCatastrophebyPlutoTV.de@FR" tvg-logo="https://images.pluto.tv/channels/65a69ef53af63d000825e0ee/colorLogoPNG_1751272916058.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cine Catastrophe by Pluto TV
@@ -256,10 +256,10 @@ https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8
 https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr@SD" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cine+ Classic (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
-#EXTINF:-1 tvg-id="CinePlusEmotion.fr@SD" tvg-logo="https://i.imgur.com/upYjPvc.jpeg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cine+ Emotion (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
-#EXTINF:-1 tvg-id="CinePlusFrisson.fr@SD" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cine+ Frisson (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="CinePlusEmotion.fr@SD" tvg-logo="https://i.imgur.com/upYjPvc.jpeg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Cine+ Emotion (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="CinePlusFrisson.fr@SD" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Cine+ Frisson (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="CineAr.ar@SD" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-26",Cine.Ar (1080p)
 #GURALTV-DISABLED http://200.50.155.180:8010/play/a0h12/index.m3u8
 #EXTINF:-1 tvg-id="cinebox.bg@SD" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",cine.box
@@ -273,14 +273,14 @@ http://38.250.174.39:8199/play/a03c/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-25",CineLatino (720p)
 #GURALTV-DISABLED http://200.115.120.1:8000/play/ca129/index.m3u8
-#EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cinema 1 (540p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
-#EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cinema 2 (540p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Cinema 1 (540p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Cinema 2 (540p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="Cinema.ru@SD" tvg-logo="https://i.imgur.com/b5e9qUA.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cinema (Russia) (576p)
 #GURALTV-DISABLED http://catchup.videoline.ru/cinema/playlist.m3u8
-#EXTINF:-1 tvg-id="CinemaOneGlobal.ph@SD" tvg-logo="https://i.imgur.com/zN8mfDR.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cinema One Global (720p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="CinemaOneGlobal.ph@SD" tvg-logo="https://i.imgur.com/zN8mfDR.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Cinema One Global (720p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
 #EXTINF:-1 tvg-id="CineMaraton.ro@SD" tvg-logo="https://i.imgur.com/BY8UZa0.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",CineMaraton (480p)
 https://live.colatvromania.com/cinemaraton/manifest
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro@HD" tvg-logo="https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Cinemaraton Plus (1080i)
@@ -329,8 +329,8 @@ http://45.171.64.30:6060/play/a039/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
 #EXTINF:-1 tvg-id="ClassicMovieWesterns.us@SD" tvg-logo="https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Classic Movie Westerns
 https://jmp2.uk/plu-61f33318210549000806a530.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="ClassicMoviesChannel.us@SD" tvg-logo="https://i.imgur.com/pQJxov2.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Classic Movies Channel
-#GURALTV-DISABLED https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
+#EXTINF:-1 tvg-id="ClassicMoviesChannel.us@SD" tvg-logo="https://i.imgur.com/pQJxov2.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Classic Movies Channel
+https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
 #EXTINF:-1 tvg-id="ClassiqueTV.br@SD" tvg-logo="https://i.imgur.com/rHxcraT.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Classique TV (360p)
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" tvg-logo="https://i.imgur.com/4uG8HsQ.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",CND Film Middle School Channel
@@ -401,8 +401,8 @@ https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t
 https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",FILMBOX+ Festival HD (1080p)
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Poland" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="Музичні" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",FILMBOX+ Hits
-http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Poland" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="Музичні" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",FILMBOX+ Hits
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",FILMBOX+ Love & Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8
@@ -491,8 +491,8 @@ http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #GURALTV-DISABLED http://141.94.193.53/HBO3_HD/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="HBOCentralEurope.hu@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",HBO Central Europe HD (1080p) [Geo-blocked]
 #GURALTV-DISABLED http://141.94.193.53/HBO_HD/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="Hero.fi@SD" tvg-logo="https://i.imgur.com/4t5JQLY.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Hero (720p) [Not 24/7]
-#GURALTV-DISABLED https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="Hero.fi@SD" tvg-logo="https://i.imgur.com/4t5JQLY.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Hero (720p) [Not 24/7]
+https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="HerSphere.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3ed082aa-5659-4fd0-8775-22613a65f924/HerSphere_1500x1000_Logo_Dark.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",HerSphere (1080p) [Geo-blocked]
 #GURALTV-DISABLED https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="Hollywood.ru@SD" tvg-logo="https://i.imgur.com/1j7cT2I.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Hollywood (1080p)
@@ -503,8 +503,8 @@ http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #GURALTV-DISABLED https://homeplushls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="HorosheeKino.ru@SD" tvg-logo="https://i.imgur.com/ZbOqfy4.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Horoshee Kino (720p)
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
-#EXTINF:-1 tvg-id="HTVCMovies.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",HTVC Movies (720p)
-https://dethich.pw/htvcphim/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="HTVCMovies.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series" guraltv-auto-off="2026-12-30",HTVC Movies (720p)
+#GURALTV-DISABLED https://dethich.pw/htvcphim/index.m3u8
 #EXTINF:-1 tvg-id="IBMSoulTV.gn@SD" tvg-logo="https://i.imgur.com/k8QBM5W.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",IBM Soul TV (1080p)
 https://playtv4k.live/live/ibmsoultv/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="ICCplus.us@SD" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",ICC plus (1080p)
@@ -593,8 +593,8 @@ http://88.212.7.14/live/mozi/index.m3u8
 https://fta.ektv.in/live/48/48_0.m3u8
 #EXTINF:-1 tvg-id="MahuaPlay.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mahua_Play.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Mahua Play (1080p)
 https://cdn.ottlive.co.in/mahuaplay/index.m3u8
-#EXTINF:-1 tvg-id="ManoranjanGrand.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143302_ld_h15_aa.png?lock=720x540" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Manoranjan Grand (720p)
-https://cdn.pishow.tv/ott/live/1011/master.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="ManoranjanGrand.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143302_ld_h15_aa.png?lock=720x540" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Manoranjan Grand (720p)
+#GURALTV-DISABLED https://cdn.pishow.tv/ott/live/1011/master.m3u8
 #EXTINF:-1 tvg-id="ManoranjanMovies.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143303_ld_h15_aa.png?lock=720x540" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Manoranjan Movies (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/47/47_0.m3u8
@@ -616,8 +616,8 @@ https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:-1 tvg-id="MBCBollywood.ae@SD" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",MBC Bollywood (1080p) [Geo-blocked]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:-1 tvg-id="MBCMax.sa@SD" tvg-logo="https://i.imgur.com/A02CptP.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",MBC Max (1080p)
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="MBCMax.sa@SD" tvg-logo="https://i.imgur.com/A02CptP.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",MBC Max (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa@SD" tvg-logo="https://i.imgur.com/lxWdjXG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",MBC+ Drama (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
 #EXTINF:-1 tvg-id="MCITelevision.co@SD" tvg-logo="https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Family;General;Movies",MCI Television (1080p)
@@ -751,16 +751,16 @@ https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
 #GURALTV-DISABLED https://freem3u.xyz/api/live/play.m3u8?vid=181
 #EXTINF:-1 tvg-id="OscarMoviesBhojpuri.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143638_ld_h9_ab.png?lock=720x540" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Oscar Movies Bhojpuri (720p)
 https://cdn.pishow.tv/ott/live/233/master.m3u8
-#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",OSN Movies Action (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
-#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",OSN Movies Hollywood (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",OSN Movies Action (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",OSN Movies Hollywood (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",OuterSphere (1080p)
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 #EXTINF:-1 tvg-id="ParamountMovieChannel.us@SD" tvg-logo="https://i.imgur.com/sj5h9bl.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Paramount Movie Channel
 https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="ParamountNetwork.nl@SD" tvg-logo="https://i.imgur.com/I0JJySN.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Paramount Network (Netherlands)
-#GURALTV-DISABLED http://195.184.91.188:8080/play/14/index.m3u8
+#EXTINF:-1 tvg-id="ParamountNetwork.nl@SD" tvg-logo="https://i.imgur.com/I0JJySN.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Paramount Network (Netherlands)
+http://195.184.91.188:8080/play/14/index.m3u8
 #EXTINF:-1 tvg-id="ParamountNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Paramount Network (United States) (1080p)
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="ParamountPlusPicks.us@SD" tvg-logo="https://images.pluto.tv/channels/5ff8c708653d080007361b14/featuredImage.jpg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Paramount+ Picks
@@ -775,14 +775,14 @@ https://familyhls.persiana.live/hls/stream.m3u8
 https://irhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Pitaara.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PITAARA/images/LOGO_HD/image.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pitaara (1080p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="PlutoClassicMovieWesterns.us@CA" tvg-logo="https://images.pluto.tv/channels/66dad50215d2c60008d7afbd/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series" guraltv-auto-off="2026-12-29",Pluto Classic Movie Westerns
-#GURALTV-DISABLED https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
+#EXTINF:-1 tvg-id="PlutoClassicMovieWesterns.us@CA" tvg-logo="https://images.pluto.tv/channels/66dad50215d2c60008d7afbd/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Pluto Classic Movie Westerns
+https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
 #EXTINF:-1 tvg-id="PlutoTV90sClassics.de@FR" tvg-logo="https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoPNG.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Pluto TV 90's Classics
 https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAction.us@US" tvg-logo="https://i.imgur.com/tDapGal.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Action
 https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="PlutoTVActionMovies.us@CA" tvg-logo="https://images.pluto.tv/channels/62ea3c2e4823db00072788ed/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Pluto TV Action Movies
-#GURALTV-DISABLED https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8
+#EXTINF:-1 tvg-id="PlutoTVActionMovies.us@CA" tvg-logo="https://images.pluto.tv/channels/62ea3c2e4823db00072788ed/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Action Movies
+https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAlbertoSordi.de@IT" tvg-logo="https://images.pluto.tv/channels/661f8f01801af800083d9d81/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Alberto Sordi
 https://jmp2.uk/plu-661f8f01801af800083d9d81.m3u8
 #EXTINF:-1 tvg-id="PlutoTVBangBang.us@BR" tvg-logo="https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Bang Bang
@@ -803,10 +803,10 @@ https://jmp2.uk/plu-612e05b885183d0007958101.m3u8
 https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCineClasico.us@LatAm" tvg-logo="https://images.pluto.tv/channels/609059dc63be6e0007b4eca6/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Cine Clasico
 https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="PlutoTVCineClassicos.us@BR" tvg-logo="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoPNG_1733440556804.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Pluto TV Cine Classicos
-#GURALTV-DISABLED https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="PlutoTVCineComedia.us@US" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Pluto TV Cine Comedia (United States)
-#GURALTV-DISABLED https://jmp2.uk/plu-5f513564e4622a0007c578c0.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineClassicos.us@BR" tvg-logo="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoPNG_1733440556804.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Cine Classicos
+https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineComedia.us@US" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Cine Comedia (United States)
+https://jmp2.uk/plu-5f513564e4622a0007c578c0.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCineComedia.us@BR" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Cine Comedia (United States) BR
 https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCineComedia.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Cine Comedia (United States) LatAm
@@ -841,12 +841,12 @@ https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8
 #GURALTV-DISABLED https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8
 #EXTINF:-1 tvg-id="PlutoTVComediesCultes.de@FR" tvg-logo="https://images.pluto.tv/channels/67b4b2d976a934282e92d71c/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Comedy;Movies",Pluto TV Comedies Cultes
 https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="PlutoTVComedyMovies.us@CA" tvg-logo="https://images.pluto.tv/channels/62ea3d24b8e02600071fa296/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Comedy;Movies" guraltv-auto-off="2026-12-29",Pluto TV Comedy Movies
-#GURALTV-DISABLED https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="PlutoTVCrimeDrama.us@SD" tvg-logo="https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Pluto TV Crime Drama
-#GURALTV-DISABLED https://jmp2.uk/plu-5f31fd1b4c510e00071c3103.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="PlutoTVCrimeDrama.us@CA" tvg-logo="https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Pluto TV Crime Drama CA
-#GURALTV-DISABLED https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8
+#EXTINF:-1 tvg-id="PlutoTVComedyMovies.us@CA" tvg-logo="https://images.pluto.tv/channels/62ea3d24b8e02600071fa296/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Comedy;Movies",Pluto TV Comedy Movies
+https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCrimeDrama.us@SD" tvg-logo="https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Crime Drama
+https://jmp2.uk/plu-5f31fd1b4c510e00071c3103.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCrimeDrama.us@CA" tvg-logo="https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Crime Drama CA
+https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCrimeMovies.us@SD" tvg-logo="https://i.imgur.com/SJcqknt.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Crime Movies
 https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCultFilms.us@US" tvg-logo="https://i.imgur.com/xoaIAus.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Cult Films (United States)
@@ -881,14 +881,14 @@ https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
 https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFranchiseFavorites.us@SD" tvg-logo="https://images.pluto.tv/channels/68fbf8101d26140175db8b58/colorLogoPNG_1762383685562.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Franchise Favorites
 https://jmp2.uk/plu-68fbf8101d26140175db8b58.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="PlutoTVHaialarm.de@DACH" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoPNG_1779802132594.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series" guraltv-auto-off="2026-12-29",Pluto TV Haialarm
-#GURALTV-DISABLED https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="PlutoTVHarlequin.se@SE" tvg-logo="https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Pluto TV Harlequin
-#GURALTV-DISABLED https://jmp2.uk/plu-68c01bed508ba507f0d0dd60.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHaialarm.de@DACH" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoPNG_1779802132594.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Pluto TV Haialarm
+https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHarlequin.se@SE" tvg-logo="https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Harlequin
+https://jmp2.uk/plu-68c01bed508ba507f0d0dd60.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHarlequin.se@DK" tvg-logo="https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Harlequin DK
 https://jmp2.uk/plu-68c01afa3efb41cd9759dafb.m3u8
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="PlutoTVHarlequin.se@NO" tvg-logo="https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-29",Pluto TV Harlequin NO
-#GURALTV-DISABLED https://jmp2.uk/plu-68c01b9a6bdcf3b9a64febcc.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHarlequin.se@NO" tvg-logo="https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Pluto TV Harlequin NO
+https://jmp2.uk/plu-68c01b9a6bdcf3b9a64febcc.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHorror.us@US" tvg-logo="https://images.pluto.tv/channels/569546031a619b8f07ce6e25/colorLogoPNG.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Pluto TV Horror
 https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHorror.us@CA" tvg-logo="https://images.pluto.tv/channels/569546031a619b8f07ce6e25/colorLogoPNG.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Pluto TV Horror CA
@@ -1002,8 +1002,8 @@ https://gtc.ottlive.co.in/punjabshort/index.m3u8
 #GURALTV-DISABLED https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="QTV3.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/qdtv3.jpg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",QTV-3
 #GURALTV-DISABLED http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
-#EXTINF:-1 tvg-id="RaiMovie.it@SD" tvg-logo="https://i.imgur.com/0FjxXU9.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Rai Movie (1080p)
-http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="RaiMovie.it@SD" tvg-logo="https://i.imgur.com/0FjxXU9.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Rai Movie (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
 #EXTINF:-1 tvg-id="RaiMovie.it@HD" tvg-logo="https://i.imgur.com/0FjxXU9.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Rai Movie HD (1080p)
 http://team-tv.co:81/raimovie/index.m3u8
 #EXTINF:-1 tvg-id="RajDigitalPlus.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_DIGITAL_PLUS/images/LOGO_HD/image.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Raj Digital Plus (1080p)
@@ -1050,10 +1050,10 @@ https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8
 #GURALTV-DISABLED https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
 #EXTINF:-1 tvg-id="ShemarooJosh.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png?lock=720x540" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Shemaroo Josh (576p)
 https://cdn.pishow.tv/ott/live/337/master.m3u8
-#EXTINF:-1 tvg-id="Showtime2.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",Showtime 2 (480p)
-http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
-#EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Showtime Showcase (480p)
-http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="Showtime2.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series" guraltv-auto-off="2026-12-30",Showtime 2 (480p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Showtime Showcase (480p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
 #EXTINF:-1 tvg-id="ShubhCinemaTV.in@SD" tvg-logo="https://i.imgur.com/RQhorAG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Shubh Cinema TV (720p)
 https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
 #EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Silk Way Cinema (1080p) [Geo-blocked]
@@ -1064,10 +1064,10 @@ https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyCinemaCollection.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sky_Cinema_Collection_-_Logo_2021.svg/960px-Sky_Cinema_Collection_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Cinema Collection
 #GURALTV-DISABLED #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #GURALTV-DISABLED http://109.169.87.42:8080/stream/18/index.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Cinema Comedy (1080p)
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Cinema Drama (1080p)
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Sky Cinema Comedy (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Sky Cinema Drama (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyCinemaDue.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sky_Cinema_Due_-_Logo_2021.svg/960px-Sky_Cinema_Due_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Cinema Due
 #GURALTV-DISABLED #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #GURALTV-DISABLED http://109.169.87.42:8080/stream/10/index.m3u8
@@ -1080,20 +1080,20 @@ http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyCinemaUno.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Sky_Cinema_Uno_-_Logo_2021.svg/960px-Sky_Cinema_Uno_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Cinema Uno
 #GURALTV-DISABLED #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #GURALTV-DISABLED http://109.169.87.42:8080/stream/2/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila1.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Primafila 1 (1080p)
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila2.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Primafila 2 (1080p)
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila4.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Primafila 4 (1080p)
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila5.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Primafila 5 (1080p)
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila10.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Primafila 10 (1080p)
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila16.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Primafila 16 (1080p)
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila18.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sky Primafila 18 (1080p)
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyPrimafila1.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Sky Primafila 1 (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyPrimafila2.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Sky Primafila 2 (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyPrimafila4.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Sky Primafila 4 (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyPrimafila5.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Sky Primafila 5 (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyPrimafila10.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Sky Primafila 10 (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyPrimafila16.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Sky Primafila 16 (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="SkyPrimafila18.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Sky Primafila 18 (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
 #EXTINF:-1 tvg-id="SkyShowtime1.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",SkyShowtime 1
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
 #EXTINF:-1 tvg-id="SkyShowtime2.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",SkyShowtime 2
@@ -1146,8 +1146,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b262
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="StarMovies.pt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Star_Movies_2023.svg/960px-Star_Movies_2023.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Star Movies
 #GURALTV-DISABLED #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #GURALTV-DISABLED http://znty.dyndns.org:5010/hls/foxm.m3u8
-#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Star Movies Middle East (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Star Movies Middle East (720p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="StarTamilTelevision.lk@SD" tvg-logo="https://i.imgur.com/fjHcr9z.jpg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Star Tamil Television (360p)
 #GURALTV-DISABLED https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=
 #EXTINF:-1 tvg-id="StarTrekMovies.se@SE" tvg-logo="https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Star Trek Movies
@@ -1168,16 +1168,16 @@ https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
 #EXTINF:-1 tvg-id="Starz.us@West" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Starz West (720p)
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
-#EXTINF:-1 tvg-id="StarzEdge.us@East" tvg-logo="https://i.imgur.com/MvH3Cz2.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Starz Edge (480p)
-http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
-#EXTINF:-1 tvg-id="StarzEncore.us@East" tvg-logo="https://i.imgur.com/5ieoKO1.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Starz Encore (1080p)
-http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="StarzEdge.us@East" tvg-logo="https://i.imgur.com/MvH3Cz2.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Starz Edge (480p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="StarzEncore.us@East" tvg-logo="https://i.imgur.com/5ieoKO1.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Starz Encore (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="StarzEncoreSpanish.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Starz Encore Spanish (720p)
 #GURALTV-DISABLED http://168.228.44.241:9998/play/a0e1/index.m3u8
 #EXTINF:-1 tvg-id="StudioOnePlus.in@SD" tvg-logo="https://i.imgur.com/yOPB7JB.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Studio One + (720p)
 https://cdn.pishow.tv/ott/live/276/master.m3u8
-#EXTINF:-1 tvg-id="SundanceTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Sundance TV (1080p) [Not 24/7]
-http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="SundanceTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Sundance TV (1080p) [Not 24/7]
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
 #EXTINF:-1 tvg-id="SYFY.us@East" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="Серіали" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies;Series",SYFY (1080p)
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 tvg-id="Tamasha.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Tamasha (1082p)
@@ -1186,10 +1186,10 @@ https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 #GURALTV-DISABLED https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="TCM.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Classic;Movies",TCM (United States) West (720p) [Geo-blocked]
 #GURALTV-DISABLED https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",TCM Cinema (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
-#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",TCM Middle East (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",TCM Cinema (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",TCM Middle East (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-logo="https://i.imgur.com/BHYWG0h.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Telecine Action (1080p)
 http://46.151.196.223:14326
 #EXTINF:-1 tvg-id="TelecineCult.br@SD" tvg-logo="https://i.imgur.com/6GuHXnr.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Telecine Cult
@@ -1208,8 +1208,8 @@ http://45.185.15.154:9080/stream/29/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ThalaaTV.in@HD" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Thalaa TV (1080p)
 https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8
-#EXTINF:-1 tvg-id="TheMovieChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",The Movie Channel (720p)
-http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="TheMovieChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",The Movie Channel (720p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
 #EXTINF:-1 tvg-id="TheMovieClub.in@HD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",The Movie Club (1080p)
 https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
 #EXTINF:-1 tvg-id="TheMovieClub.in@Plus2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN40000100Y_20260204T004058SQUARE.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",The Movie Club +2 (1080p)
@@ -1228,8 +1228,8 @@ https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
 https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="TribecaChannel.us@SD" tvg-logo="https://i.imgur.com/JCpFAll.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Tribeca Channel (1080p) [Geo-blocked]
 #GURALTV-DISABLED https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TV4Film.se@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",TV4 Film (720p)
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="TV4Film.se@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",TV4 Film (720p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
 #EXTINF:-1 tvg-id="TV21.ru@SD" tvg-logo="https://i.imgur.com/nSmSnH6.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",TV 21 (576p)
 http://178.134.1.158:8081/TVXXI/index.m3u8
 #EXTINF:-1 tvg-id="TV1000RussianKinoGlobal.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",TV1000 Russian Kino Global
@@ -1258,10 +1258,10 @@ http://45.167.1.138:8000/play/a06m
 #GURALTV-DISABLED http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="USANetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Спорт" guraltv-src="ac21b55b3c27" guraltv-src-group="Comedy;Movies;Series;Sports" guraltv-auto-off="2026-12-28",USA Network (720p)
 #GURALTV-DISABLED http://200.32.231.178/USA_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="VFilmHits.se@SD" tvg-logo="https://i.imgur.com/ga6EOsb.png" group-title="Музичні" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",V Film Hits (1080p)
-http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
-#EXTINF:-1 tvg-id="VFilmPremiere.se@SD" tvg-logo="https://i.imgur.com/QdFKe21.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",V Film Premiere (540p)
-http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="VFilmHits.se@SD" tvg-logo="https://i.imgur.com/ga6EOsb.png" group-title="Музичні" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",V Film Hits (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="VFilmPremiere.se@SD" tvg-logo="https://i.imgur.com/QdFKe21.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",V Film Premiere (540p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="VelvetEuropeanMovies.ru@HD" tvg-logo="https://antiabuse-container.b-cdn.net/eurkino.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Family;Movies",Velvet. European Movies (1080p)
 #GURALTV-DISABLED https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8
 #GURALTV-DISABLED #EXTINF:-1 tvg-id="VelvetGoldenCollection.ru@HD" tvg-logo="https://interra-cdn-europe1.b-cdn.net/zolo.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Classic;Movies",Velvet. Golden Collection (1080p)
@@ -1297,8 +1297,8 @@ http://138.201.201.47/playlist.php?id=viasat_comedy
 http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 tvg-id="vijuTV1000.ru@SD" tvg-logo="https://i.imgur.com/ZMsyjSr.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",viju TV1000 (576p)
 http://185.121.1.163:8083/TV1000/index.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000action.ru@HD" tvg-logo="https://i.imgur.com/TMmyuzh.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",viju TV1000 action HD (1080p)
-http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="vijuTV1000action.ru@HD" tvg-logo="https://i.imgur.com/TMmyuzh.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",viju TV1000 action HD (1080p)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru@SD" tvg-logo="https://i.imgur.com/Meak2y4.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",viju TV1000 russkoe (576p)
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="VinhLongTV3.vn@SD" tvg-logo="https://i.imgur.com/OQXEhqu.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Entertainment;Movies",Vinh Long TV 3 (720p)
@@ -1313,8 +1313,8 @@ http://38.134.250.110:8000/play/a029/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Warner TV (Czech Republic)
 http://88.212.15.50/live/warner_tv/index.m3u8
-#EXTINF:-1 tvg-id="WarnerTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Warner TV (France)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 tvg-id="WarnerTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies" guraltv-auto-off="2026-12-30",Warner TV (France)
+#GURALTV-DISABLED http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Warner TV (Romania) (576i)
 http://91.235.165.117:8001/play/a08h/index.m3u8
 #EXTINF:-1 tvg-id="WarnerTVAsia.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Kino TV" guraltv-src="ac21b55b3c27" guraltv-src-group="Movies",Warner TV Asia (720p)

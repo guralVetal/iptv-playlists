@@ -159,8 +159,8 @@ http://media-the.musicradio.com/RadioXUK
 https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
 #EXTINF:-1 tvg-name="SomaFM Heavyweight Reggae (256k MP3)" tvg-logo="https://somafm.com/img3/reggae400.jpg" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="701106b9-59e3-11ea-be63-52543be04c81",SomaFM Heavyweight Reggae (256k MP3)
 https://ice2.somafm.com/reggae-256-mp3
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="# RdMix Classic Rock 70s 80s 90s" tvg-logo="https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg" group-title="Джаз і блюз" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="7afae7e3-8d06-42f5-b59e-a52d6e09e60e" guraltv-auto-off="2026-12-28",# RdMix Classic Rock 70s 80s 90s
-#GURALTV-DISABLED https://cast1.torontocast.com:4610/stream
+#EXTINF:-1 tvg-name="# RdMix Classic Rock 70s 80s 90s" tvg-logo="https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg" group-title="Джаз і блюз" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="7afae7e3-8d06-42f5-b59e-a52d6e09e60e",# RdMix Classic Rock 70s 80s 90s
+https://cast1.torontocast.com:4610/stream
 #EXTINF:-1 tvg-name="100hitz The Mix - 80s 90s & Today's Hits" tvg-logo="https://100hitz.com/favicon.ico" group-title="Ретро" tvg-language="English" tvg-country="US" radio="true" rb-uuid="8383c13f-1dd5-4f33-a2dc-33e911b17048",100hitz The Mix - 80s 90s & Today's Hits
 http://pureplay.cdnstream1.com/6038_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1Nzc4NCwiaXNzIjoidGlzcnYifQ.pcgS3hF5YBvvbD9rJO3OMBWPgEGE037nPVwPu4hamPY%22
 #EXTINF:-1 tvg-name="Bob's Ska Radio" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="50071895-eda0-407d-ac37-08b4c157e1d7",Bob's Ska Radio
@@ -221,8 +221,8 @@ https://listen.181fm.com/181-realcountry_128k.mp3
 https://ais-sa5.cdnstream1.com/b42761_64mp3
 #EXTINF:-1 tvg-name="Linn Jazz" tvg-logo="https://www.linn.co.uk/" group-title="Джаз і блюз" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="73490696-3343-4fa2-8045-b8d11e3bb0fb",Linn Jazz
 http://radio.linn.co.uk:8000/autodj
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="# 100 GREATEST HEAVY METAL" tvg-logo="https://static.wixstatic.com/media/f361b3_a5ce07773ea14d209785044fbeb26dca~mv2.jpg" group-title="Ретро" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="d0df2a51-9cd3-4f3e-977d-aab92ddef7a3" guraltv-auto-off="2026-12-28",# 100 GREATEST HEAVY METAL
-#GURALTV-DISABLED https://cast1.torontocast.com:4660/stream
+#EXTINF:-1 tvg-name="# 100 GREATEST HEAVY METAL" tvg-logo="https://static.wixstatic.com/media/f361b3_a5ce07773ea14d209785044fbeb26dca~mv2.jpg" group-title="Ретро" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="d0df2a51-9cd3-4f3e-977d-aab92ddef7a3",# 100 GREATEST HEAVY METAL
+https://cast1.torontocast.com:4660/stream
 #EXTINF:-1 tvg-name="Radio Paradise Rock Mix FLAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="Рок" tvg-language="English" tvg-country="US" radio="true" rb-uuid="786d2939-00eb-479d-b3f0-f0f7673ea7e0",Radio Paradise Rock Mix FLAC
 https://stream.radioparadise.com/rock-flac
 #EXTINF:-1 tvg-name="Linn Classical" tvg-logo="https://small.linncdn.com/website/responsive/images/icons/linn-icon-x120.png" group-title="Класична" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="686a0847-a519-460d-b351-831e1a80d516",Linn Classical
@@ -341,8 +341,8 @@ http://stream.revma.ihrhls.com/zc9483/hls.m3u8
 http://croonerradio_franksinatra.ice.infomaniak.ch/croonerradio-franksinatra-midfi.mp3
 #EXTINF:-1 tvg-name="LBC News" tvg-logo="https://herald.musicradio.com/media/02a3caa1-dacf-47b1-ad54-c10728b66cd9.png" group-title="Новини та розмовні" tvg-language="English" tvg-country="GB" radio="true" rb-uuid="8e32c763-b926-4e57-9b8f-d60f1c5b48e3",LBC News
 https://media-ssl.musicradio.com/LBCNewsUK
-#GURALTV-DISABLED #EXTINF:-1 tvg-name="# 70s 80s 90s RdMix Network" group-title="Ретро" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="cf14b5ee-f03e-4468-8ce1-379f171fd8c4" guraltv-auto-off="2026-12-28",# 70s 80s 90s RdMix Network
-#GURALTV-DISABLED https://cast1.torontocast.com:1830/stream
+#EXTINF:-1 tvg-name="# 70s 80s 90s RdMix Network" group-title="Ретро" tvg-language="English" tvg-country="CA" radio="true" rb-uuid="cf14b5ee-f03e-4468-8ce1-379f171fd8c4",# 70s 80s 90s RdMix Network
+https://cast1.torontocast.com:1830/stream
 #EXTINF:-1 tvg-name="100hitz Hot Hitz" tvg-logo="https://100hitz.com/favicon.ico" group-title="Поп" tvg-language="English" tvg-country="US" radio="true" rb-uuid="31830efa-2398-4289-b337-28d67cdc0b06",100hitz Hot Hitz
 http://pureplay.cdnstream1.com/6027_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NjY1OSwiaXNzIjoidGlzcnYifQ.qFjTFowI3sAHS4IFwRsz-zxLYbgTlfZFse1AtCH642s
 #EXTINF:-1 tvg-name="181.FM - Fusion Jazz" tvg-logo="http://www.181.fm/favicon.ico" group-title="Джаз і блюз" tvg-language="English" tvg-country="US" radio="true" rb-uuid="9638bd5f-0601-11e8-ae97-52543be04c81",181.FM - Fusion Jazz

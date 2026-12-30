@@ -734,14 +734,14 @@ https://dash2.antik.sk/live/test_relax/playlist.m3u8
 http://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 channel-id="SamsungTVPlus-USBD3500038R6" tvg-name="Stingray Holidayscapes" tvg-id="USBD3500038R6" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20240520T212838SQUARE.png" group-title="Стиль життя" tvg-chno="4570" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",Stingray Holidayscapes
 https://d10cyxntpn0bwm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-udbgiwo3vva3o/master.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=USBD3500038R6
-#GURALTV-DISABLED #EXTINF:-1 channel-id="SamsungTVPlus-USAK3508705A" tvg-name="Stingray Naturescape" tvg-id="USAK3508705A" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508705A_20240520T212618SQUARE.png" group-title="Стиль життя" tvg-chno="4572" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐" guraltv-auto-off="2026-12-29",Stingray Naturescape
-#GURALTV-DISABLED https://jmp2.uk/stvp-CAAJ3400003T7
+#EXTINF:-1 channel-id="SamsungTVPlus-USAK3508705A" tvg-name="Stingray Naturescape" tvg-id="USAK3508705A" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508705A_20240520T212618SQUARE.png" group-title="Стиль життя" tvg-chno="4572" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",Stingray Naturescape
+https://jmp2.uk/stvp-CAAJ3400003T7
 #EXTINF:-1 channel-id="SamsungTVPlus-USBD3500013DG" tvg-name="Stingray Spa" tvg-id="USBD3500013DG" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500013DG_20240520T212850SQUARE.png" group-title="Стиль життя" tvg-chno="4580" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",Stingray Spa
 https://d9rd4243pcy92.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-e4dxftqz7hlvi/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=USBD3500013DG
-#GURALTV-DISABLED #EXTINF:-1 channel-id="SamsungTVPlus-USBD3500027DS" tvg-name="ZenLIFE by Stingray" tvg-id="USBD3500027DS" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500027DS_20240520T212949SQUARE.png" group-title="Стиль життя" tvg-chno="4578" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐" guraltv-auto-off="2026-12-29",ZenLIFE by Stingray
-#GURALTV-DISABLED https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
-#GURALTV-DISABLED #EXTINF:-1 group-title="Стиль життя" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD44000025L_20260422T013535SQUARE.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐" guraltv-auto-off="2026-12-29",Fireplace 4K
-#GURALTV-DISABLED https://jmp2.uk/stvp-KRBD44000025L
+#EXTINF:-1 channel-id="SamsungTVPlus-USBD3500027DS" tvg-name="ZenLIFE by Stingray" tvg-id="USBD3500027DS" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500027DS_20240520T212949SQUARE.png" group-title="Стиль життя" tvg-chno="4578" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",ZenLIFE by Stingray
+https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
+#EXTINF:-1 group-title="Стиль життя" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD44000025L_20260422T013535SQUARE.png" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",Fireplace 4K
+https://jmp2.uk/stvp-KRBD44000025L
 #EXTINF:-1 group-title="Стиль життя" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="RELAX 💐",КАМИН
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=83
 #EXTINF:-1 group-title="Новини" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ОБЩИЕ",ДОЖДЬ
@@ -1362,10 +1362,10 @@ https://live.uspeh.my/8501/video.m3u8?token=CnzFfhGywnYLtwQr
 https://live.uspeh.my/9492/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="BCUMEDIA HD" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/BCUMEDIA%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8886/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",BCU MEDIA HD
 https://live.uspeh.my/8886/video.m3u8?token=CnzFfhGywnYLtwQr
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="BCU Premiere HD" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/BCU%20Premiere%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8475/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test" guraltv-auto-off="2026-12-28",BCU Premiere HD
-#GURALTV-DISABLED https://live.uspeh.my/8475/video.m3u8?token=CnzFfhGywnYLtwQr
-#GURALTV-DISABLED #EXTINF:-1 tvg-id="BCU Premiere HDR" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/BCU%20Premiere%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8883/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test" guraltv-auto-off="2026-12-28",BCU Premiere HDR
-#GURALTV-DISABLED https://live.uspeh.my/8883/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="BCU Premiere HD" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/BCU%20Premiere%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8475/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",BCU Premiere HD
+https://live.uspeh.my/8475/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="BCU Premiere HDR" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/BCU%20Premiere%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8883/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",BCU Premiere HDR
+https://live.uspeh.my/8883/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="BCU Premiere 1 HD" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/BCU%20%D0%9A%D0%B8%D0%BD%D0%BE%D0%B7%D0%B0%D0%BB%20Premiere%201%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8468/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",BCU Premiere 1 HD
 https://live.uspeh.my/8468/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="BCU Premiere 1 HDR" group-title="Kino TV" tvg-logo="https://icon.uspeh.my/icon/BCU%20%D0%9A%D0%B8%D0%BD%D0%BE%D0%B7%D0%B0%D0%BB%20Premiere%201%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8870/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="Киноканалы-test",BCU Premiere 1 HDR
@@ -1656,8 +1656,8 @@ http://138.201.201.47//playlist.php?id=suspilne-kiiv
 http://138.201.201.47//playlist.php?id=ua-kultura
 #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_kino" tvg-name="Viasat Kino" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino
 http://138.201.201.47//playlist.php?id=viasat_kino
-#GURALTV-DISABLED #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_action" tvg-name="Viasat Kino Action" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Action
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=viasat_action
+#EXTINF:-1 group-title="Kino TV" tvg-id="viasat_action" tvg-name="Viasat Kino Action" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Action
+http://138.201.201.47//playlist.php?id=viasat_action
 #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino Comedy
 http://138.201.201.47//playlist.php?id=viasat_comedy
 #EXTINF:-1 group-title="Kino TV" tvg-id="viasat_world" tvg-name="Viasat Kino World" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Viasat Kino World
@@ -1744,8 +1744,8 @@ http://138.201.201.47//playlist.php?id=dacha-hd
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=food-network
 #GURALTV-DISABLED #EXTINF:-1 group-title="Хобі та відпочинок" tvg-id="horsetv" tvg-name="Horse TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Horse TV
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=horsetv
-#GURALTV-DISABLED #EXTINF:-1 group-title="Освітні" tvg-id="english-club-tv" tvg-name="English Club TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",English Club TV
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=english-club-tv
+#EXTINF:-1 group-title="Освітні" tvg-id="english-club-tv" tvg-name="English Club TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",English Club TV
+http://138.201.201.47//playlist.php?id=english-club-tv
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Блеф 2026 США|Драма|Бойовик|Пригоди|Історичний
 #GURALTV-DISABLED https://calypso.tortuga.tw/content/stream/films/the.bluff.2026.webdl.1080p.uaflix.dvo_123150/hls/1080/index.m3u8
 #GURALTV-DISABLED #EXTINF:-1 group-title="Фільми" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Грабіжник за покликанням 2025 США|Біографія-Комедія/Ченнінґ Татум/дзеркало
