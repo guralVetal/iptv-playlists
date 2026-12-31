@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 71,
-  "updatedAt": "2026-12-31T06:15:52Z",
+  "version": 72,
+  "updatedAt": "2026-12-31T06:28:26Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -52,9 +52,9 @@
       "name": "Full-AUTO",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/full-avto.m3u",
-      "version": 53,
+      "version": 54,
       "enabled": true,
-      "sha256": "357972e957b152d290794a7ebd9dd7bede3d683337affc7ff9cfaea8bd787157",
+      "sha256": "39d6b708afa4973499216a857fd727ea5747da79eaa97df28fe4caaf00dbdc9d",
       "shortUrl": "https://is.gd/gtv_full_avto",
       "epgUrl": "https://iptvx.one/EPG"
     },
@@ -63,9 +63,9 @@
       "name": "Радіо UA",
       "type": "RADIO",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/radio-ua.m3u",
-      "version": 19,
+      "version": 20,
       "enabled": true,
-      "sha256": "b94d3bc60a0ca0a148f68b857b7690ebefef62890aaef57ae646e71db02b9c79",
+      "sha256": "3113fff8fe75e916a81ab5de880c9f6784a2a44901311aa66c53f0e599c4fbd4",
       "shortUrl": "https://is.gd/gtv_radio_ua"
     },
     {
@@ -83,9 +83,9 @@
       "name": "Avto із iptv.org.ua",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/ukraine-avto-org-ua.m3u",
-      "version": 22,
+      "version": 23,
       "enabled": true,
-      "sha256": "293ab32e9c3fe9a79e333561e8e403718190f0c10e1a31df26dc64c03ff27230",
+      "sha256": "f59a8a229945bc1a55b5742fbd8987b0d1db3ce716174304e43c2d56819ff85f",
       "shortUrl": "https://is.gd/gtv_ukraine_avto_org_ua",
       "epgUrl": "https://iptvx.one/EPG"
     },
@@ -94,9 +94,9 @@
       "name": "fas-tv-kino-plus",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/fas-tv-kino-plus.m3u",
-      "version": 14,
+      "version": 15,
       "enabled": true,
-      "sha256": "ffbd8fea6553127ba7695634920149197373da7ba9e4a5637e6f3bf7864816e0",
+      "sha256": "7c72447e5395eb69c26455e891ca54d0f7a4307b115e90129e1b9db685b95e1e",
       "shortUrl": "https://is.gd/gtv_fas_tv_kino_plus"
     },
     {
@@ -104,9 +104,9 @@
       "name": "iptv-org.github.io-movies",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/iptv-org-github-io-movies.m3u",
-      "version": 18,
+      "version": 19,
       "enabled": true,
-      "sha256": "73dccca67ee362d7bb0bb17329f652f18eab3ed6db19f468d7f78d829a716721",
+      "sha256": "3a7a21cb7dcbe4f5b3363fd5165160ca87e4b75e93904b83853ebca274a7c0bc",
       "shortUrl": "https://is.gd/gtv_iptv_org_github_io_movies"
     }
   ]

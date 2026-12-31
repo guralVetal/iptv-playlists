@@ -401,8 +401,8 @@ https://kinoleha.net/load/serdce-stoun?original
 https://kinoleha.net/load/zasekrecheno?original
 #EXTINF:-1 group-title="Пізнавальні" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO ZAL",Мистецтво на війні (Док.фільм)
 https://e12p.starlight.digital/get-playlist/hls-vod/files/29/62/2426229/mq.mp4/index.m3u8
-#EXTINF:-1 tvg-logo="https://goodgame.ru/files/avatars/av_1116296_BCRx.png" group-title="Інше",SeverTV
-http://kinowalk.hopto.org/severtv_live
+#GURALTV-DISABLED #EXTINF:-1 tvg-logo="https://goodgame.ru/files/avatars/av_1116296_BCRx.png" group-title="Інше" guraltv-auto-off="2026-12-31",SeverTV
+#GURALTV-DISABLED http://kinowalk.hopto.org/severtv_live
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",Киномикс HD
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Kino TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="KINO+📺",viju TV1000 action
@@ -982,12 +982,12 @@ http://s2.00x00.es/10276/index.m3u8?token=0C0BB8C458E3
 http://s2.00x00.es/10319/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="VeleS Киносерия" group-title="Серіали",VeleS Киносерия
 http://s2.00x00.es/10324/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Улицы разбитых фонарей" group-title="Серіали",MiTV Улицы разбитых фонарей
-http://s2.00x00.es/10394/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Бригада" group-title="Серіали",MiTV Бригада
-http://s2.00x00.es/10395/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Ментовские войны" group-title="Серіали",MiTV Ментовские войны
-http://s2.00x00.es/10399/index.m3u8?token=0C0BB8C458E3
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="MiTV Улицы разбитых фонарей" group-title="Серіали" guraltv-auto-off="2026-12-31",MiTV Улицы разбитых фонарей
+#GURALTV-DISABLED http://s2.00x00.es/10394/index.m3u8?token=0C0BB8C458E3
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="MiTV Бригада" group-title="Серіали" guraltv-auto-off="2026-12-31",MiTV Бригада
+#GURALTV-DISABLED http://s2.00x00.es/10395/index.m3u8?token=0C0BB8C458E3
+#GURALTV-DISABLED #EXTINF:-1 tvg-name="MiTV Ментовские войны" group-title="Серіали" guraltv-auto-off="2026-12-31",MiTV Ментовские войны
+#GURALTV-DISABLED http://s2.00x00.es/10399/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Viasat Serial HD" group-title="Серіали",Viasat Serial HD
 http://s2.00x00.es/10006/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="CineMan MiniSeries" group-title="Серіали",CineMan MiniSeries
@@ -1640,10 +1640,10 @@ http://138.201.201.47//playlist.php?id=mi-ukraina
 http://138.201.201.47//playlist.php?id=konkurent_ua
 #EXTINF:-1 group-title="Загальні" tvg-id="suspilne-tb" tvg-name="Перший HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Перший HD
 http://138.201.201.47//playlist.php?id=suspilne-tb
-#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" tvg-id="rada" tvg-name="Рада" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Рада
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=rada
-#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" tvg-id="inter" tvg-name="Iнтер" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Iнтер
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=inter
+#EXTINF:-1 group-title="Новини" tvg-id="rada" tvg-name="Рада" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Рада
+http://138.201.201.47//playlist.php?id=rada
+#EXTINF:-1 group-title="Загальні" tvg-id="inter" tvg-name="Iнтер" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Iнтер
+http://138.201.201.47//playlist.php?id=inter
 #EXTINF:-1 group-title="Загальні" tvg-id="inter-hd" tvg-name="Iнтер HD" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Iнтер HD
 http://138.201.201.47//playlist.php?id=inter-hd
 #EXTINF:-1 group-title="Загальні" tvg-id="ntn" tvg-name="НТН" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",НТН
@@ -1724,8 +1724,8 @@ http://138.201.201.47//playlist.php?id=svit_plus
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=continent-e
 #EXTINF:-1 group-title="Стиль життя" tvg-id="utravel" tvg-name="UTravel" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",UTravel
 http://138.201.201.47//playlist.php?id=utravel
-#GURALTV-DISABLED #EXTINF:-1 group-title="Пізнавальні" tvg-id="eko-tb" tvg-name="ECO TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",ECO TV
-#GURALTV-DISABLED http://138.201.201.47//playlist.php?id=eko-tb
+#EXTINF:-1 group-title="Пізнавальні" tvg-id="eko-tb" tvg-name="ECO TV" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",ECO TV
+http://138.201.201.47//playlist.php?id=eko-tb
 #GURALTV-DISABLED #EXTINF:-1 group-title="Пізнавальні" tvg-id="mashina_chasu" tvg-name="Машина Часу" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",Машина Часу
 #GURALTV-DISABLED http://138.201.201.47//playlist.php?id=mashina_chasu
 #EXTINF:-1 group-title="Хобі та відпочинок" tvg-id="6-sotok" tvg-name="6 соток" guraltv-src="4ac5bcaf9c4f" guraltv-src-group="ТЕСТ-02-12",6 соток
