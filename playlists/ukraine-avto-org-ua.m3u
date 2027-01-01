@@ -151,9 +151,9 @@ http://iptv.prosto.tv:7000/ch347/video.m3u8
 http://iptv.prosto.tv:7000/ch348/video.m3u8
 #EXTINF:-1 group-title="Стиль життя" guraltv-src="ee9f179cb0a2" guraltv-src-group="РЕЛАКС",Парк
 http://iptv.prosto.tv:7000/ch350/video.m3u8
-#EXTINF:-1 group-title="Регіональні",Суспільне Київ
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.41/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-auto-off="2027-01-01",Суспільне Київ
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.41/index.m3u8
 #EXTINF:-1 group-title="Спорт" guraltv-src="ee9f179cb0a2" guraltv-src-group="SPORT 🏆",Divi Sport
 https://vcdn.produck.company/out/ngrp:divisport_all/playlist.m3u8
 #EXTINF:-1 group-title="Спорт" guraltv-src="ee9f179cb0a2" guraltv-src-group="SPORT 🏆",Eurosport1 HD
@@ -196,57 +196,57 @@ http://onair.lviv.fm:8000/lviv.fm
 http://radio.nrcu.gov.ua:8000/tysafm-mp3
 #EXTINF:-1 group-title="Музичні" guraltv-src="ee9f179cb0a2" guraltv-src-group="РАДІО",Ух радіо
 http://193.169.80.7:8001/efirhq
-#EXTINF:-1 group-title="Загальні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",UA:Перший
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.2.45/index.m3u8
-#EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Київ HD UA
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.15/index.m3u8
-#EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Суспільне Крим
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.71/index.m3u8
-#EXTINF:-1 group-title="Загальні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Суспільне Культура
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.141/index.m3u8
-#EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",8 Канал
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
-#EXTINF:-1 group-title="Стиль життя" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Наталі
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.140/index.m3u8
-#EXTINF:-1 group-title="Пізнавальні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Эко-ТВ
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8
-#EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Чорноморська ТРК
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
-#EXTINF:-1 group-title="Релігійні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Надія
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
-#EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Перший західний HD
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.162/index.m3u8
-#EXTINF:-1 group-title="Загальні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Сонце
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
-#EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Еспресо TV HD
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.191/index.m3u8
-#EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",ATR HD
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.49/index.m3u8
-#EXTINF:-1 group-title="Стиль життя" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Lale HD
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
-#EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Megogo live HD
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
-#EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Апостроф TV HD
-#EXTVLCOPT:http-user-agent=UA
-https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
-#EXTINF:-1 group-title="Стиль життя" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦",Капучино TV
-#EXTVLCOPT:http-user-agent=UA
-http://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",UA:Перший
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.2.45/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Київ HD UA
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.15/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Суспільне Крим
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.71/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Суспільне Культура
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.141/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",8 Канал
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Стиль життя" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Наталі
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.140/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Пізнавальні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Эко-ТВ
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Чорноморська ТРК
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Релігійні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Надія
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Перший західний HD
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.162/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Загальні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Сонце
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Еспресо TV HD
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.191/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Регіональні" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",ATR HD
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.49/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Стиль життя" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Lale HD
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Megogo live HD
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Новини" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Апостроф TV HD
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
+#GURALTV-DISABLED #EXTINF:-1 group-title="Стиль життя" guraltv-src="ee9f179cb0a2" guraltv-src-group="Наш Нет 🇺🇦" guraltv-auto-off="2027-01-01",Капучино TV
+#GURALTV-DISABLED #EXTVLCOPT:http-user-agent=UA
+#GURALTV-DISABLED http://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
 #EXTINF:-1 tvg-id="Перший HD UA" group-title="Загальні" tvg-logo="https://icon.uspeh.my/icon/UA%20%D0%9F%D0%B5%D1%80%D1%88%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8273/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7" guraltv-src="ee9f179cb0a2" guraltv-src-group="Украина-test",Перший HD UA
 https://live.uspeh.my/8273/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Прямий HD UA" group-title="Новини" tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D1%8F%D0%BC%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8284/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2" timeshift="7" guraltv-src="ee9f179cb0a2" guraltv-src-group="Украина-test",Прямий HD UA
