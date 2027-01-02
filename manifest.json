@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 74,
-  "updatedAt": "2027-01-01T06:17:15Z",
+  "version": 75,
+  "updatedAt": "2027-01-02T05:00:06Z",
   "playlists": [
     {
       "id": "default-tv",
@@ -104,9 +104,9 @@
       "name": "iptv-org.github.io-movies",
       "type": "TV",
       "url": "https://raw.githubusercontent.com/guralVetal/iptv-playlists/main/playlists/iptv-org-github-io-movies.m3u",
-      "version": 21,
+      "version": 22,
       "enabled": true,
-      "sha256": "c3777a8cdf660603c5c75c1696d543ac0add8540590f2444633338897ee5ae0b",
+      "sha256": "cbed893a75b78e65f5029b74b57a93612878d86ad23db2d554a56b38a71870cc",
       "shortUrl": "https://is.gd/gtv_iptv_org_github_io_movies"
     }
   ]
